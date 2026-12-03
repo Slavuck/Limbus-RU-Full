@@ -478,6 +478,202 @@
           ]
         }
       ]
+    },
+    {
+      "id": 600101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Необходимое прикосновение",
+          "desc": "[WhenUse] Получить +5 к счётчику [ChargeRouge]\n[WhenUse] Если у цели 5+ [Laceration], базовая сила +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получить +5 к счётчику [ChargeRouge]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Что-то стиль совсем не тот.",
+          "desc": "[WhenUse] Получить +3 к счётчику [ChargeRouge]\n[WhenUse] Если у цели 5+ [Laceration], сила монеты +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Счётчик [Laceration] +2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Обратная связь",
+          "desc": "[WhenUse] Сила монеты +1 за каждые 3 [Laceration] у цели (макс. +2)\n[WhenUse] При 10+ [ChargeRouge] потратить 10 [ChargeRouge], чтобы получить +1 к силе монеты; все монеты этого навыка становятся [SuperCoin]\n[WhenUse] Получить +5 к счётчику [ChargeRouge]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 3 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 3 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 2 [AttackDown] на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Режиссура",
+          "desc": "[WhenUse] За каждую неповреждённую <color=#ff6000><mark=#ff000040><b><u>часть подола рукава «Ле Руж»</u></b></mark></color> финальная сила +2 (макс. +10), урон +10% (макс. +50%)\n[WinDuel] Израсходовать весь счётчик [ChargeRouge] и увеличить урон на 5% за каждую израсходованную единицу [ChargeRouge] (макс. +100%)\n[DefeatDuel] Урон −80%; этот навык не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Счётчик [Laceration] +2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Один раз активировать [Laceration] на цели. Счётчик [Laceration] цели −1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Резкая обратная связь",
+          "desc": "[WhenUse] Сила монеты +1 за каждые 3 [Laceration] у цели (макс. +2)\n[WhenUse] При 10+ [ChargeRouge] потратить 10 [ChargeRouge], чтобы получить +1 к силе монеты; все монеты этого навыка становятся [SuperCoin]\n[WhenUse] Получить +5 к счётчику [ChargeRouge]\n[WinDuel] Получить +5 к счётчику [ChargeRouge]",
+          "flavor": "Кто вообще решил, что это <b>хорошая</b> работа? Поднимите руки.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 2 [Binding] на следующий ход"
+                },
+                {
+                  "desc": "[OnSucceedAttack] При 10+ [ChargeRouge] потратить 10 [ChargeRouge], чтобы повторно использовать эту монету (1 раз за навык)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Внимание, пожалуйста! Объявляю, куда дальше движется бренд «Ле Руж».",
+          "desc": "[CantDuel]\n[SupportEnemy]\n\n[WhenUse] Все остальные союзники получают +10 к счётчику [ChargeRouge]",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ребрендинг",
+          "desc": "[CantDuel]\n[CantIdentify]\n\n[WhenUse] В конце хода убить всех оставшихся старших сотрудников «Ле Руж» и получить 1 [RougeManagerInterior] за каждого убитого старшего сотрудника «Ле Руж»\n- Дополнительно получить 1 заряд [RougeManagerInterior] за каждые 25% текущих ОЗ, оставшихся у этого старшего сотрудника «Ле Руж» (макс. 4)\n[EndBattle] На следующий ход призвать 3 старших сотрудника «Ле Руж»",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
     }
   ]
 }

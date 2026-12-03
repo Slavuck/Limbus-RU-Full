@@ -262,7 +262,7 @@
     },
     {
       "id": "limtochess_defense_preset_name_11",
-      "content": "Резонанс стихии защитного навыка: {0}+"
+      "content": "В очереди {0}+ навыков той же стихии"
     },
     {
       "id": "limtochess_defense_preset_name_12",
@@ -482,7 +482,7 @@
     },
     {
       "id": "limtochess_packselect_confirm_count",
-      "content": "{0}/{1}%"
+      "content": "{0}/{1}"
     },
     {
       "id": "limtochess_packselect_confirm_preview",
@@ -902,7 +902,7 @@
     },
     {
       "id": "limtochess_map_extra_roll_warning",
-      "content": "Лишний бросок вызывает Искажение Схемы"
+      "content": "Избыточные броски вызывают Искажение Схемы"
     },
     {
       "id": "limtochess_map_unreachable_room",
@@ -1078,7 +1078,7 @@
     },
     {
       "id": "limtochess_report_retry_button",
-      "content": "Повторить (осталось: {2})"
+      "content": "Повторить (осталось: <color=#6F87FF>{2}</color>)"
     },
     {
       "id": "limtochess_report_retry_button_unlimited",
@@ -1126,7 +1126,7 @@
     },
     {
       "id": "limtochess_final_count",
-      "content": "{0}<color=#a16a3b>/1</color>"
+      "content": "{0}<color=#a16a3b>/{1}</color>"
     },
     {
       "id": "limtochess_final_complete",
@@ -1302,7 +1302,7 @@
     },
     {
       "id": "limtochess_tempt_roll_cost",
-      "content": "Потерять броски: {1}"
+      "content": "Потерять броски кубика: {1}"
     },
     {
       "id": "limtochess_tempt_roll_free",
@@ -1750,7 +1750,7 @@
     },
     {
       "id": "limtochess_elite_fx_boss_desc",
-      "content": "В начале боя один противник с наибольшим запасом ОЗ получает +{0}% к максимуму ОЗ и наносит на {1}% больше урона"
+      "content": "В начале боя противник с наибольшим максимумом ОЗ получает +{0}% к максимуму ОЗ и наносит на {1}% больше урона"
     },
     {
       "id": "limtochess_elite_fx_brawl",
@@ -1782,7 +1782,7 @@
     },
     {
       "id": "limtochess_elite_fx_companion_desc",
-      "content": "Противники получают на {0}% больше урона от навыков и отражают {1}% итогового полученного урона в грешника"
+      "content": "Противники получают на {0}% больше урона от навыков; {1}% итогового полученного урона отражается на атаковавшего грешника"
     },
     {
       "id": "limtochess_elite_fx_intimidate",
@@ -1854,7 +1854,7 @@
     },
     {
       "id": "limtochess_event_effect_pack_random_grade",
-      "content": "Получить набор уровня {0}"
+      "content": "Получить случайный набор {0}-го уровня"
     },
     {
       "id": "limtochess_event_effect_pack_keyword_grade",
@@ -1890,7 +1890,7 @@
     },
     {
       "id": "limtochess_event_effect_swap_all_cost_up",
-      "content": "Заменить все Идентичности команды случайными\nСтупени синхронизации сохраняются. Шанс получить Идентичность ценой на 1 выше: {0}"
+      "content": "Заменить всю команду случайными Идентичностями\nУровень синхронизации сохранится; шанс повышения цены на 1 — {0}%"
     },
     {
       "id": "limtochess_event_effect_swap_one_random",
@@ -1902,7 +1902,7 @@
     },
     {
       "id": "limtochess_event_effect_pack_grade_open",
-      "content": "Потратить оставшиеся обновления ({0}) · получить набор уровня {1}"
+      "content": "Потратить {0} обновлений · получить случайный набор {1}-го уровня"
     },
     {
       "id": "limtochess_event_effect_pack_sync_tail",
@@ -1934,7 +1934,7 @@
     },
     {
       "id": "limtochess_event_effect_segment_pool",
-      "content": "В боях Схемы {0} появятся противники из набора «{1}»"
+      "content": "Добавлена Схема {0}"
     },
     {
       "id": "limtochess_event_effect_stage_unlock",
@@ -2618,7 +2618,7 @@
     },
     {
       "id": "limtochess_final_damage_row",
-      "content": "Нанесено {0} ({1}%) · Получено {2} · Убито {3} · Выходы на поле: {0}"
+      "content": "Нанесено {0} ({1}%) · Получено {2} · Убито {3} · Выходы на поле: {4}"
     },
     {
       "id": "limtochess_final_damage_row_deaths",
@@ -2666,7 +2666,7 @@
     },
     {
       "id": "limtochess_event_hardship_stacked",
-      "content": "Получено препятствие {0} — 1"
+      "content": "Полученные препятствия: {0} — {1}"
     },
     {
       "id": "limtochess_event_boss_current",
@@ -3782,7 +3782,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10116",
-      "content": "Использовать защитный навык вместо навыка 1, если счётчик Заряда ниже 7 и после расхода останется не меньше 60% ОЗ. Также использовать его при счётчике Заряда 15 или выше и ОЗ ниже 85%"
+      "content": "Использовать защитный навык вместо навыка 1, если счётчик Заряда меньше 7 и после оплаты стоимости в ОЗ останется не менее 60% ОЗ. Также использовать защитный навык, если счётчик Заряда больше 15 и ОЗ ниже 85%"
     },
     {
       "id": "limtochess_defense_identity_condition_10310",
@@ -3806,7 +3806,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10705",
-      "content": "Использовать защитный навык под атакой, если у бойца не больше 60% ОЗ, СД от −20 до 0 включительно и меньше 5 Погружения"
+      "content": "При выборе целью атаки использовать защитный навык, если ОЗ не ниже 60%, СД от −20 до 0 и собственного Погружения меньше 5"
     },
     {
       "id": "limtochess_defense_identity_condition_11005",
@@ -3826,7 +3826,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_11210",
-      "content": "Использовать защитный навык, если ОЗ не больше 40% и доступно Кровавое пиршество. В остальных случаях использовать его вместо навыка 1, если «Истощённого сердца» меньше 3 и после расхода Кровотечения останется не меньше 60% ОЗ"
+      "content": "Использовать защитный навык, если ОЗ ниже 40% и доступно Кровавое пиршество. Иначе использовать его вместо навыка 1, если «Истощённого сердца» меньше 3 и после оплаты Кровотечением останется не менее 60% ОЗ"
     },
     {
       "id": "limtochess_defense_identity_condition_11214",
@@ -3854,7 +3854,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10811",
-      "content": "Использовать защитный навык, если у одного из двух самых быстрых союзников Курокумо 70% ОЗ или меньше, а ни у кого из союзников нет Усиления защиты"
+      "content": "Использовать защитный навык, если у одного из двух самых быстрых союзников Курокумо не более 70% ОЗ и у него нет Усиления защиты"
     },
     {
       "id": "limtochess_defense_identity_condition_10815",
@@ -3870,7 +3870,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10410",
-      "content": "Использовать защитный навык под атакой, если после контратаки Красных глаз или Раскаяния всё ещё будет меньше 7"
+      "content": "При выборе целью атаки использовать защитный навык, если контратака даст этому бойцу меньше 7 Красных глаз или Раскаяния"
     },
     {
       "id": "limtochess_defense_identity_condition_11116",
@@ -3946,7 +3946,7 @@
     },
     {
       "id": "limtochess_egoreplace_sync_label",
-      "content": "Толкование фантазии"
+      "content": "Интерпретация фантазии"
     },
     {
       "id": "limtochess_report_to_formation_retry",
@@ -4095,6 +4095,442 @@
     {
       "id": "limtochess_pass_level_up_popup_name",
       "content": "Пропуск Схемосборки"
+    },
+    {
+      "id": "limtochess_packselect_toggle_fragment_count",
+      "content": "Осколок +{0}"
+    },
+    {
+      "id": "limtochess_packselect_toggle_fragment_generic_count",
+      "content": "Универсальный осколок +{0}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_gain",
+      "content": "Осколки {0}: +{1} ({2}/{3})"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_syncup",
+      "content": "Осколки {0}: +{1} → синхронизация до {2} ({3}/{4})"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap",
+      "content": "Осколки {0}: +{1} → синхронизация до {2}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap_generic",
+      "content": "Осколки {0}: +{1} → синхронизация до {2} · универсальный осколок +{3}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_keep_gain",
+      "content": "Осколки {0}: +{1} (в запасе: {2})"
+    },
+    {
+      "id": "limtochess_event_boss_name_leruse",
+      "content": "Директор бренда «Ле Руж»"
+    },
+    {
+      "id": "limtochess_affiliation_name_L_CORP",
+      "content": "L корп."
+    },
+    {
+      "id": "limtochess_confirm_personality_replace_title",
+      "content": "Заменить Идентичность"
+    },
+    {
+      "id": "limtochess_confirm_personality_replace_desc",
+      "content": "Заменить Идентичность {0}?"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_leruse",
+      "content": "[Рекомендуется: Рубящий · Обжорство]"
+    },
+    {
+      "id": "limtochess_egoaim_part_hold",
+      "content": "Наведите курсор, чтобы выбрать часть"
+    },
+    {
+      "id": "limtochess_egoaim_part_picking",
+      "content": "Выбор части"
+    },
+    {
+      "id": "limtochess_egoaim_part_closing",
+      "content": "Закрытие выбора части"
+    },
+    {
+      "id": "limtochess_egoaim_part_cancel",
+      "content": "Закрыть"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_CLEAR",
+      "content": "Победы"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_BOSS",
+      "content": "Боссы"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK",
+      "content": "Команда"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_COMPLETION",
+      "content": "Слаженность"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK_BUILDING",
+      "content": "Сборка"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_HARDSHIP",
+      "content": "Препятствия"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001001",
+      "content": "Одержите победу над боссом в Схеме 1"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001002",
+      "content": "Одержите победу над боссом в Схеме 2"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001003",
+      "content": "Одержите победу над боссом Схемы 3 {0} раз(а) (суммарно)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001005",
+      "content": "Одержите победу над боссом Схемы 4 {0} раз(а) (суммарно)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001008",
+      "content": "Одержите победу над боссом Схемы 5 {0} раз(а) (суммарно)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001012",
+      "content": "Победите в элитном бою {0} раз(а) (суммарно)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001013",
+      "content": "Победите в бою с боссом Схемы {0} раз(а) (суммарно)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002001",
+      "content": "Победите финального босса Дзюна"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002002",
+      "content": "Победите финального босса, появившегося после выбора «Музыка доносится откуда-то. У неё такой задорный ритм.» в событии с выбором"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002003",
+      "content": "Победите финального босса, появившегося после выбора «Вокруг сгущается тьма. Достану КПК и проверю время.» в событии с выбором"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002004",
+      "content": "Победите финального босса, появившегося после выбора «Слышно, как кто-то лает…» в событии с выбором"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002005",
+      "content": "Победите финального босса, появившегося после выбора «Прорезать облака.» в событии с выбором"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002006",
+      "content": "Победите финального босса, появившегося после выбора «Идти на зов колыбельной.» в событии с выбором"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003001",
+      "content": "Победите босса Схемы 5 с 8+ Идентичностями с ключевым словом Горение в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003002",
+      "content": "Победите босса Схемы 5 с 8+ Идентичностями с ключевым словом Кровотечение в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003003",
+      "content": "Победите босса Схемы 5 с 8+ Идентичностями с ключевым словом Дрожь в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003004",
+      "content": "Победите босса Схемы 5 с 8+ Идентичностями с ключевым словом Пролом в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003005",
+      "content": "Победите босса Схемы 5 с 8+ Идентичностями с ключевым словом Погружение в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003006",
+      "content": "Победите босса Схемы 5 с 8+ Идентичностями с ключевым словом Стойкость в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003007",
+      "content": "Победите босса Схемы 5 с 8+ Идентичностями с ключевым словом Заряд в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003008",
+      "content": "Победите босса Схемы 5 с 8+ Идентичностями, у которых по 2+ Рубящих навыка"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003009",
+      "content": "Победите босса Схемы 5 с 8+ Идентичностями, у которых по 2+ Пронзающих навыка"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003010",
+      "content": "Победите босса Схемы 5 с 8+ Идентичностями, у которых по 2+ Дробящих навыка"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003011",
+      "content": "Победите босса Схемы 5 с 6+ Идентичностями корпорации H в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003012",
+      "content": "Победите босса Схемы 5 с 6+ Идентичностями Дома пауков в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003013",
+      "content": "Победите босса Схемы 5 с 6+ Идентичностями Линии клинка в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003014",
+      "content": "Победите босса Схемы 5 с 6+ Идентичностями Сизифа в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003015",
+      "content": "Победите босса Схемы 5 с 4+ Идентичностями Ла Манчаленда в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003016",
+      "content": "Победите босса Схемы 5 с 4+ Идентичностями Большого пальца в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003017",
+      "content": "Победите босса Схемы 5 с 3+ Идентичностями Указательного пальца в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003018",
+      "content": "Победите босса Схемы 5 с 6+ Идентичностями Среднего пальца в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003019",
+      "content": "Победите босса Схемы 5 с 4+ Идентичностями Безымянного пальца в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003020",
+      "content": "Победите босса Схемы 5 с 3+ Идентичностями Рассветного офиса в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003021",
+      "content": "Победите босса Схемы 5 с 3+ Идентичностями Клинного офиса в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003022",
+      "content": "Победите босса Схемы 5 {0} раз(а) в прохождениях со случайной командой"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003025",
+      "content": "Победите босса Схемы 5 с ручной командой, где цена каждой стартовой Идентичности не выше 3"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003026",
+      "content": "Победите босса Схемы 5 с силой сборки ниже рекомендуемой"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003027",
+      "content": "Победите босса Схемы 5 с силой сборки 800+"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003028",
+      "content": "Победите босса Схемы 5 с силой сборки 1200+"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003029",
+      "content": "Победите босса Схемы 5 с силой сборки 1500+"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004001",
+      "content": "Победите босса Схемы 5 с 4+ Идентичностями IV уровня синхронизации в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004002",
+      "content": "Победите босса Схемы 5 с 6+ Идентичностями IV уровня синхронизации в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004003",
+      "content": "Победите босса Схемы 5 с 7+ Идентичностями IV уровня синхронизации в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004004",
+      "content": "Победите босса Схемы 5 с 8+ Идентичностями IV уровня синхронизации в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005001",
+      "content": "Победите босса Схемы 5 с Идентичностью И Сана IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005002",
+      "content": "Победите босса Схемы 5 с Идентичностью Фауста IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005003",
+      "content": "Победите босса Схемы 5 с Идентичностью Дон Кихота IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005004",
+      "content": "Победите босса Схемы 5 с Идентичностью Рёшу IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005005",
+      "content": "Победите босса Схемы 5 с Идентичностью Мёрсо IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005006",
+      "content": "Победите босса Схемы 5 с Идентичностью Хон Лу IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005007",
+      "content": "Победите босса Схемы 5 с Идентичностью Хитклиффа IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005008",
+      "content": "Победите босса Схемы 5 с Идентичностью Исмаэль IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005009",
+      "content": "Победите босса Схемы 5 с Идентичностью Родион IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005010",
+      "content": "Победите босса Схемы 5 с Идентичностью Синклера IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005011",
+      "content": "Победите босса Схемы 5 с Идентичностью Отис IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005012",
+      "content": "Победите босса Схемы 5 с Идентичностью Грегора IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006001",
+      "content": "Победите босса Схемы 5 с препятствием(ями)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006002",
+      "content": "Победите босса Схемы 5 с Искажением Схемы 5"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006003",
+      "content": "Победите босса Схемы 5 с препятствием(ями) и Искажением Схемы 5"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006004",
+      "content": "Дойдите до босса Схемы 5 без повторных попыток"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel",
+      "content": "Столкновение"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_rate",
+      "content": "Столкновение: {0}%"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_predicted",
+      "content": "Прогноз столкновения"
+    },
+    {
+      "id": "limtochess_egobar_hint_onesided",
+      "content": "Без противодействия"
+    },
+    {
+      "id": "limtochess_egobar_hint_auto_target",
+      "content": "Авто"
+    },
+    {
+      "id": "limtochess_ink_pass_tab_mission",
+      "content": "Достижения"
+    },
+    {
+      "id": "limtochess_egobar_notice_lack_item",
+      "content": "+{1} {0}"
+    },
+    {
+      "id": "limtochess_roominfo_retry_label",
+      "content": "Попытки"
+    },
+    {
+      "id": "limtochess_roominfo_retry_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_grade_badge",
+      "content": "{0}-{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner_joined",
+      "content": "В команде"
+    },
+    {
+      "id": "limtochess_ending_skip",
+      "content": "ПРОПУСТИТЬ"
+    },
+    {
+      "id": "limtochess_rerollrate_title",
+      "content": "Вероятности обновления наборов"
+    },
+    {
+      "id": "limtochess_rerollrate_desc",
+      "content": "Вероятность появления Идентичностей и ЭГО при обновлении набора.\nВероятности округлены вниз до сотых; их фактическая сумма равна 100%."
+    },
+    {
+      "id": "limtochess_rerollrate_head_rate",
+      "content": "Вероятности"
+    },
+    {
+      "id": "limtochess_map_hardship_run_notice",
+      "content": "※ Препятствия действуют во всех столкновениях этого прохождения Схемосборки."
+    },
+    {
+      "id": "limtochess_map_levelup_title",
+      "content": "УРОВЕНЬ ПОВЫШЕН"
+    },
+    {
+      "id": "limtochess_map_levelup_card_gain",
+      "content": "Ур. +{0}"
+    },
+    {
+      "id": "limtochess_rerollrate_head_ego",
+      "content": "Класс ЭГО"
+    },
+    {
+      "id": "limtochess_rerollrate_head_cost",
+      "content": "Цена Идентичности"
+    },
+    {
+      "id": "limtochess_report_attempt_no",
+      "content": "#{0}"
+    },
+    {
+      "id": "limtochess_report_attempt_title",
+      "content": "Повторить"
+    },
+    {
+      "id": "limtochess_battle_dealmeter_title",
+      "content": "Отображать шкалу нанесённого урона"
+    },
+    {
+      "id": "limtochess_battleprep_exit",
+      "content": "Выйти"
+    },
+    {
+      "id": "limtochess_confirm_replace_accept",
+      "content": "Заменить"
+    },
+    {
+      "id": "limtochess_confirm_replace_decline",
+      "content": "Не заменять"
+    },
+    {
+      "id": "limtochess_tempt_roll_count",
+      "content": "Броски кубиков"
     }
   ]
 }
