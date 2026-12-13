@@ -1,0 +1,609 @@
+{
+  "dataList": [
+    {
+      "id": 163801,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Стальные копыта",
+          "desc": "[WhenUse] Базовая сила +3 против целей с 6 и более единицами в сумме силы [Burst] и [Vibration]\n[DefeatDuel] Сила [Vibration] цели снижается на 2",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163802,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Разрывающее топтание",
+          "desc": "[WhenUse] Базовая сила +2 за каждые 4 единицы в сумме силы [Burst] и [Vibration] на цели (До 4)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 3 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Vibration] на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163803,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Прорывающая кавалерийная атака",
+          "desc": "[WhenUse] Базовая сила +2 против целей с 6 и более единицами в сумме силы [Burst] и [Vibration]\n[WhenUse] Все монеты этого навыка выпадают решками при -30 СД и ниже\n[DefeatDuel] Сила [Vibration] цели снижается на 2",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 8 [Burst] и повышает счётчик [Burst] на 5"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163804,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Растоптать и обезглавить",
+          "desc": "[WhenUse] Базовая сила +2 за каждые 4 единицы суммы ([Burst] + [Vibration]) у цели (максимум 4)\n- При 15+ ([Burst] + [Vibration]) по цели минус монетная мощность +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 2"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163805,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Мерзкие змеи... Я вас всех раздавлю...",
+          "desc": "[WhenUse] Базовая сила +2 за каждые 4 единицы суммы ([Burst] + [Vibration]) у главной цели (макс. 4)\n- Если сумма ([Burst] + [Vibration]) у главной цели 10+, сила минус-монет +1\n[DefeatDuel] Базовая сила −8\n[DefeatDuel] Наносит на 80% меньше урона, и урон этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит дополнительным целям 1 [SweptAwayWei] на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163806,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Стремительный прорыв обороны",
+          "desc": "[WhenUse] Базовая сила +2 за каждые 4 единицы в сумме силы [Burst] и [Vibration] на главной цели (До 6)\n[DefeatDuel] Базовая сила -5\n[DefeatDuel] Наносит на 80% меньше урона и не может оглушить целей",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 5 [Vibration] главной цели"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 3 [Vibration] одной дополнительной цели"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Накладывает 1 [SweptAwayWei] на дополнительные цели на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163807,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Вы не пройдёте...!",
+          "desc": "Нацеливается на врага с наименьшим потенциалом [Vibration]\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>Если у цели нет [Vibration],</color></mark></b></u> базовая сила −5\n[WhenUse] Базовая сила +1 за каждые 2 [Vibration] у цели (макс. 5)\n[BeforeAttack] <color=#ff6000><mark color=#ff000040><b><u>Если у цели нет [Vibration],</color></mark></b></u> наносит на 90% меньше урона\n[DefeatDuel] Базовая сила −4\n[DefeatDuel] Урон этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163808,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Безумный опустошающий марш",
+          "desc": "Наносит на 1% больше урона за каждый 1% потерянных ОЗ (максимум 80%)\n[BeforeAttack] При ОЗ 50% или ниже вес атаки дополнительно увеличивается на 2\n[BeforeAttack] Если у себя нет [LegStrengthHorse], этот навык наносит на 120% больше урона; на следующий ход получает 2 [Vulnerable]\n[DefeatDuel] Базовая сила -12\n[DefeatDuel] Наносит на 80% меньше урона и не может вызвать ошеломление цели",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 5 [Burst]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 5 [Burst] и повышает счётчик [Burst] на 5"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 5 [Vibration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 5 [Vibration] и повышает счётчик [Vibration] на 5"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] активирует [VibrationExplosion]; затем уменьшает счётчик [Vibration] цели на 1."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163901,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Фронтальный вихрь",
+          "desc": "[WhenUse] Сила монет +1 за каждые 5 [Laceration] на цели (До 2)\n[WhenUse] Получает 1 [SipOfAlcoholJin]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration] на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163902,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Техника пития залпом",
+          "desc": "[WhenUse] Сила монет +1 за каждые 5 [Laceration] на цели (До 2)\n[WhenUse] Получает 1 [SipOfAlcoholJin]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если на цели 5 и более [Laceration], то повышает счётчик [Laceration] на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163903,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Водопад",
+          "desc": "[WhenUse] Сила монет +1 против целей с 5 и более [Laceration]\n[WhenUse] Базовая сила +1 за каждое [DrunkBlood] на цели (До 2)\n[WinDuel] Получает 1 [SipOfAlcoholJin]\n[DefeatDuel] Теряет 2 [SipOfAlcoholJin]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик [Laceration] на 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163904,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Пьяное мастерство",
+          "desc": "[WhenUse] Сила монет +1 за каждые 5 [Laceration] на цели (До 2)\n[WhenUse] Базовая сила +1 за каждое [DrunkBlood] на цели (До 2)\n[WhenUse] Все монеты этого навыка становятся [SuperCoin] при 3 и более [SipOfAlcoholJin]\n[DefeatDuel] Наносит на 80% меньше урона и не может оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "На 1% больше урона за каждую единицу в сумме силы [Laceration] и счётчика [Laceration] цели (До 20%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если у себя 3 или более [SipOfAlcoholJin], повторно использует эту монету (один раз за навык)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163905,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Подлинный обезглавливающий смертельный удар【眞鎭終斬】",
+          "desc": "[WhenUse] Сила монет +5 за каждые 6 [Laceration] на цели (максимум 10)\n[WhenUse] Если у главной цели есть [DrunkBlood], все монеты этого навыка становятся [SuperCoin]\n[DefeatDuel] Наносит на 80% меньше урона и не может вызвать ошеломление цели",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Наносит на 1% больше урона за каждую единицу суммы силы [Laceration] и счётчика [Laceration] на цели (до 100%)"
+                },
+                {
+                  "desc": "На (Значение [DrunkBlood] на цели × 10)% больше урона (До 50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Получает 2 [SipOfAlcoholJin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит урон Похоти в размере (([DrunkBlood] на цели × 5)% от итогового урона этой монеты)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163906,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Пьяное прислонение",
+          "desc": "[WhenUse] Получает 100 щита за каждый [SipOfAlcoholJin] на себе (макс. 500)\n[WhenUse] Если у цели есть [DrunkBlood], накладывает 5 [Laceration]",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163907,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ответный пьяный удар",
+          "desc": "[DuelCounter]\n[WhenUse] Наносит на 20% больше урона за каждый [SipOfAlcoholJin] у себя (До 100%)\n[WhenUse] Наносит на 50% больше урона целям с [DrunkBlood]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [SlashResistDown] на следующий ход"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит урон Похоти в размере (([DrunkBlood] на цели × 5)% от итогового урона этой монеты)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163908,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Решающий подлинный обезглавливающий смертельный удар【眞-眞鎭終斬】",
+          "desc": "Нацеливается на Цзя Сичунь\n[CantChangeTarget]\n[WhenUse] Сила монет +1 против более медленных целей\n[WhenUse] Получает на следующий ход 1 [AttackUp] и 1 [Agility] за каждый [SipOfAlcoholJin] (До 3)\n[WinDuel] Количество целей +7",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Наносит на 1% больше урона за каждую единицу суммы силы [Laceration] и счётчика [Laceration] на цели (до 100%)"
+                },
+                {
+                  "desc": "На (Значение [DrunkBlood] на цели × 10)% больше урона (До 50%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 10 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит урон Похоти в размере (([DrunkBlood] на цели × 10)% от итогового урона этой монеты)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163909,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Обезглавливающее падение клинка【落醉斬】",
+          "desc": "[WhenUse] Базовая сила +1 за каждые 5 [Breath] на себе (до 2)\n[WhenUse] Сила монет +1 против более медленных целей",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Навык 「Решающий подлинный обезглавливающий смертельный удар 【眞-眞鎭終斬】」 наносит на 20% больше урона"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Повторно использует эту монету (максимум 5 раз)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163910,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Пьяный шаг в тени【醉影步】",
+          "desc": "[WhenUse] Базовая сила +6 за каждые 2 выживших союзника (максимум 12)\n[OnSucceedEvade] получает 3 [Breath]\n[EndBattle] получает +2 [Breath] счётчик",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "dataList": [
+    {
+      "id": 163501,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Зарождение весны",
+          "desc": "[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>Цель теряет 5 СД</color></mark></b></u>\n- Кроме целей с [FlowerLaurelWreathMirror]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Sinking] на 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Vibration] на 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163502,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Уход осени",
+          "desc": "[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>Цель теряет 5 СД</color></mark></b></u>\n- Кроме целей с [FlowerLaurelWreathMirror]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163503,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Кукла, мечтавшая стать человеком",
+          "desc": "[WhenUse] Итоговая сила +1 за каждые 3 единицы суммы (потенциал [Vibration] + потенциал [Sinking]) у цели (макс. 2)\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>Цель теряет 10 СД</color></mark></b></u>\n- Не действует на цели с [FlowerLaurelWreathMirror]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Нанести урон СД в размере потенциала [Sinking] на цели"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163504,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Человек, мечтавший стать куклой",
+          "desc": "[WideAreaRampage]\n[WhenUse] Итоговая сила +1 за каждые 3 единицы суммы (потенциал [Vibration] + потенциал [Sinking]) у главной цели (макс. 2)\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>Все цели теряют 10 СД</color></mark></b></u>\n- Не действует на цели с [FlowerLaurelWreathMirror]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает 5 [AlriuneSillageMirror]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает 5 [AlriuneSillageMirror]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Эта монета попадает по всем целям атаки"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163505,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ароматный лавровый венок",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>С этим навыком можно вступить в столкновение независимо от скорости</color></mark></b></u>\nЭтот навык не наносит урона и не активирует [Sinking] на цели\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>Накладывает на цель [FlowerLaurelWreathMirror] (один раз за ход)</color></mark></b></u>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Цель восстанавливает 20 СД"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163506,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "С надеждой вернуться в прах...",
+          "desc": "[WhenUse] Итоговая сила +1 за каждые 3 единицы суммы (потенциал [Vibration] + потенциал [Sinking]) у главной цели (макс. 8)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>Если у главной цели нет [FlowerLaurelWreathMirror], итоговая сила +5</color></mark></b></u>\n[DefeatDuel]\n- Наносит на 80% меньше урона\n- Урон этого навыка не может ошеломить цель\n- Не активирует [Sinking] на цели\n\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>Все цели теряют 10 СД</color></mark></b></u>\n- Не действует на цели с [FlowerLaurelWreathMirror]\n[EndSkillAll] Сбрасывает [AlriunePetal] на себе до 0",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Накладывает на цель потенциал [Vibration] в размере [AlriuneSillageMirror] (считается для каждой цели отдельно)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Накладывает на цель потенциал [Sinking] в размере [AlriuneSillageMirror] (считается для каждой цели отдельно)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163507,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "...В могилу вернётся вместе со всем, что жаждет жить",
+          "desc": "[CantDuel] [CantChangeTarget]\nЭтот навык не активирует защитный навык цели\nЕсли цель не находится ни в Срыве, ни в Коррозии, отменить эту атаку",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Нанести фиксированный урон в размере 120% максимальных ОЗ цели"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163508,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Когда цветы заменят все желания в сердцах...",
+          "desc": "С этим навыком можно вступить в столкновение независимо от скорости\nЭтот навык не наносит урона\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>Цель теряет 25 СД</color></mark></b></u>\n- Кроме целей с [FlowerLaurelWreathMirror]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наложить 10 [Sinking]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163601,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Горстка лепестков",
+          "desc": "Урон этого навыка фиксирован на 0",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Накладывает 1 [AlriuneSillageMirror]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Накладывает 1 [AlriuneSillageMirror]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Трещина в сердце",
+          "desc": "Урон этого навыка фиксирован на 0\n[WhenUse] Итоговая сила +1 за каждые 3 суммарного потенциала отрицательных эффектов на цели (макс. 2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 [Sinking]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Vulnerable] на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163603,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Опутывающее отчаяние",
+          "desc": "Урон этого навыка фиксирован на 0\n[WhenUse] Итоговая сила +1 за каждые 3 вида отрицательных эффектов на цели (макс. 3)\n[DefeatDuel]\n- Не активировать [Sinking] на цели",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Нанести урон СД в размере потенциала [Sinking] на цели</color></mark></b></u>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

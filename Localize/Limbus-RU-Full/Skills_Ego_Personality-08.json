@@ -1085,6 +1085,286 @@
           ]
         }
       ]
+    },
+    {
+      "id": 2081111,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Пролитые слёзы порченой крови",
+          "abName": "Инлун",
+          "desc": "При первом использовании за битву расходует на 10 меньше СД и на 2 меньше ресурсов ЭГО Чревоугодия, Уныния и Зависти\n[BeforeAttack] Получает 5 [Breath]\n[BeforeAttack] Получает +3 к счётчику [Breath]\n[BeforeAttack] Если у носителя есть [YesdragonHarpoon], итоговая сила +2\n[EndSkill] Получает 1 [YesdragonHarpoon]\n[EndSkill] В конце хода в течение 3 ходов теряет 10 СД",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin] Если у носителя есть [YesdragonHarpoon], эта монета получает итоговую силу +3"
+                },
+                {
+                  "desc": "[OnStartCoin] Расходует 10% ОЗ (включая щит) и наносит +30% урона (этим эффектом нельзя ошеломить или убить)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Пролитые слёзы порченой крови",
+          "abName": "Инлун",
+          "desc": "При первом использовании за битву расходует на 10 меньше СД и на 2 меньше ресурсов ЭГО Чревоугодия, Уныния и Зависти\n[BeforeAttack] Получает 5 [Breath]\n[BeforeAttack] Получает +3 к счётчику [Breath]\n[BeforeAttack] Если у носителя есть [YesdragonHarpoon], итоговая сила +2\n<style=\"highlight\">[BeforeAttack] Наносит +10% урона за каждую единицу веса атаки сверх числа фактических целей (в направляемых битвах — частей)</style>\n[EndSkill] Получает 1 [YesdragonHarpoon]\n[EndSkill] В конце хода в течение 3 ходов теряет 10 СД",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрывов</link></u></color> цели на 3<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] На следующий ход накладывает 1 [ShamrockTakeDamageUp] и 1 [AttackDmgDown]</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] Если у носителя есть [YesdragonHarpoon], эта монета получает итоговую силу +3<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] Расходует 10% ОЗ (включая щит) и наносит +30% урона (этим эффектом нельзя ошеломить или убить)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Накладывает 5 [YesdragonBlood]</style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Пролитые слёзы порченой крови",
+          "abName": "Инлун",
+          "desc": "При первом использовании за битву расходует на 10 меньше СД и на 2 меньше ресурсов ЭГО Чревоугодия, Уныния и Зависти\n[BeforeAttack] Получает 5 [Breath]\n[BeforeAttack] Получает +3 к счётчику [Breath]\n[BeforeAttack] Если у носителя есть [YesdragonHarpoon], итоговая сила +2\n[BeforeAttack] Наносит +<style=\"highlight\">15%</style> урона за каждую единицу веса атаки сверх числа фактических целей (в направляемых битвах — частей)\n[EndSkill] Получает 1 [YesdragonHarpoon]\n[EndSkill] В конце хода в течение 3 ходов теряет 10 СД",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрывов</link></u></color> цели на 3<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] На следующий ход накладывает 1 [ShamrockTakeDamageUp] и 1 [AttackDmgDown]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">+50% к критическому урону</style>"
+                },
+                {
+                  "desc": "[OnStartCoin] Если у носителя есть [YesdragonHarpoon], эта монета получает итоговую силу +3<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] Расходует 10% ОЗ (включая щит) и наносит +<style=\"highlight\">50</style>% урона (этим эффектом нельзя ошеломить или убить)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает 5 [YesdragonBlood]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2081121,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Пролитые слёзы порченой крови",
+          "abName": "Инлун",
+          "desc": "[CantIdentify]\nВыбирает цели случайно\n[WinDuel] Накладывает +1 к счётчику [Burst] на все цели\n[BeforeAttack] Получает 5 [Breath]\n[BeforeAttack] Получает +3 к счётчику [Breath]\n[BeforeAttack] Если у носителя есть [YesdragonHarpoon], вес атаки +3 и итоговая сила +2\n[BeforeAttack] Базовая сила −3 за каждую треснувшую монету (макс. −9)\n[EndSkill] Получает 1 [YesdragonHarpoon]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Эта монета получает итоговую силу +5"
+                },
+                {
+                  "desc": "[OnStartCoin] Расходует 51% текущих ОЗ носителя (включая щит; этим эффектом нельзя ошеломить или убить)\n[OnSucceedAttack] Наносит урон Чревоугодия в размере (потраченные ОЗ / 10)% от итогового урона этой монеты (макс. 20%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Пролитые слёзы порченой крови",
+          "abName": "Инлун",
+          "desc": "[CantIdentify]\nВыбирает цели случайно\n[WinDuel] Накладывает +1 к счётчику [Burst] на все цели\n[BeforeAttack] Получает 5 [Breath]\n[BeforeAttack] Получает +3 к счётчику [Breath]\n[BeforeAttack] Если у носителя есть [YesdragonHarpoon], вес атаки +3 и итоговая сила +2\n[BeforeAttack] Базовая сила −3 за каждую треснувшую монету (макс. −9)\n<style=\"highlight\">[BeforeAttack] Наносит +10% урона за каждую единицу веса атаки сверх числа фактических целей (в направляемых битвах — частей)</style>\n[EndSkill] Получает 1 [YesdragonHarpoon]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] На следующий ход накладывает 1 [ShamrockTakeDamageUp] и 1 [AttackDmgDown]</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "Эта монета получает итоговую силу +5<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] Расходует 51% текущих ОЗ носителя (включая щит; этим эффектом нельзя ошеломить или убить)\n[OnSucceedAttack] Наносит урон Чревоугодия в размере (потраченные ОЗ / 10)% от итогового урона этой монеты (макс. 20%)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрывов</link></u></color> цели на 3<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] На следующий ход получает 1 [AttackUp] (один раз за ход)</style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Накладывает 5 [YesdragonBlood]</style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Пролитые слёзы порченой крови",
+          "abName": "Инлун",
+          "desc": "[CantIdentify]\nВыбирает цели случайно\n[WinDuel] Накладывает +1 к счётчику [Burst] на все цели\n[BeforeAttack] Получает 5 [Breath]\n[BeforeAttack] Получает +3 к счётчику [Breath]\n[BeforeAttack] Если у носителя есть [YesdragonHarpoon], вес атаки +3 и итоговая сила +2\n[BeforeAttack] Базовая сила −3 за каждую треснувшую монету (макс. −9)\n[BeforeAttack] Наносит +<style=\"highlight\">15</style>% урона за каждую единицу веса атаки сверх числа фактических целей (в направляемых битвах — частей)\n[EndSkill] Получает 1 [YesdragonHarpoon]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] На следующий ход накладывает 1 [ShamrockTakeDamageUp] и 1 [AttackDmgDown]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "Эта монета получает итоговую силу +5<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">+50% к критическому урону</style>"
+                },
+                {
+                  "desc": "[OnStartCoin] Расходует 51% текущих ОЗ носителя (включая щит; этим эффектом нельзя ошеломить или убить)\n[OnSucceedAttack] Наносит урон Чревоугодия в размере (потраченные ОЗ / 10)% от итогового урона этой монеты (макс. 20%)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрывов</link></u></color> цели на 3<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] На следующий ход получает 1 [AttackUp] (один раз за ход)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает 5 [YesdragonBlood]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -2673,6 +2673,522 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1051601,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Зов змей【巳募】",
+          "desc": "[WhenUse] Получает +2 к счётчику [Breath]\n[WhenUse] Накладывает +2 к счётчику [Breath] на 2 других союзных Идентичностей <Стая «Хэйшоу» — ветвь «Сы»>, стоящих в расстановке раньше всех (2 раза за ход)\n[WinDuel] Накладывает +1 к счётчику [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Родя снимает 1 [BurstPoison] с цели"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Зов змей【巳募】",
+          "desc": "<style=\"highlight\">[WhenUse] При 6+ (потенциал [Breath] на носителе + потенциал [Burst] на цели) сила монеты +1</style>\n[WhenUse] Получает +2 к счётчику [Breath]\n[WhenUse] Накладывает +2 к счётчику [Breath] на 2 других союзных Идентичностей <Стая «Хэйшоу» — ветвь «Сы»>, стоящих в расстановке раньше всех (2 раза за ход)\n[WinDuel] Накладывает +1 к счётчику [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Накладывает 1 [SnakePoison]</style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Родя снимает 1 [BurstPoison] с цели<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Зов змей【巳募】",
+          "desc": "<style=\"highlight\">[WhenUse] Если у носителя есть [SnakeStance], итоговая сила +1\n[WhenUse] Сила монеты +1 за каждые 6 (потенциал [Breath] на носителе + потенциал [Burst] на цели) (макс. 2)</style>\n[WhenUse] Получает +2 к счётчику [Breath]\n[WhenUse] Накладывает +2 к счётчику [Breath] на 2 других союзных Идентичностей <Стая «Хэйшоу» — ветвь «Сы»>, стоящих в расстановке раньше всех (2 раза за ход)\n[WinDuel] Накладывает +1 к счётчику [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает 1 [SnakePoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] На следующий ход накладывает 1 [ParryingResultDown]</style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Родя снимает 1 [BurstPoison] с цели<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Змеиные клыки",
+          "desc": "[WhenUse] Получает +2 к счётчику [Breath]\n[WinDuel] Накладывает +1 к счётчику [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Грегор наносит [BurstPoison] на цель"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Получает 1 [SnakeStance]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Родя снимает 1 [BurstPoison] с цели"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Змеиные клыки",
+          "desc": "<style=\"highlight\">[WhenUse] При 6+ (потенциал [Breath] на носителе + потенциал [Burst] на цели) сила монеты +1</style>\n[WhenUse] Получает +2 к счётчику [Breath]\n[WinDuel] Накладывает +1 к счётчику [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color><style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] При 30+ потенциала [Breath] расходует 10 потенциала [Breath] на носителе, чтобы повторно использовать эту монету один раз (один раз за навык)</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Грегор наносит [BurstPoison] на цель<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Получает 1 [SnakeStance]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Родя снимает 1 [BurstPoison] с цели<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Змеиные клыки",
+          "desc": "<style=\"highlight\">[WhenUse] Если у носителя есть [SnakeStance], итоговая сила +1\n[WhenUse] Сила монеты +1 за каждые 6 (потенциал [Breath] на носителе + потенциал [Burst] на цели) (макс. 2)</style>\n[WhenUse] Получает +<style=\"highlight\">3</style> к счётчику [Breath]\n[WinDuel] Накладывает +1 к счётчику [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] На следующий ход накладывает 1 [DefenseDown]</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] При 30+ потенциала [Breath] расходует 10 потенциала [Breath] на носителе, чтобы повторно использовать эту монету один раз (один раз за навык)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Грегор наносит [BurstPoison] на цель<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Получает 1 [SnakeStance]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Родя снимает 1 [BurstPoison] с цели<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Наносит колющий урон в размере 10% от итогового урона этой монеты</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051603,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Удушающие змеиные кольца【絶巳絞殺】",
+          "desc": "[BeforeUse] При 15+ [SnakeHeatMeursault] вместо этого активируется «Смертоносная хаотичность змея-главаря»\n[WhenUse] Если у носителя есть [SnakeStance], итоговая сила +1\n[WhenUse] При 6+ (потенциал [Breath] на носителе + потенциал [Burst] на цели) сила монеты +1\n[WhenUse] Получает +3 к счётчику [Breath]\n[WhenUse] Получает 3 [SnakeStance]\n[WhenUse] Если у цели есть [BurstPoison], итоговая сила +1\n[WinDuel] Накладывает +1 к счётчику [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Накладывает 2 [SnakePoison]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Родя снимает 1 [BurstPoison] с цели"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Снижает [BurstPoison] на цели на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Грегор наносит [BurstPoison] на цель"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Родя снимает 1 [BurstPoison] с цели"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Удушающие змеиные кольца【絶巳絞殺】",
+          "desc": "[BeforeUse] При 15+ [SnakeHeatMeursault] вместо этого активируется «Смертоносная хаотичность змея-главаря»\n[WhenUse] Если у носителя есть [SnakeStance], итоговая сила +<style=\"highlight\">2</style>\n<style=\"highlight\">[WhenUse] Сила монеты +1 за каждые 6 (потенциал [Breath] на носителе + потенциал [Burst] на цели) (макс. 2)</style>\n<style=\"highlight\">[WhenUse] Наносит +(потенциал [Breath] на носителе)% урона (макс. 30%)</style>\n[WhenUse] Получает +3 к счётчику [Breath]\n[WhenUse] Получает 3 [SnakeStance]\n[WhenUse] Если у цели есть [BurstPoison], итоговая сила +1\n[WinDuel] Накладывает +1 к счётчику [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрывов</link></u></color> цели на 1<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Накладывает 2 [SnakePoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Родя снимает 1 [BurstPoison] с цели<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Наносит колющий урон в размере 10% от итогового урона этой монеты</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Снижает [BurstPoison] на цели на 1<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Грегор наносит [BurstPoison] на цель<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Родя снимает 1 [BurstPoison] с цели<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Наносит колющий урон в размере 20% от итогового урона этой монеты</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051604,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Обратный пинок【反蹴】",
+          "desc": "[CanDuelGuard]\n[StartBattle] На следующий ход получает 3 [SnakeStance]\n[StartBattle] Получает +2 к счётчику [Breath] (2 раза за ход)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Обратный пинок【反蹴】",
+          "desc": "[CanDuelGuard]\n[StartBattle] На следующий ход получает 3 [SnakeStance]\n[StartBattle] Получает +2 к счётчику [Breath] (2 раза за ход)\n<style=\"highlight\">[StartBattle] Получает 4 [Breath] (2 раза за ход)\n[WhenUse] При 10+ потенциала [Breath] сила монеты +1</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051605,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Смертоносная хаотичность змея-главаря【伯巳絶命巳亂】",
+          "desc": "[WideAreaRampage]\n[WhenUse] Если у носителя есть [SnakeStance], наносит +15% урона\n[WhenUse] При 6+ (потенциал [Breath] на носителе + потенциал [Burst] на цели) сила монеты +1\n[WhenUse] Получает +3 к счётчику [Breath]\n[WhenUse] Получает 3 [SnakeStance]\n[WinDuel] Накладывает +1 к счётчику [Burst] на все цели\n[EndSkill] Расходует 15 [SnakeHeatMeursault] на носителе\n[EndSkill] Накладывает 2 [SnakePoison] на все цели, по которым попал носитель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Снижает [BurstPoison] на цели на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Грегор наносит [BurstPoison] на цель"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Родя снимает 1 [BurstPoison] с цели"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 1"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Родя снимает 1 [BurstPoison] с цели"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 1"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Родя снимает 1 [BurstPoison] с цели"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Смертоносная хаотичность змея-главаря【伯巳絶命巳亂】",
+          "desc": "[WideAreaRampage]\n[WhenUse] Если у носителя есть [SnakeStance], наносит +<style=\"highlight\">30</style>% урона\n<style=\"highlight\">[WhenUse] Сила монеты +1 за каждые 6 (потенциал [Breath] на носителе + потенциал [Burst] на цели) (макс. 2)</style>\n<style=\"highlight\">[WhenUse] Наносит +(потенциал [Breath] на носителе)% урона (макс. 30%)</style>\n[WhenUse] Получает +3 к счётчику [Breath]\n[WhenUse] Получает 3 [SnakeStance]\n[WinDuel] Накладывает +1 к счётчику [Burst] на все цели\n[EndSkill] Расходует 15 [SnakeHeatMeursault] на носителе\n[EndSkill] Накладывает 2 [SnakePoison] на все цели, по которым попал носитель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрывов</link></u></color> цели на 2<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color><style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Снижает [BurstPoison] на цели на 1<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Грегор наносит [BurstPoison] на цель<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Родя снимает 1 [BurstPoison] с цели<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Наносит колющий урон в размере 10% от итогового урона этой монеты</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрывов</link></u></color> цели на 1<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Родя снимает 1 [BurstPoison] с цели<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Наносит колющий урон в размере 20% от итогового урона этой монеты</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрывов</link></u></color> цели на 1<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Родя снимает 1 [BurstPoison] с цели<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Наносит колющий урон в размере 30% от итогового урона этой монеты</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

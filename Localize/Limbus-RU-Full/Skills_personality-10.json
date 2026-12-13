@@ -3574,6 +3574,418 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1101801,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Фронтальный вихрь【前旋斬】",
+          "desc": "При сбросе этого навыка из самого левого слота получает 2 [Breath] и 3 [SipOfAlcoholAlly] (один раз за ход)\n\n[WhenUse] [Discard] другой навык в том же слоте навыков\n[WhenUse] Получает +1 к счётчику [Breath]",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Фронтальный вихрь【前旋斬】",
+          "desc": "При сбросе этого навыка из самого левого слота получает 2 [Breath] и 3 [SipOfAlcoholAlly] (один раз за ход)\n<style=\"highlight\">Если скорость носителя выше скорости цели на 2 или более, сила монеты +1</style>\n\n[WhenUse] [Discard] другой навык в том же слоте навыков\n[WhenUse] Получает +1 к счётчику [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрывов</link></u></color> цели на 1</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnStartCoin] Наносит +(потенциал [Breath] на носителе × счётчик [Breath] на носителе)% урона (макс. 10%)</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Фронтальный вихрь【前旋斬】",
+          "desc": "При сбросе этого навыка из самого левого слота получает 2 [Breath] и 3 [SipOfAlcoholAlly] (один раз за ход)\nЕсли скорость носителя выше скорости цели на 2 или более, сила монеты +1\n\n[WhenUse] [Discard] другой навык в том же слоте навыков\n<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 4 (потенциал [Breath] на носителе + потенциал [Burst] на цели) (макс. 3)</style>\n[WhenUse] Получает +1 к счётчику [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] <style=\"highlight\">на 2</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnStartCoin] Наносит +(потенциал [Breath] на носителе × счётчик [Breath] на носителе)% урона (макс. <style=\"highlight\">20%</style>)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101802,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Пьяное мастерство【取】",
+          "desc": "При сбросе этого навыка из самого левого слота получает 4 [SipOfAlcoholAlly]; на следующий ход получает 1 [Agility] (один раз за ход)\n\n[WhenUse] [Discard] другой навык в том же слоте навыков\n[WhenUse] Получает 2 [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получает 1 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] При 4+ [SipOfAlcoholAlly] повторно использует эту монету (один раз за навык)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Пьяное мастерство【取】",
+          "desc": "При сбросе этого навыка из самого левого слота получает 4 [SipOfAlcoholAlly]; на следующий ход получает 1 [Agility] (один раз за ход)\n<style=\"highlight\">Если скорость носителя выше скорости цели, сила столкновения +(разница в скорости) (макс. 4)</style>\n\n[WhenUse] [Discard] другой навык в том же слоте навыков\n[WhenUse] Получает 2 [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получить <style=\"highlight\">2</style> [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] При 4+ [SipOfAlcoholAlly] повторно использует эту монету (один раз за навык)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Пьяное мастерство【取】",
+          "desc": "При сбросе этого навыка из самого левого слота получает 4 [SipOfAlcoholAlly]; на следующий ход получает 1 [Agility] (один раз за ход)\nЕсли скорость носителя выше скорости цели, сила столкновения +(разница в скорости) (макс. 4)\n\n[WhenUse] [Discard] другой навык в том же слоте навыков\n<style=\"highlight\">[WhenUse] При 6+ (потенциал [Breath] на носителе + потенциал [Burst] на цели) сила монеты +1</style>\n[WhenUse] Получает 2 [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] <style=\"highlight\">на 2</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] При 4+ [SipOfAlcoholAlly] повторно использует эту монету (один раз за навык)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101803,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Подлинный обезглавливающий смертельный удар【眞鎭終斬】",
+          "desc": "При сбросе этого навыка из самого левого слота получает 2 [ResultEnhancement] и 6 [SipOfAlcoholAlly] (один раз за ход)\nЕсли скорость носителя выше скорости цели на 2 или более, сила монеты +1\n\n[TurnStartBattle] Если ни в одном слоте навыков нет «Пьяный сон, безудержная рябь», а у носителя есть и [Hoegwangbanjo], и [DrunkAwakeningAlly], этот навык заменяется на «Пьяный сон, безудержная рябь» (один раз за ход; приоритет у навыка в нижнем ряду самого левого слота на панели управления)\n[BeforeUse] Если у носителя есть [DrunkAwakeningAlly], вместо этого используется «Решающий подлинный обезглавливающий смертельный удар» (один раз за ход)\n\n[WhenUse] [Discard] другой навык в том же слоте навыков\n[WhenUse] При 6+ (потенциал [Breath] на носителе + потенциал [Burst] на цели) сила монеты +1\n[WhenUse] Если у носителя есть [SamjaeGeombeop], итоговая сила +1 и все монеты становятся [SuperCoin]\n[WhenUse] Получает 3 [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "+30% наносимого урона"
+                },
+                {
+                  "desc": "[OnStartCoin] Наносит +(потенциал [Breath] на носителе × счётчик [Breath] на носителе)% урона (макс. 60%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит урон Гордыни в размере 10% от итогового урона этой монеты"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Подлинный обезглавливающий смертельный удар【眞鎭終斬】",
+          "desc": "При сбросе этого навыка из самого левого слота получает 2 [ResultEnhancement] и 6 [SipOfAlcoholAlly] (один раз за ход)\nЕсли скорость носителя выше скорости цели на 2 или более, сила монеты +1\n\n[TurnStartBattle] Если ни в одном слоте навыков нет «Пьяный сон, безудержная рябь», а у носителя есть и [Hoegwangbanjo], и [DrunkAwakeningAlly], этот навык заменяется на «Пьяный сон, безудержная рябь» (один раз за ход; приоритет у навыка в нижнем ряду самого левого слота на панели управления)\n[BeforeUse] Если у носителя есть [DrunkAwakeningAlly], вместо этого используется «Решающий подлинный обезглавливающий смертельный удар» (один раз за ход)\n\n[WhenUse] [Discard] другой навык в том же слоте навыков\n<style=\"highlight\">[WhenUse] Сила монеты +1 за каждые 6 (потенциал [Breath] на носителе + потенциал [Burst] на цели) (макс. 2)</style>\n[WhenUse] Если у носителя есть [SamjaeGeombeop], итоговая сила +1 и все монеты становятся [SuperCoin]\n[WhenUse] Получает 3 [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] <style=\"highlight\">на 2</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Наносит +<style=\"highlight\">40</style>% урона"
+                },
+                {
+                  "desc": "[OnStartCoin] Наносит +(потенциал [Breath] на носителе × счётчик [Breath] на носителе)% урона (макс. <style=\"highlight\">100%</style>)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит урон Гордыни в размере <style=\"highlight\">20</style>% от итогового урона этой монеты"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101804,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Пьяный шаг в тени【醉影步】",
+          "desc": "[StartBattle] [Discard] другой навык в том же слоте навыков\n\n[OnSucceedEvade] На следующий ход получает 1 [Agility] (один раз за ход)\n\n[OnBattleEnd] Расходует [SamjaeGeombeop], чтобы восстановить 8 СД (один раз за ход)\n- Если при восстановлении СД от этого эффекта у носителя уже был максимум СД, на следующий ход получает 1 [SlashResultUp]",
+          "coinlist": [
+            {}
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Пьяный шаг в тени【醉影步】",
+          "desc": "<style=\"highlight\">Если скорость носителя выше скорости атакующего на 2 или более, сила монеты +1</style>\n[StartBattle] [Discard] другой навык в том же слоте навыков\n\n[OnSucceedEvade] На следующий ход получает 1 [Agility] (один раз за ход)\n\n[OnBattleEnd] Расходует [SamjaeGeombeop], чтобы восстановить 8 СД (один раз за ход)\n- Если при восстановлении СД от этого эффекта у носителя уже был максимум СД, на следующий ход получает 1 [SlashResultUp]",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101805,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Решающий подлинный обезглавливающий смертельный удар【眞-眞鎭終斬】",
+          "desc": "Внешние эффекты не могут вызвать повторное использование этого навыка\n\n[WhenUse] Итоговая сила +1 за каждые 6 (потенциал [Breath] на носителе + потенциал [Burst] на всех целях этой атаки) (макс. 2)\n[WhenUse] Наносит главной цели +50% урона за каждую единицу веса атаки сверх числа фактических целей (в направляемых битвах — частей)\n[WhenUse] Получает 4 [Breath]\n\n[EndSkill] Расходует все [Agility], [SamjaeGeombeop] и [DrunkAwakeningAlly]\n[EndSkill] Получает [Hoegwangbanjo] (один раз за битву)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin] Если у носителя есть:\n- [Agility]: наносит главной цели +([Agility] на носителе × 20)% урона (макс. 60%)\n- [SamjaeGeombeop]: эта монета получает итоговую силу +3\n- [DrunkAwakeningAlly]: +0,3 к сопротивлению рубящему урону главной цели до конца атаки",
+                  "summary": "[OnStartCoin] Если у носителя есть [Agility], [SamjaeGeombeop] и [DrunkAwakeningAlly], наносит больше урона, получает итоговую силу и ослабляет главную цель к рубящему урону соответственно"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 5 [Burst] и повышает счётчик [Burst] на 3"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит урон Гордыни в размере 10% от итогового урона этой монеты"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Решающий подлинный обезглавливающий смертельный удар【眞-眞鎭終斬】",
+          "desc": "Внешние эффекты не могут вызвать повторное использование этого навыка\n\n[WhenUse] Итоговая сила +1 за каждые 6 (потенциал [Breath] на носителе + потенциал [Burst] на всех целях этой атаки) (макс. <style=\"highlight\">4</style>)\n[WhenUse] Наносит главной цели +50% урона за каждую единицу веса атаки сверх числа фактических целей (в направляемых битвах — частей)\n[WhenUse] Получает 4 [Breath]\n\n[EndSkill] Расходует все [Agility], [SamjaeGeombeop] и [DrunkAwakeningAlly]\n[EndSkill] Получает [Hoegwangbanjo] (один раз за битву)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin] Если у носителя есть:\n- [Agility]: наносит главной цели +([Agility] на носителе × <style=\"highlight\">30</style>)% урона (макс. 60%)\n- [SamjaeGeombeop]: эта монета получает итоговую силу +<style=\"highlight\">4</style>\n- [DrunkAwakeningAlly]: +<style=\"highlight\">0,5</style> к сопротивлению рубящему урону главной цели до конца атаки",
+                  "summary": "[OnStartCoin] Если у носителя есть [Agility], [SamjaeGeombeop] и [DrunkAwakeningAlly], наносит больше урона, получает итоговую силу и ослабляет главную цель к рубящему урону соответственно"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 5 [Burst] и повышает счётчик [Burst] на 3"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит урон Гордыни в размере <style=\"highlight\">20</style>% от итогового урона этой монеты"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101806,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Пьяный сон, безудержная рябь【醉睡浪浪】",
+          "desc": "На этот навык не действует [Discard]\n\n[BeforeUse] Если у носителя нет [DrunkAwakeningAlly], этот навык заменяется на «Подлинный обезглавливающий смертельный удар»\n\n[WhenUse] Сила столкновения +(число видов негативных эффектов на главной цели / 2) (макс. 2)\n[WhenUse] Сила монеты +1 за каждые 6 (потенциал [Breath] на носителе + потенциал [Burst] на всех целях этой атаки) (макс. 3)\n[WhenUse] Наносит главной цели +20% урона за каждую единицу веса атаки сверх числа фактических целей (в направляемых битвах — частей)\n[WhenUse] Получает 6 [Breath]\n[WhenUse] На следующий ход получает 1 [Agility]\n\n[EndSkill] Расходует все [Hoegwangbanjo] и [DrunkAwakeningAlly]",
+          "flavor": "Тайное искусство Пьяной ладони и вершина её мастерства. Говорят, в Городе его унаследовали лишь две души.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 5 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin]\n- Наносит главной цели +40% урона\n- Эта монета получает итоговую силу +3\n- +0,3 к сопротивлению рубящему урону главной цели до конца атаки"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит урон Гордыни в размере 10% от итогового урона этой монеты"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Vulnerable] на следующий ход"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Пьяный сон, безудержная рябь【醉睡浪浪】",
+          "desc": "На этот навык не действует [Discard]\n\n[BeforeUse] Если у носителя нет [DrunkAwakeningAlly], этот навык заменяется на «Подлинный обезглавливающий смертельный удар»\n\n[WhenUse] Сила столкновения +(<style=\"highlight\">число видов негативных эффектов на главной цели</style>) (макс. 2)\n[WhenUse] Сила монеты +1 за каждые 6 (потенциал [Breath] на носителе + потенциал [Burst] на всех целях этой атаки) (макс. <style=\"highlight\">4</style>)\n[WhenUse] Наносит главной цели +<style=\"highlight\">40%</style> урона за каждую единицу веса атаки сверх числа фактических целей (в направляемых битвах — частей)\n[WhenUse] Получает 6 [Breath]\n[WhenUse] На следующий ход получает <style=\"highlight\">2</style> [Agility]\n\n[EndSkill] Расходует все [Hoegwangbanjo] и [DrunkAwakeningAlly]",
+          "flavor": "Тайное искусство Пьяной ладони и вершина её мастерства. Говорят, в Городе его унаследовали лишь две души.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает <style=\"highlight\">+4</style> к счётчику [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 5 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin]\n- Наносит главной цели +<style=\"highlight\">60%</style> урона\n- Эта монета получает итоговую силу +<style=\"highlight\">4</style>\n- +<style=\"highlight\">0,5</style> к сопротивлению рубящему урону главной цели до конца атаки"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит урон Гордыни в размере <style=\"highlight\">20</style>% от итогового урона этой монеты"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Vulnerable] на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

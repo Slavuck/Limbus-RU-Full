@@ -501,6 +501,14 @@
       "content": "Фрагмент"
     },
     {
+      "id": "limtochess_packselect_toggle_fragment_count",
+      "content": "Осколок +{0}"
+    },
+    {
+      "id": "limtochess_packselect_toggle_fragment_generic_count",
+      "content": "Универсальный осколок +{0}"
+    },
+    {
       "id": "limtochess_packselect_toggle_syncup",
       "content": "Синхронизация"
     },
@@ -547,6 +555,26 @@
     {
       "id": "limtochess_packselect_summary_fragment_generic",
       "content": "Грешник {0} получает универсальные фрагменты: +{1}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_gain",
+      "content": "Осколки {0}: +{1} ({2}/{3})"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_syncup",
+      "content": "Осколки {0}: +{1} → синхронизация до {2} ({3}/{4})"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap",
+      "content": "Осколки {0}: +{1} → синхронизация до {2}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap_generic",
+      "content": "Осколки {0}: +{1} → синхронизация до {2} · универсальный осколок +{3}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_keep_gain",
+      "content": "Осколки {0}: +{1} (в запасе: {2})"
     },
     {
       "id": "limtochess_packselect_summary_none",
@@ -602,7 +630,7 @@
     },
     {
       "id": "limtochess_roster_replace_note",
-      "content": "Достигнут предел размера команды для этой Схемы ({0}). Уберите бойцов: {1}."
+      "content": "Достигнут предел размера команды текущей Схемы ({0}). Уберите Грешников: {1}."
     },
     {
       "id": "limtochess_confirm_unclaimed_title",
@@ -718,7 +746,7 @@
     },
     {
       "id": "limtochess_confirm_reward_rest_generic",
-      "content": "На этой Передышке ещё можно потратить универсальные фрагменты ({0}), максимум {1} раз.\nПолучение награды завершит Передышку. После этого фрагменты здесь потратить не удастся."
+      "content": "У вас ещё остались универсальные осколки, которые можно потратить.\nПолучение награды Передышки завершает передышку, поэтому потом потратить их здесь не удастся."
     },
     {
       "id": "limtochess_confirm_ego_replace_title",
@@ -1299,14 +1327,6 @@
     {
       "id": "limtochess_tempt_skip_desc",
       "content": "Сохранить текущую команду."
-    },
-    {
-      "id": "limtochess_tempt_roll_cost",
-      "content": "Потерять броски кубика: {1}"
-    },
-    {
-      "id": "limtochess_tempt_roll_free",
-      "content": "Броски сохраняются"
     },
     {
       "id": "limtochess_tempt_roll_penalty",
@@ -2005,6 +2025,10 @@
       "content": "Клан Курокумо"
     },
     {
+      "id": "limtochess_event_boss_name_leruse",
+      "content": "Директор бренда «Ле Руж»"
+    },
+    {
       "id": "limtochess_event_skip_text",
       "content": "1 случайный штраф (потеря СД, фрагментов, ОЗ, уровня атаки или силы столкновения)"
     },
@@ -2398,7 +2422,7 @@
     },
     {
       "id": "limtochess_sync_generic_cost",
-      "content": " · Универсальные фрагменты: {0}"
+      "content": " · Универсальные осколки: {0}"
     },
     {
       "id": "limtochess_pack_outcome_fill",
@@ -2414,11 +2438,11 @@
     },
     {
       "id": "limtochess_pack_outcome_fragment_up",
-      "content": "Фрагменты +{0} ({1}/{2}) · синхронизация {3} → {4}"
+      "content": "Осколки +{0} ({1}/{2}) · синхронизация {3} → {4}"
     },
     {
       "id": "limtochess_reward_fragment_up",
-      "content": "Фрагменты +{0} · синхронизация {1} → {2}"
+      "content": "Осколки +{0} · синхронизация {1} → {2}"
     },
     {
       "id": "limtochess_cost_label",
@@ -2427,6 +2451,10 @@
     {
       "id": "limtochess_affiliation_tail",
       "content": " · Фракция «{0}»"
+    },
+    {
+      "id": "limtochess_affiliation_name_L_CORP",
+      "content": "L корп."
     },
     {
       "id": "limtochess_start_topcost_block_hint",
@@ -2769,6 +2797,14 @@
       "content": "Заменить ЭГО грешника {0}?"
     },
     {
+      "id": "limtochess_confirm_personality_replace_title",
+      "content": "Заменить Идентичность"
+    },
+    {
+      "id": "limtochess_confirm_personality_replace_desc",
+      "content": "Заменить Идентичность {0}?"
+    },
+    {
       "id": "limtochess_notice_reroll_charged",
       "content": "Начислено обновлений: {0}."
     },
@@ -2810,7 +2846,7 @@
     },
     {
       "id": "limtochess_roster_replace_desc",
-      "content": "В этой Схеме можно держать до {0} Идентичностей. После набора в команде будет {1}.\nУбранные Идентичности теряют экипированные ЭГО. Часть их фрагментов сохранится в зависимости от ступени синхронизации. Если вернуть Идентичность в команду, она получит сохранённые фрагменты."
+      "content": "В этой Схеме можно держать до {0} Идентичностей. После набора в команде будет {1}.\nОсколки убранных Идентичностей сохраняются в зависимости от ступени синхронизации. Сохранённые осколки применятся, если снова нанять этого Грешника."
     },
     {
       "id": "limtochess_roster_replace_confirm",
@@ -3062,7 +3098,7 @@
     },
     {
       "id": "limtochess_roominfo_section_packs",
-      "content": "Доступные наборы"
+      "content": "Награды за победу: доступные наборы"
     },
     {
       "id": "limtochess_roominfo_effect_name_reroll_segment",
@@ -3901,6 +3937,10 @@
       "content": "Использовать защитный навык, если ни с одним союзником нет Связующей нити"
     },
     {
+      "id": "limtochess_defense_identity_condition_10516",
+      "content": "Использовать защитный навык вместо навыка 1, если Змееподобных рук нет и они не появятся на следующий ход"
+    },
+    {
       "id": "limtochess_defense_identity_retreat_support",
       "content": "Когда можно отступить за счёт эффекта поддержки Измаил"
     },
@@ -4089,58 +4129,6 @@
       "content": "[Рекомендуется: Рубящий · Гордыня]"
     },
     {
-      "id": "limtochess_pass_level_up_popup_title",
-      "content": "Новый уровень пропуска"
-    },
-    {
-      "id": "limtochess_pass_level_up_popup_name",
-      "content": "Пропуск Схемосборки"
-    },
-    {
-      "id": "limtochess_packselect_toggle_fragment_count",
-      "content": "Осколок +{0}"
-    },
-    {
-      "id": "limtochess_packselect_toggle_fragment_generic_count",
-      "content": "Универсальный осколок +{0}"
-    },
-    {
-      "id": "limtochess_packselect_summary_fragment_gain",
-      "content": "Осколки {0}: +{1} ({2}/{3})"
-    },
-    {
-      "id": "limtochess_packselect_summary_fragment_syncup",
-      "content": "Осколки {0}: +{1} → синхронизация до {2} ({3}/{4})"
-    },
-    {
-      "id": "limtochess_packselect_summary_fragment_synccap",
-      "content": "Осколки {0}: +{1} → синхронизация до {2}"
-    },
-    {
-      "id": "limtochess_packselect_summary_fragment_synccap_generic",
-      "content": "Осколки {0}: +{1} → синхронизация до {2} · универсальный осколок +{3}"
-    },
-    {
-      "id": "limtochess_packselect_summary_fragment_keep_gain",
-      "content": "Осколки {0}: +{1} (в запасе: {2})"
-    },
-    {
-      "id": "limtochess_event_boss_name_leruse",
-      "content": "Директор бренда «Ле Руж»"
-    },
-    {
-      "id": "limtochess_affiliation_name_L_CORP",
-      "content": "L корп."
-    },
-    {
-      "id": "limtochess_confirm_personality_replace_title",
-      "content": "Заменить Идентичность"
-    },
-    {
-      "id": "limtochess_confirm_personality_replace_desc",
-      "content": "Заменить Идентичность {0}?"
-    },
-    {
       "id": "limtochess_event_boss_weakness_leruse",
       "content": "[Рекомендуется: Рубящий · Обжорство]"
     },
@@ -4183,6 +4171,10 @@
     {
       "id": "limtochess_mission_category_title_SCHEMA_CRAFT_HARDSHIP",
       "content": "Препятствия"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_BATTLE",
+      "content": "Бой"
     },
     {
       "id": "mission_ui_condition_tags_401001001",
@@ -4409,6 +4401,42 @@
       "content": "Победите босса Схемы 5 с Идентичностью Грегора IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
     },
     {
+      "id": "mission_ui_condition_tags_401005013",
+      "content": "За одно прохождение пройти бой с боссом Схемы 5, обновив наборы 5 раз или больше"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005014",
+      "content": "За одно прохождение пройти бой с боссом Схемы 5, обновив наборы 10 раз или больше"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005015",
+      "content": "За одно прохождение пройти бой с боссом Схемы 5, обновив наборы 15 раз или больше"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005017",
+      "content": "За одно прохождение пройти бой с боссом Схемы 5, обновив Идентичности 5 раз или больше"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005018",
+      "content": "За одно прохождение пройти бой с боссом Схемы 5, обновив Идентичности 10 раз или больше"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005019",
+      "content": "За одно прохождение пройти бой с боссом Схемы 5, обновив Идентичности 15 раз или больше"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005020",
+      "content": "За одно прохождение пройти бой с боссом Схемы 5, ни разу не обновив Идентичности"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005025",
+      "content": "Пройти бой с боссом Схемы 5 теми Идентичностями, с которыми началось прохождение со случайной командой (запасные не учитываются; при замене задание невыполнимо)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005026",
+      "content": "Пройти бой с боссом Схемы 5, выбрав вариант [Сесть в автобус.] в событии выбора [Пустая остановка]"
+    },
+    {
       "id": "mission_ui_condition_tags_401006001",
       "content": "Победите босса Схемы 5 с препятствием(ями)"
     },
@@ -4423,6 +4451,30 @@
     {
       "id": "mission_ui_condition_tags_401006004",
       "content": "Дойдите до босса Схемы 5 без повторных попыток"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007002",
+      "content": "За одно прохождение победить не менее 30 врагов одной Идентичностью"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007003",
+      "content": "Пройти бой с боссом Схемы 5, где одна Идентичность нанесла 50% или больше всего урона союзников в этом бою"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007004",
+      "content": "Победить 3 или больше врагов за одно применение ЭГО"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007005",
+      "content": "Пройти бой с боссом Схемы 5, применив ЭГО 5 или больше раз"
+    },
+    {
+      "id": "limtochess_pass_level_up_popup_title",
+      "content": "Новый уровень пропуска"
+    },
+    {
+      "id": "limtochess_pass_level_up_popup_name",
+      "content": "Пропуск Схемосборки"
     },
     {
       "id": "limtochess_egobar_hint_duel",
@@ -4513,8 +4565,12 @@
       "content": "Повторить"
     },
     {
+      "id": "limtochess_card_season",
+      "content": "СЕЗОН {0}"
+    },
+    {
       "id": "limtochess_battle_dealmeter_title",
-      "content": "Отображать шкалу нанесённого урона"
+      "content": "Отображать таблицу урона"
     },
     {
       "id": "limtochess_battleprep_exit",
@@ -4526,11 +4582,359 @@
     },
     {
       "id": "limtochess_confirm_replace_decline",
-      "content": "Не заменять"
+      "content": "Отмена"
     },
     {
       "id": "limtochess_tempt_roll_count",
       "content": "Броски кубиков"
+    },
+    {
+      "id": "limtochess_option_retry_left_label",
+      "content": "Осталось попыток:"
+    },
+    {
+      "id": "limtochess_packselect_toggle_ego_fragment",
+      "content": "Получить осколками"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_replace_gain",
+      "content": "Заменить ЭГО {0} · Универсальный осколок ЭГО +{1}"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_fragment",
+      "content": "{0} сохраняет текущее ЭГО · Универсальный осколок ЭГО +{1}"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_replace",
+      "content": "Заменить"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_fragment",
+      "content": "Получить осколками"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_fragment_desc",
+      "content": "Заменить ЭГО {0}?\nВ любом случае вы получите универсальных осколков ЭГО: {1}."
+    },
+    {
+      "id": "limtochess_ego_choice_warning_fragment",
+      "content": "Невыбранное ЭГО будет получено в виде универсальных осколков ЭГО."
+    },
+    {
+      "id": "limtochess_notice_ego_fragment_gain",
+      "content": "Получено универсальных осколков ЭГО: {0}. (В наличии: {1})"
+    },
+    {
+      "id": "limtochess_rest_egofragment_use",
+      "content": "Толкование фантазии ЭГО"
+    },
+    {
+      "id": "limtochess_rest_egofragment_count",
+      "content": "Универсальных осколков ЭГО: {0}"
+    },
+    {
+      "id": "limtochess_egogrowth_title",
+      "content": "Толкование фантазии ЭГО"
+    },
+    {
+      "id": "limtochess_egogrowth_desc",
+      "content": "Выберите экипированное ЭГО и повысьте его ступень толкования фантазии за универсальные осколки ЭГО.\nПовышенная ступень сохранится только на это прохождение Схемосборки."
+    },
+    {
+      "id": "limtochess_egogrowth_slot_change",
+      "content": "Толкование {0} ▶ {1}"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_max",
+      "content": "Толкование {0} (макс.)"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_cost",
+      "content": "Нужно универсальных осколков ЭГО: {0}"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_cost_short",
+      "content": "Нужно универсальных осколков ЭГО: {0} (не хватает)"
+    },
+    {
+      "id": "limtochess_egogrowth_notice_max",
+      "content": "Уже максимальная ступень толкования."
+    },
+    {
+      "id": "limtochess_egogrowth_notice_short",
+      "content": "Не хватает универсальных осколков ЭГО."
+    },
+    {
+      "id": "limtochess_egogrowth_confirm",
+      "content": "Связка"
+    },
+    {
+      "id": "limtochess_egogrowth_close",
+      "content": "Закрыть"
+    },
+    {
+      "id": "limtochess_notice_ego_rolls_used_up",
+      "content": "Обновления ЭГО закончились."
+    },
+    {
+      "id": "limtochess_ink_start_ego_title",
+      "content": "Случайный набор ЭГО"
+    },
+    {
+      "id": "limtochess_ink_start_ego_cost",
+      "content": "Цена {0}/{1}"
+    },
+    {
+      "id": "limtochess_ink_start_ego_sub",
+      "content": "{0} · {1}"
+    },
+    {
+      "id": "limtochess_ink_start_ego_kept",
+      "content": "Экипируется при добавлении"
+    },
+    {
+      "id": "limtochess_ink_start_ego_reroll",
+      "content": "Обновить ЭГО"
+    },
+    {
+      "id": "limtochess_ink_start_ego_resource_demand",
+      "content": "Выработка / нужно ресурсов"
+    },
+    {
+      "id": "limtochess_ink_start_ego_info",
+      "content": "· Случайный набор ЭГО выбирает ЭГО случайно в пределах цены {0}.\n· Случайный набор ЭГО можно получить до {1} раз, включая первый выбор.\n· ЭГО грешников, не вошедших в команду, будет экипировано при их добавлении в команду."
+    },
+    {
+      "id": "limtochess_reward_fragment_syncup",
+      "content": "Выберите для синхронизации"
+    },
+    {
+      "id": "limtochess_ink_start_cost_bonus_info",
+      "content": "· Бонус Схемы {0}: следующее обновление случайной команды выберет Идентичности в пределах цены {1}."
+    },
+    {
+      "id": "limtochess_packselect_ego_fragments_label",
+      "content": "Универсальные осколки ЭГО"
+    },
+    {
+      "id": "limtochess_event_effect_ego_sinner_pick",
+      "content": "Выберите Идентичность из команды. Затем из не более чем {0} подходящих ей ЭГО выберите одно для экипировки."
+    },
+    {
+      "id": "limtochess_event_effect_ego_any_sinner_pick",
+      "content": "Выберите грешника. Затем из не более чем {0} случайных ЭГО этого грешника выберите одно для экипировки."
+    },
+    {
+      "id": "limtochess_event_pick_ego_sinner",
+      "content": "Выберите грешника, которому достанется ЭГО."
+    },
+    {
+      "id": "limtochess_event_pick_ego_any_sinner",
+      "content": "Выберите грешника, который получит ЭГО. ЭГО грешников, не вошедших в команду, будет сохранено и экипировано при их добавлении в команду."
+    },
+    {
+      "id": "limtochess_event_pick_ego_store",
+      "content": "Выберите ЭГО для хранения. При добавлении соответствующего грешника в команду оно будет экипировано автоматически."
+    },
+    {
+      "id": "limtochess_event_unrecruited_sinner",
+      "content": "{0} · Не в команде"
+    },
+    {
+      "id": "limtochess_event_unrecruited",
+      "content": "Не в команде"
+    },
+    {
+      "id": "limtochess_event_ego_sinner_desc",
+      "content": "Сначала предлагает ЭГО, подходящие по ключевым словам этой Идентичности."
+    },
+    {
+      "id": "limtochess_event_ego_equip_now_desc",
+      "content": "Немедленно экипирует выбранное ЭГО."
+    },
+    {
+      "id": "limtochess_event_ego_store_desc",
+      "content": "{0} · Не в команде\nЭкипируется при добавлении в команду."
+    },
+    {
+      "id": "limtochess_event_ego_store_equip_desc",
+      "content": "Если выбрать, ЭГО будет сохранено и экипировано в ячейку {0} при добавлении этого грешника в команду."
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_ego_sinner_pick",
+      "content": "Экипировать ЭГО под Идентичность"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_ego_any_sinner_pick",
+      "content": "Экипировать ЭГО выбранному грешнику"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_use",
+      "content": "Обменять на универсальные осколки Идентичностей"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_rate",
+      "content": "Осколков ЭГО: {0} → 1 осколок Идентичности"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_title",
+      "content": "Обмен на универсальные осколки Идентичностей"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_confirm",
+      "content": "Универсальные осколки ЭГО ({0}) будут обменяны на универсальные осколки Идентичностей ({1}).\nУниверсальные осколки ЭГО: {2} → {3}\nУниверсальные осколки Идентичностей: {4} → {5}\nОбменянные осколки нельзя вернуть."
+    },
+    {
+      "id": "limtochess_rest_egoexchange_short",
+      "content": "Для обмена нужно {0}+ универсальных осколков ЭГО."
+    },
+    {
+      "id": "limtochess_rest_egoexchange_unavailable",
+      "content": "Сейчас обмен невозможен."
+    },
+    {
+      "id": "limtochess_rest_egoexchange_count",
+      "content": "{0} / {1}"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_minus",
+      "content": "−"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_plus",
+      "content": "+"
+    },
+    {
+      "id": "limtochess_egogrowth_desc_stored",
+      "content": "Выберите экипированное или хранящееся ЭГО и повысьте его ступень толкования фантазии за универсальные осколки ЭГО. Хранящееся ЭГО будет экипировано с повышенной ступенью, когда соответствующий грешник будет добавлен в команду.\nПовышенная ступень сохранится только на это прохождение Схемосборки."
+    },
+    {
+      "id": "limtochess_egogrowth_slot_stored",
+      "content": "{0} · Хранится"
+    },
+    {
+      "id": "limtochess_report_retry_button_label",
+      "content": "Повторить"
+    },
+    {
+      "id": "limtochess_report_retry_button_count",
+      "content": "(осталось: <color=#6F87FF>{0}</color>)"
+    },
+    {
+      "id": "limtochess_event_ego_full_slot_desc",
+      "content": "Ячейка {0} уже занята.\nВыберите, чтобы получить универсальных осколков ЭГО: {1}."
+    },
+    {
+      "id": "limtochess_event_ego_full_store_desc",
+      "content": "Ячейка хранения {0} уже занята.\nВыберите, чтобы получить универсальных осколков ЭГО: {1}."
+    },
+    {
+      "id": "limtochess_event_ego_held_tier_up_desc",
+      "content": "У вас уже есть это ЭГО.\nВыберите, чтобы повысить ступень толкования фантазии на 1."
+    },
+    {
+      "id": "limtochess_event_ego_held_max_desc",
+      "content": "У вас уже есть это ЭГО, и оно на максимальной ступени толкования.\nВыберите, чтобы получить универсальных осколков ЭГО: {1}."
+    },
+    {
+      "id": "limtochess_event_ego_held_max_none_desc",
+      "content": "У вас уже есть это ЭГО, и оно на максимальной ступени толкования.\nВыберите, чтобы ничего не получать."
+    },
+    {
+      "id": "limtochess_confirm_ego_kept_equip",
+      "content": "Экипировать"
+    },
+    {
+      "id": "limtochess_confirm_ego_kept_store",
+      "content": "Сохранить"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_choice_desc",
+      "content": "Заменить ЭГО {0}?\n · Замена: {1} «{2}», «{3}» превращается в универсальные осколки ЭГО: {4}\n · Получить "
+    },
+    {
+      "id": "limtochess_ink_start_reroll_cost",
+      "content": "Бонус к цене +{0}"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_extra_fragment",
+      "content": "Получить как осколки ЭГО {0} · Универсальный осколок ЭГО +{1}"
+    },
+    {
+      "id": "limtochess_ink_start_ego_cost_label",
+      "content": "Стоимость"
+    },
+    {
+      "id": "limtochess_ink_start_ego_cost_value",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_rest_egofragment_label",
+      "content": "Универсальный осколок ЭГО"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_keep",
+      "content": "Отмена"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_pack_desc",
+      "content": "Заменить ЭГО {0}?\n · Замена: {1} «{2}», «{3}» превращается в универсальные осколки ЭГО: {4}"
+    },
+    {
+      "id": "limtochess_elite_fragments_label_generic",
+      "content": "Универсальные осколки"
+    },
+    {
+      "id": "limtochess_notice_generic_fragment_gain",
+      "content": "Получено универсальных осколков: {0}. (В наличии: {1})"
+    },
+    {
+      "id": "limtochess_packselect_ego_fragments_gain",
+      "content": "+{0}"
+    },
+    {
+      "id": "limtochess_packselect_toggle_ego_fragment_count",
+      "content": "Осколок ЭГО +{0}"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_generic_label",
+      "content": "Универсальный осколок Идентичности"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_notice",
+      "content": "※ Обменянные осколки нельзя вернуть."
+    },
+    {
+      "id": "limtochess_ink_pass_claim_all",
+      "content": "Взять всё"
+    },
+    {
+      "id": "limtochess_egogrowth_desc_sinner",
+      "content": "Выберите грешника для толкования фантазии ЭГО."
+    },
+    {
+      "id": "limtochess_egogrowth_back",
+      "content": "К выбору грешника"
+    },
+    {
+      "id": "limtochess_egogrowth_sinner_head",
+      "content": "Толкование фантазии ЭГО грешника {0}."
+    },
+    {
+      "id": "limtochess_egogrowth_cancel",
+      "content": "Отмена"
+    },
+    {
+      "id": "limtochess_egogrowth_ok",
+      "content": "Подтвердить"
+    },
+    {
+      "id": "limtochess_egogrowth_current_deck",
+      "content": "Просмотреть текущую команду"
+    },
+    {
+      "id": "limtochess_sideview_focus_badge",
+      "content": "Фокус: {0}"
     }
   ]
 }

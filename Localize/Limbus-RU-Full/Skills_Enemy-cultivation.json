@@ -71,7 +71,7 @@
                   "desc": "[OnSucceedAttack] Наносит 8 [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Накладывает [BurstPoison] в следующем ходе"
+                  "desc": "[OnSucceedAttack] Накладывает [BurstPoison]"
                 }
               ]
             }
@@ -163,7 +163,7 @@
                   "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 1"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Накладывает [BurstPoison] в следующем ходе (Единожды за навык)"
+                  "desc": "[OnSucceedAttack] Накладывает [BurstPoison] (единожды за навык)"
                 }
               ]
             },
@@ -237,7 +237,7 @@
         {
           "level": 1,
           "name": "Удлиняющаяся змеиная рука",
-          "desc": "[WhenUse] +1 силы монет на каждую 8 ([Breath] на себе + [Burst] на цели) (максимальный 3)\n[BeforeAttack] Если у этого юнита есть [SnakeStance], набирайте +2 вес атаки\n- Становится [WideAreaRampage] навыком\n- При атаке одной и той же цели, если у цели 2 или меньше [Burst] счётчик, нанесите +1 [Burst] счётчик и поглотите 1 [BurstPoison]\n[WinDuel] Увеличивает счётчик [Burst] на 1 у всех целей.",
+          "desc": "[WhenUse] +1 силы монет на каждую 8 ([Breath] на себе + [Burst] на цели) (максимальный 3)\n[BeforeAttack] Если у этого юнита есть [SnakeStance], набирайте +2 вес атаки\n- Становится [WideAreaRampage] навыком\n- При атаке одной и той же цели, если у цели 1 или меньше [Burst] счётчик, нанесите +1 [Burst] счётчик и поглотите 1 [BurstPoison]\n[WinDuel] Увеличивает счётчик [Burst] на 1 у всех целей.",
           "coinlist": [
             {
               "coindescs": [
