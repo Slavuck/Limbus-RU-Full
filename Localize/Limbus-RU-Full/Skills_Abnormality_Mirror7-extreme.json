@@ -256,7 +256,7 @@
         {
           "level": 1,
           "name": "6463",
-          "desc": "Наносит на 10% больше урона за каждые 50 [AccumulatedPastMirror]\n[WhenUse] Базовая сила +1 за каждые 10 единиц в сумме силы и счётчика [Vibration] на цели (не более 3)\n[WhenUse] Если у этого юнита нечётное значение [AccumulatedPastMirror], этот навык наносит на 30% больше урона",
+          "desc": "Наносит на 10% больше урона за каждые 50 [AccumulatedPastMirror]\n[WhenUse] Базовая сила +1 за каждые 10 единиц в сумме потенциала и счётчика [Vibration] на цели (не более 3)\n[WhenUse] Если у этого юнита нечётное значение [AccumulatedPastMirror], этот навык наносит на 30% больше урона",
           "coinlist": [
             {
               "coindescs": [
@@ -278,7 +278,7 @@
         {
           "level": 1,
           "name": "6753",
-          "desc": "Наносит на 10% больше урона за каждые 50 [AccumulatedPastMirror]\n[WhenUse] Базовая сила +1 за каждые 10 единиц в сумме силы и счётчика [Vibration] на цели (не более 3)\n[WhenUse] Если значение [AccumulatedPastMirror] чётное, получает 3 [Protection] (один раз за ход)",
+          "desc": "Наносит на 10% больше урона за каждые 50 [AccumulatedPastMirror]\n[WhenUse] Базовая сила +1 за каждые 10 единиц в сумме потенциала и счётчика [Vibration] на цели (не более 3)\n[WhenUse] Если значение [AccumulatedPastMirror] чётное, получает 3 [Protection] (один раз за ход)",
           "coinlist": [
             {
               "coindescs": [
@@ -332,12 +332,12 @@
         {
           "level": 1,
           "name": "5384",
-          "desc": "[WhenUse] Сила в столкновении +2 за каждые 10 единиц в сумме силы и счётчика [Vibration] на цели (До 4)\n[WhenUse] Все свои Части получают 3 [Breath] и повышают счётчик [Breath] на 3",
+          "desc": "[WhenUse] Сила в столкновении +2 за каждые 10 единиц в сумме потенциала и счётчика [Vibration] на цели (До 4)\n[WhenUse] Все свои Части получают 3 [Breath] и повышают счётчик [Breath] на 3",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит урон оглушению в размере текущей силы [Breath]"
+                  "desc": "[OnSucceedAttack] Наносит урон оглушению в размере текущего потенциала [Breath]"
                 }
               ]
             },
@@ -760,14 +760,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит дополнительный урон в количестве силы [Sinking] цели"
+                  "desc": "[OnSucceedAttack] Наносит дополнительный урон в количестве потенциала [Sinking] цели"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит дополнительный урон по СД в размере силы [Sinking] цели"
+                  "desc": "[OnSucceedAttack] Наносит дополнительный урон по СД в размере потенциала [Sinking] цели"
                 }
               ]
             }
@@ -781,7 +781,7 @@
         {
           "level": 1,
           "name": "Льющаяся печаль",
-          "desc": "[WhenUse] Цель теряет 5 СД\nНацеливается на противника с наибольшей силой [Sinking]\nНаносит на 30% больше урона, если СД цели ниже 0",
+          "desc": "[WhenUse] Цель теряет 5 СД\nНацеливается на противника с наибольшим потенциалом [Sinking]\nНаносит на 30% больше урона, если СД цели ниже 0",
           "coinlist": [
             {
               "coindescs": [
@@ -793,14 +793,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит дополнительный урон в количестве силы [Sinking] цели"
+                  "desc": "[OnSucceedAttack] Наносит дополнительный урон в количестве потенциала [Sinking] цели"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит дополнительный урон по СД, равный силе [Sinking] цели"
+                  "desc": "[OnSucceedAttack] Наносит дополнительный урон по СД, равный потенциалу [Sinking] цели"
                 }
               ]
             }
@@ -819,7 +819,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Удваивает силу [Sinking] и счётчик [Sinking] на цели"
+                  "desc": "[OnSucceedAttack] Удваивает потенциал [Sinking] и счётчик [Sinking] на цели"
                 }
               ]
             }
@@ -1015,7 +1015,7 @@
         {
           "level": 1,
           "name": "Преследование при равном давлении",
-          "desc": "Сила монет +1 за каждую единицу [DogThunder] у себя (до 3)\n[WhenUse] Наносит на 15% больше урона за каждые 5 единиц в сумме силы [Laceration] и [Burst] на цели (до 60%)",
+          "desc": "Сила монет +1 за каждую единицу [DogThunder] у себя (до 3)\n[WhenUse] Наносит на 15% больше урона за каждые 5 единиц в сумме потенциала [Laceration] и [Burst] на цели (до 60%)",
           "coinlist": [
             {
               "coindescs": [
@@ -1094,7 +1094,7 @@
         {
           "level": 1,
           "name": "Молниеотвод",
-          "desc": "Сила монет +1 за каждую единицу [DogThunder] на себе (До 3)\n[WhenUse] Наносит на 20% больше урона за каждые 5 единиц в сумме силы [Laceration] и [Burst] на цели (До 80%)",
+          "desc": "Сила монет +1 за каждую единицу [DogThunder] на себе (До 3)\n[WhenUse] Наносит на 20% больше урона за каждые 5 единиц в сумме потенциала [Laceration] и [Burst] на цели (До 80%)",
           "coinlist": [
             {
               "coindescs": [
@@ -1113,7 +1113,7 @@
         {
           "level": 1,
           "name": "Красные молнии",
-          "desc": "[WhenUse] Наносит на 15% больше урона за каждые 5 единиц в сумме силы [Laceration] и [Burst] на цели (До 60%)",
+          "desc": "[WhenUse] Наносит на 15% больше урона за каждые 5 единиц в сумме потенциала [Laceration] и [Burst] на цели (До 60%)",
           "coinlist": [
             {
               "coindescs": [
@@ -2580,7 +2580,7 @@
         {
           "level": 1,
           "name": "Хлоп",
-          "desc": "[WhenUse] Сила в столкновении +1 за каждые 5 единиц в сумме силы [Laceration], [Vibration] и [Sinking] на цели (До 4)",
+          "desc": "[WhenUse] Сила в столкновении +1 за каждые 5 единиц в сумме потенциала [Laceration], [Vibration] и [Sinking] на цели (До 4)",
           "coinlist": [
             {
               "coindescs": [
@@ -2602,7 +2602,7 @@
         {
           "level": 1,
           "name": "Мощный хлопок",
-          "desc": "[WhenUse] Сила в столкновении +1 за каждые 5 единиц в сумме силы [Laceration], [Vibration] и [Sinking] на цели (До 4)",
+          "desc": "[WhenUse] Сила в столкновении +1 за каждые 5 единиц в сумме потенциала [Laceration], [Vibration] и [Sinking] на цели (До 4)",
           "coinlist": [
             {
               "coindescs": [
@@ -2624,7 +2624,7 @@
         {
           "level": 1,
           "name": "Хлёст хвостом",
-          "desc": "[WhenUse] Базовая сила +1 за каждые 5 единиц в сумме силы [Laceration], [Vibration] и [Sinking] на цели (До 3)",
+          "desc": "[WhenUse] Базовая сила +1 за каждые 5 единиц в сумме потенциала [Laceration], [Vibration] и [Sinking] на цели (До 3)",
           "coinlist": [
             {
               "coindescs": [
@@ -2656,7 +2656,7 @@
         {
           "level": 1,
           "name": "Мешочный пресс",
-          "desc": "[WhenUse] Базовая сила +1 за каждые 5 единиц в сумме силы [Laceration], [Vibration] и [Sinking] на цели (До 3)",
+          "desc": "[WhenUse] Базовая сила +1 за каждые 5 единиц в сумме потенциала [Laceration], [Vibration] и [Sinking] на цели (До 3)",
           "coinlist": [
             {
               "coindescs": [
@@ -2728,7 +2728,7 @@
         {
           "level": 1,
           "name": "Хлоп",
-          "desc": "[WhenUse] Базовая сила +2 за каждые 5 единиц в сумме силы [Laceration], [Vibration] и [Sinking] на цели (До 6)\n[WhenUse] Если цель имеет [PlayingWithWaterTogetherMirror], Сила в столкновении -3",
+          "desc": "[WhenUse] Базовая сила +2 за каждые 5 единиц в сумме потенциала [Laceration], [Vibration] и [Sinking] на цели (До 6)\n[WhenUse] Если цель имеет [PlayingWithWaterTogetherMirror], Сила в столкновении -3",
           "coinlist": [
             {
               "coindescs": [
@@ -2750,7 +2750,7 @@
         {
           "level": 1,
           "name": "Мощный хлопок",
-          "desc": "[WhenUse] Базовая сила +2 за каждые 5 единиц в сумме силы [Laceration], [Vibration] и [Sinking] на цели (До 6)\n[WhenUse] Если цель имеет [PlayingWithWaterTogetherMirror], Сила в столкновении -3",
+          "desc": "[WhenUse] Базовая сила +2 за каждые 5 единиц в сумме потенциала [Laceration], [Vibration] и [Sinking] на цели (До 6)\n[WhenUse] Если цель имеет [PlayingWithWaterTogetherMirror], Сила в столкновении -3",
           "coinlist": [
             {
               "coindescs": [
@@ -2775,7 +2775,7 @@
         {
           "level": 1,
           "name": "Хлёст хвостом",
-          "desc": "[WhenUse] Сила монет +1 за каждые 5 единиц в сумме силы [Laceration], [Vibration] и [Sinking] на цели (До 3)\n[WhenUse] Если цель имеет [PlayingWithWaterTogetherMirror], Сила в столкновении -2",
+          "desc": "[WhenUse] Сила монет +1 за каждые 5 единиц в сумме потенциала [Laceration], [Vibration] и [Sinking] на цели (До 3)\n[WhenUse] Если цель имеет [PlayingWithWaterTogetherMirror], Сила в столкновении -2",
           "coinlist": [
             {
               "coindescs": [
@@ -2807,7 +2807,7 @@
         {
           "level": 1,
           "name": "Мешочный пресс",
-          "desc": "[WhenUse] Базовая сила +2 за каждые 5 единиц в сумме силы [Laceration], [Vibration] и [Sinking] на цели (До 6)\n[WhenUse] Если цель имеет [PlayingWithWaterTogetherMirror], Сила в столкновении -2",
+          "desc": "[WhenUse] Базовая сила +2 за каждые 5 единиц в сумме потенциала [Laceration], [Vibration] и [Sinking] на цели (До 6)\n[WhenUse] Если цель имеет [PlayingWithWaterTogetherMirror], Сила в столкновении -2",
           "coinlist": [
             {
               "coindescs": [

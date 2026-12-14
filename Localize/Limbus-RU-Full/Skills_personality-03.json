@@ -2354,7 +2354,7 @@
         {
           "level": 2,
           "name": "Прорывание【突破】",
-          "desc": "<style=\"highlight\">Сила монет +1 против целей, чья сумма силы [Burst] и [Sinking] равна 6 и более</style>",
+          "desc": "<style=\"highlight\">Сила монет +1 против целей, чья сумма потенциала [Burst] и [Sinking] равна 6 и более</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2381,7 +2381,7 @@
         {
           "level": 4,
           "name": "Прорывание【突破】",
-          "desc": "<style=\"highlight\">Если на цели есть [CrushMarks], наносит ей на 25% больше урона</style>\nСила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы [Burst] и [Sinking] на цели (До 2)",
+          "desc": "<style=\"highlight\">Если на цели есть [CrushMarks], наносит ей на 25% больше урона</style>\nСила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме потенциала [Burst] и [Sinking] на цели (До 2)",
           "coinlist": [
             {
               "coindescs": [
@@ -2444,7 +2444,7 @@
         {
           "level": 2,
           "name": "Овладеть моментом, раздробить преграду【破竹之勢】",
-          "desc": "<style=\"highlight\">Сила монет +1 против целей, чья сумма силы [Burst] и [Sinking] равна 6 и более</style>\n[StartBattle] Если имеются [GrownHorns], последняя монета этого навыка становится [SuperCoin]",
+          "desc": "<style=\"highlight\">Сила монет +1 против целей, чья сумма потенциала [Burst] и [Sinking] равна 6 и более</style>\n[StartBattle] Если имеются [GrownHorns], последняя монета этого навыка становится [SuperCoin]",
           "coinlist": [
             {
               "coindescs": [
@@ -2672,7 +2672,7 @@
         {
           "level": 2,
           "name": "Пробью твою черепушку",
-          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на 10% больше урона\n<style=\"highlight\">Если сумма силы своего [Breath] и [Sinking] на цели равна 6 и более, Сила монет +1</style>\n[WhenUse] Повышает свой счётчик [Breath] на <style=\"highlight\">2</style>",
+          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на 10% больше урона\n<style=\"highlight\">Если сумма потенциала своего [Breath] и [Sinking] на цели равна 6 и более, Сила монет +1</style>\n[WhenUse] Повышает свой счётчик [Breath] на <style=\"highlight\">2</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2693,7 +2693,7 @@
         {
           "level": 4,
           "name": "Пробью твою черепушку",
-          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], <style=\"highlight\">он получает +1 к Итоговой силе и</style> наносит на <style=\"highlight\">15%</style> больше урона\nСила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы своего [Breath] и [Sinking] на цели (До 2)\n[WhenUse] Повышает свой счётчик [Breath] на 2",
+          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], <style=\"highlight\">он получает +1 к Итоговой силе и</style> наносит на <style=\"highlight\">15%</style> больше урона\nСила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме потенциала своего [Breath] и [Sinking] на цели (До 2)\n[WhenUse] Повышает свой счётчик [Breath] на 2",
           "coinlist": [
             {
               "coindescs": [
@@ -2744,7 +2744,7 @@
         {
           "level": 2,
           "name": "Б-будьте же безмолвны",
-          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], он получает +1 к Силе в столкновении\n<style=\"highlight\">Если сумма силы своего [Breath] и [Sinking] на цели равна 6 и более, Сила монет +1</style>\n[WhenUse] Получает 3 [Breath]",
+          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], он получает +1 к Силе в столкновении\n<style=\"highlight\">Если сумма потенциала своего [Breath] и [Sinking] на цели равна 6 и более, Сила монет +1</style>\n[WhenUse] Получает 3 [Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -2772,7 +2772,7 @@
         {
           "level": 4,
           "name": "Б-будьте же безмолвны",
-          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], он получает +1 к <style=\"highlight\">Итоговой силе</style>\nСила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы своего [Breath] и [Sinking] на цели (До 2)\n[WhenUse] Получает 3 [Breath]",
+          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], он получает +1 к <style=\"highlight\">Итоговой силе</style>\nСила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме потенциала своего [Breath] и [Sinking] на цели (До 2)\n[WhenUse] Получает 3 [Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -2808,7 +2808,7 @@
         {
           "level": 3,
           "name": "С-сей же час предписание должно быть выполнено...",
-          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на 20% больше урона при критических попаданиях\nИтоговая сила +1 за каждые 4 единицы в сумме силы своего [Breath] и [Sinking] на цели (До 2)\n[StartBattle] При Второй и более стадии [UnlockBuff_Base] все монеты этого навыка становятся [SuperCoin]\n[WhenUse] Повышает свой счётчик [Breath] на 3",
+          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на 20% больше урона при критических попаданиях\nИтоговая сила +1 за каждые 4 единицы в сумме потенциала своего [Breath] и [Sinking] на цели (До 2)\n[StartBattle] При Второй и более стадии [UnlockBuff_Base] все монеты этого навыка становятся [SuperCoin]\n[WhenUse] Повышает свой счётчик [Breath] на 3",
           "coinlist": [
             {
               "coindescs": [
@@ -2835,7 +2835,7 @@
         {
           "level": 4,
           "name": "С-сей же час предписание должно быть выполнено...",
-          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], <style=\"highlight\">он получает +1 к Силе монет и</style> наносит на <style=\"highlight\">40%</style> больше урона при критических попаданиях\nИтоговая сила +1 за каждые 4 единицы в сумме силы своего [Breath] и [Sinking] на цели (До <style=\"highlight\">4</style>)\n[StartBattle] При Второй и более стадии [UnlockBuff_Base] все монеты этого навыка становятся [SuperCoin]<style=\"highlight\">, а также его урон повышается на 20% за каждую стадию [UnlockBuff_Base] (До 60%)</style>\n[WhenUse] <style=\"highlight\">Получает (Стадия [UnlockBuff_Base]) [Breath] и повышает счётчик [Breath] на 3",
+          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], <style=\"highlight\">он получает +1 к Силе монет и</style> наносит на <style=\"highlight\">40%</style> больше урона при критических попаданиях\nИтоговая сила +1 за каждые 4 единицы в сумме потенциала своего [Breath] и [Sinking] на цели (До <style=\"highlight\">4</style>)\n[StartBattle] При Второй и более стадии [UnlockBuff_Base] все монеты этого навыка становятся [SuperCoin]<style=\"highlight\">, а также его урон повышается на 20% за каждую стадию [UnlockBuff_Base] (До 60%)</style>\n[WhenUse] <style=\"highlight\">Получает (Стадия [UnlockBuff_Base]) [Breath] и повышает счётчик [Breath] на 3",
           "coinlist": [
             {
               "coindescs": [
@@ -2943,7 +2943,7 @@
         {
           "level": 2,
           "name": "Этими руками вместо…",
-          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на 10% больше урона\n<style=\"highlight\">Если сумма силы своего [Breath] и [Sinking] на цели равна 6 и более, Сила монет +1</style>\n[WhenUse] Повышает свой счётчик [Breath] <style=\"highlight\">на 2</style>\n[EndSkill] Теряет 3 СД (До 2 раз за ход)",
+          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на 10% больше урона\n<style=\"highlight\">Если сумма потенциала своего [Breath] и [Sinking] на цели равна 6 и более, Сила монет +1</style>\n[WhenUse] Повышает свой счётчик [Breath] <style=\"highlight\">на 2</style>\n[EndSkill] Теряет 3 СД (До 2 раз за ход)",
           "coinlist": [
             {
               "coindescs": [
@@ -2964,7 +2964,7 @@
         {
           "level": 4,
           "name": "Этими руками вместо…",
-          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на <style=\"highlight\">15%</style> больше урона\nСила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы своего [Breath] и [Sinking] на цели (До 2)\n[WhenUse] Повышает свой счётчик [Breath] на 2\n[EndSkill] Теряет 3 СД (До 2 раз за ход)",
+          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на <style=\"highlight\">15%</style> больше урона\nСила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме потенциала своего [Breath] и [Sinking] на цели (До 2)\n[WhenUse] Повышает свой счётчик [Breath] на 2\n[EndSkill] Теряет 3 СД (До 2 раз за ход)",
           "coinlist": [
             {
               "coindescs": [
@@ -3015,7 +3015,7 @@
         {
           "level": 2,
           "name": "Посредничество: высекание",
-          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на 5% больше урона\n<style=\"highlight\">Если сумма силы своего [Breath] и [Sinking] на цели равна 6 и более, Сила монет +1</style>\n[WhenUse] Получает 3 [Breath]\n[EndSkill] Теряет 6 СД (До 2 раз за ход)",
+          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на 5% больше урона\n<style=\"highlight\">Если сумма потенциала своего [Breath] и [Sinking] на цели равна 6 и более, Сила монет +1</style>\n[WhenUse] Получает 3 [Breath]\n[EndSkill] Теряет 6 СД (До 2 раз за ход)",
           "coinlist": [
             {
               "coindescs": [
@@ -3043,7 +3043,7 @@
         {
           "level": 4,
           "name": "Посредничество: высекание",
-          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на <style=\"highlight\">10%</style> больше урона\nСила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы своего [Breath] и [Sinking] на цели (До 2)\n[WhenUse] Получает 3 [Breath]\n[EndSkill] Теряет 6 СД (До 2 раз за ход)",
+          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на <style=\"highlight\">10%</style> больше урона\nСила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме потенциала своего [Breath] и [Sinking] на цели (До 2)\n[WhenUse] Получает 3 [Breath]\n[EndSkill] Теряет 6 СД (До 2 раз за ход)",
           "coinlist": [
             {
               "coindescs": [
@@ -3079,7 +3079,7 @@
         {
           "level": 3,
           "name": "Посредничество: уничтожение",
-          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на 15% больше урона\nЕсли сумма силы своего [Breath] и [Sinking] на цели равна 6 и более, Сила монет +1\n[WhenUse] Повышает свой счётчик [Breath] на 3\n[EndSkill] Теряет 15 СД (До 2 раз за ход)",
+          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на 15% больше урона\nЕсли сумма потенциала своего [Breath] и [Sinking] на цели равна 6 и более, Сила монет +1\n[WhenUse] Повышает свой счётчик [Breath] на 3\n[EndSkill] Теряет 15 СД (До 2 раз за ход)",
           "coinlist": [
             {
               "coindescs": [
@@ -3132,7 +3132,7 @@
         {
           "level": 4,
           "name": "Посредничество: уничтожение",
-          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на <style=\"highlight\">25%</style> больше урона\nСила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы своего [Breath] и [Sinking] на цели <style=\"highlight\">(До 2)</style>\n[WhenUse] Получает (Стадия [UnlockBuff_Base]) [Breath] и повышает счётчик [Breath] на 3\n[EndSkill] Теряет 15 СД (До 2 раз за ход)",
+          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на <style=\"highlight\">25%</style> больше урона\nСила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме потенциала своего [Breath] и [Sinking] на цели <style=\"highlight\">(До 2)</style>\n[WhenUse] Получает (Стадия [UnlockBuff_Base]) [Breath] и повышает счётчик [Breath] на 3\n[EndSkill] Теряет 15 СД (До 2 раз за ход)",
           "coinlist": [
             {
               "coindescs": [
@@ -3717,7 +3717,7 @@
         {
           "level": 2,
           "name": "Столкновение",
-          "desc": "<style=\"highlight\">[WhenUse] За каждые 4 суммарной силы [Breath] у себя и [Vibration] у цели итоговая сила +1 (макс. 2)</style>\n[WhenUse] Получить <style=\"highlight\">4</style> [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Синклер</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +<style=\"highlight\">2</style>\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Повторно использовать последнюю монету 1 раз\n[WinDuel] Получить 1 [PenetrateDamageUp] на следующий ход (1 раз за ход)",
+          "desc": "<style=\"highlight\">[WhenUse] За каждые 4 суммарного потенциала [Breath] у себя и [Vibration] у цели итоговая сила +1 (макс. 2)</style>\n[WhenUse] Получить <style=\"highlight\">4</style> [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Синклер</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +<style=\"highlight\">2</style>\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Повторно использовать последнюю монету 1 раз\n[WinDuel] Получить 1 [PenetrateDamageUp] на следующий ход (1 раз за ход)",
           "coinlist": [
             {
               "coindescs": [
@@ -3734,7 +3734,7 @@
         {
           "level": 4,
           "name": "Столкновение",
-          "desc": "[WhenUse] За каждые 4 суммарной силы [Breath] у себя и [Vibration] у цели итоговая сила +1 (макс. <style=\"highlight\">3</style>)\n[WhenUse] Получить 4 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Синклер</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +2\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Повторно использовать последнюю монету 1 раз\n[WinDuel] Получить 1 [PenetrateDamageUp] на следующий ход (1 раз за ход)",
+          "desc": "[WhenUse] За каждые 4 суммарного потенциала [Breath] у себя и [Vibration] у цели итоговая сила +1 (макс. <style=\"highlight\">3</style>)\n[WhenUse] Получить 4 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Синклер</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +2\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Повторно использовать последнюю монету 1 раз\n[WinDuel] Получить 1 [PenetrateDamageUp] на следующий ход (1 раз за ход)",
           "coinlist": [
             {
               "coindescs": [
@@ -3777,7 +3777,7 @@
         {
           "level": 2,
           "name": "Удар по открывшемуся просвету",
-          "desc": "<style=\"highlight\">[WhenUse] За каждые 4 суммарной силы [Breath] у себя и [Vibration] у цели итоговая сила +1 (макс. 2)</style>\n[WhenUse] Получить <style=\"highlight\">3</style> [Breath]\n[WinDuel] Наложить 1 [Vibration] на цель и активировать [VibrationExplosion], затем уменьшить её счётчик [Vibration] на 1",
+          "desc": "<style=\"highlight\">[WhenUse] За каждые 4 суммарного потенциала [Breath] у себя и [Vibration] у цели итоговая сила +1 (макс. 2)</style>\n[WhenUse] Получить <style=\"highlight\">3</style> [Breath]\n[WinDuel] Наложить 1 [Vibration] на цель и активировать [VibrationExplosion], затем уменьшить её счётчик [Vibration] на 1",
           "coinlist": [
             {
               "coindescs": [
@@ -3801,7 +3801,7 @@
         {
           "level": 4,
           "name": "Удар по открывшемуся просвету",
-          "desc": "[WhenUse] За каждые 4 суммарной силы [Breath] у себя и [Vibration] у цели итоговая сила +1 (макс. <style=\"highlight\">3</style>)\n[WhenUse] Получить 3 [Breath]\n[WinDuel] Наложить 1 [Vibration] на цель и активировать [VibrationExplosion], затем уменьшить её счётчик [Vibration] на 1",
+          "desc": "[WhenUse] За каждые 4 суммарного потенциала [Breath] у себя и [Vibration] у цели итоговая сила +1 (макс. <style=\"highlight\">3</style>)\n[WhenUse] Получить 3 [Breath]\n[WinDuel] Наложить 1 [Vibration] на цель и активировать [VibrationExplosion], затем уменьшить её счётчик [Vibration] на 1",
           "coinlist": [
             {
               "coindescs": [
@@ -3830,7 +3830,7 @@
         {
           "level": 3,
           "name": "Копейный круговой удар",
-          "desc": "[WhenUse] Если сумма силы [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1\n[WhenUse] Получить 2 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Синклер</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +1\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Урон +20%\n[WinDuel] Наложить 2 [Vibration] на цель и активировать [VibrationExplosion], затем уменьшить её счётчик [Vibration] на 1",
+          "desc": "[WhenUse] Если сумма потенциала [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1\n[WhenUse] Получить 2 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Синклер</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +1\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Урон +20%\n[WinDuel] Наложить 2 [Vibration] на цель и активировать [VibrationExplosion], затем уменьшить её счётчик [Vibration] на 1",
           "coinlist": [
             {
               "coindescs": [
@@ -3867,7 +3867,7 @@
         {
           "level": 4,
           "name": "Копейный круговой удар",
-          "desc": "[WhenUse] Если сумма силы [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1\n[WhenUse] Получить 2 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Синклер</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +<style=\"highlight\">3</style>\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Урон +<style=\"highlight\">40%</style>\n[WinDuel] Наложить 2 [Vibration] на цель и активировать [VibrationExplosion], затем уменьшить её счётчик [Vibration] на 1",
+          "desc": "[WhenUse] Если сумма потенциала [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1\n[WhenUse] Получить 2 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Синклер</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +<style=\"highlight\">3</style>\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Урон +<style=\"highlight\">40%</style>\n[WinDuel] Наложить 2 [Vibration] на цель и активировать [VibrationExplosion], затем уменьшить её счётчик [Vibration] на 1",
           "coinlist": [
             {
               "coindescs": [
@@ -3909,7 +3909,7 @@
         {
           "level": 1,
           "name": "Перевести дух",
-          "desc": "[WhenUse] Если сила [Breath] у себя не меньше 6, сила монеты +1\n[OnSucceedEvade] Получить 1 [Breath] (3 раза за ход)\n[OnBattleEnd] Если в этом ходу эффект навыка не дал [BattleFieldKnow], получить 1 [BattleFieldKnow] (1 раз за ход)",
+          "desc": "[WhenUse] Если потенциал [Breath] у себя не меньше 6, сила монеты +1\n[OnSucceedEvade] Получить 1 [Breath] (3 раза за ход)\n[OnBattleEnd] Если в этом ходу эффект навыка не дал [BattleFieldKnow], получить 1 [BattleFieldKnow] (1 раз за ход)",
           "coinlist": [
             {}
           ]
@@ -3917,7 +3917,7 @@
         {
           "level": 3,
           "name": "Перевести дух",
-          "desc": "<style=\"highlight\">[StartBattle] Если у цели 4+ [WedgeMarkGreen], вместо этого активировать «Пронжу тебя без промаха и наверняка» (1 раз за ход, срабатывает и при безответных атаках)</style>\n[WhenUse] Если сила [Breath] у себя не меньше 6, сила монеты +1\n[OnSucceedEvade] Получить <style=\"highlight\">2</style> [Breath] (3 раза за ход)\n[OnBattleEnd] Если в этом ходу эффект навыка не дал [BattleFieldKnow], получить 1 [BattleFieldKnow] (1 раз за ход)",
+          "desc": "<style=\"highlight\">[StartBattle] Если у цели 4+ [WedgeMarkGreen], вместо этого активировать «Пронжу тебя без промаха и наверняка» (1 раз за ход, срабатывает и при безответных атаках)</style>\n[WhenUse] Если потенциал [Breath] у себя не меньше 6, сила монеты +1\n[OnSucceedEvade] Получить <style=\"highlight\">2</style> [Breath] (3 раза за ход)\n[OnBattleEnd] Если в этом ходу эффект навыка не дал [BattleFieldKnow], получить 1 [BattleFieldKnow] (1 раз за ход)",
           "coinlist": [
             {}
           ]
@@ -3925,7 +3925,7 @@
         {
           "level": 4,
           "name": "Перевести дух",
-          "desc": "[StartBattle] Если у цели 4+ [WedgeMarkGreen], вместо этого активировать «Пронжу тебя без промаха и наверняка» (1 раз за ход, срабатывает и при безответных атаках)\n[WhenUse] Если сила [Breath] у себя не меньше 6, сила монеты +1\n[OnSucceedEvade] Получить 2 [Breath] (3 раза за ход)\n<style=\"highlight\">[OnSucceedEvade] Получить 1 [Agility] на следующий ход (1 раз за ход)</style>\n[OnBattleEnd] Если в этом ходу эффект навыка не дал [BattleFieldKnow], получить 1 [BattleFieldKnow] (1 раз за ход)",
+          "desc": "[StartBattle] Если у цели 4+ [WedgeMarkGreen], вместо этого активировать «Пронжу тебя без промаха и наверняка» (1 раз за ход, срабатывает и при безответных атаках)\n[WhenUse] Если потенциал [Breath] у себя не меньше 6, сила монеты +1\n[OnSucceedEvade] Получить 2 [Breath] (3 раза за ход)\n<style=\"highlight\">[OnSucceedEvade] Получить 1 [Agility] на следующий ход (1 раз за ход)</style>\n[OnBattleEnd] Если в этом ходу эффект навыка не дал [BattleFieldKnow], получить 1 [BattleFieldKnow] (1 раз за ход)",
           "coinlist": [
             {}
           ]
@@ -3938,7 +3938,7 @@
         {
           "level": 3,
           "name": "Моё копьё пронзит тебя без промаха!",
-          "desc": "Этот навык считается атакующим даже при активации вместо защитного: на него не действуют эффекты изменения силы защиты, зато действуют эффекты изменения силы атаки\nЗа каждые 2 [WedgeMarkGreen] у цели сила столкновения +1 (макс. 4)\n[WhenUse] Если сумма силы [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1\n[WhenUse] Получить 2 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Синклер</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +1\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Урон +30%\n[WinDuel] Наложить 4 [Vibration] на цель и активировать [VibrationExplosion]\n[EndSkill] Снять все [WedgeMarkGreen] с цели\n[EndSkill] Увеличить [ComboWedge] на 3 у союзной Идентичности представителя <noparse>Офиса Клина</noparse> Отис",
+          "desc": "Этот навык считается атакующим даже при активации вместо защитного: на него не действуют эффекты изменения силы защиты, зато действуют эффекты изменения силы атаки\nЗа каждые 2 [WedgeMarkGreen] у цели сила столкновения +1 (макс. 4)\n[WhenUse] Если сумма потенциала [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1\n[WhenUse] Получить 2 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Синклер</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +1\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Урон +30%\n[WinDuel] Наложить 4 [Vibration] на цель и активировать [VibrationExplosion]\n[EndSkill] Снять все [WedgeMarkGreen] с цели\n[EndSkill] Увеличить [ComboWedge] на 3 у союзной Идентичности представителя <noparse>Офиса Клина</noparse> Отис",
           "coinlist": [
             {
               "coindescs": [
@@ -3999,7 +3999,7 @@
         {
           "level": 4,
           "name": "Моё копьё пронзит тебя без промаха!",
-          "desc": "Этот навык считается атакующим даже при активации вместо защитного: на него не действуют эффекты изменения силы защиты, зато действуют эффекты изменения силы атаки\nЗа каждые 2 [WedgeMarkGreen] у цели сила столкновения +1 (макс. 4)\n[WhenUse] Если сумма силы [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1\n[WhenUse] Получить 2 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Синклер</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +<style=\"highlight\">3</style>\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Урон +<style=\"highlight\">50%</style>\n[WinDuel] Наложить 4 [Vibration] на цель и активировать [VibrationExplosion]\n[EndSkill] Снять все [WedgeMarkGreen] с цели\n[EndSkill] Увеличить [ComboWedge] на 3 у союзной Идентичности представителя <noparse>Офиса Клина</noparse> Отис",
+          "desc": "Этот навык считается атакующим даже при активации вместо защитного: на него не действуют эффекты изменения силы защиты, зато действуют эффекты изменения силы атаки\nЗа каждые 2 [WedgeMarkGreen] у цели сила столкновения +1 (макс. 4)\n[WhenUse] Если сумма потенциала [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1\n[WhenUse] Получить 2 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Синклер</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +<style=\"highlight\">3</style>\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Урон +<style=\"highlight\">50%</style>\n[WinDuel] Наложить 4 [Vibration] на цель и активировать [VibrationExplosion]\n[EndSkill] Снять все [WedgeMarkGreen] с цели\n[EndSkill] Увеличить [ComboWedge] на 3 у союзной Идентичности представителя <noparse>Офиса Клина</noparse> Отис",
           "coinlist": [
             {
               "coindescs": [

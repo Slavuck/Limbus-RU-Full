@@ -2384,7 +2384,7 @@
         {
           "level": 4,
           "name": "Уклонение【回】",
-          "desc": "[StartBattle] Получить щит, равный [LittleFingerID] Стеку (один раз за ход)\n[StartBattle] Прирост +4 [Breath] Счёт (один раз за ход)\n<style=\"highlight\">[OnSucceedEvade] Получить 1 [CriticalDamageUp] следующий ход (максимум 2 раз за ход)</style>",
+          "desc": "[StartBattle] Получить щит, равный [LittleFingerID] Стеку (один раз за ход)\n[StartBattle] Прирост +4 [Breath] Счётчик (один раз за ход)\n<style=\"highlight\">[OnSucceedEvade] Получить 1 [CriticalDamageUp] следующий ход (максимум 2 раз за ход)</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -3218,7 +3218,7 @@
         {
           "level": 2,
           "name": "Столкновение",
-          "desc": "<style=\"highlight\">[WhenUse] За каждые 4 суммарной силы [Breath] у себя и [Vibration] у цели итоговая сила +1 (макс. 2)</style>\n[WhenUse] Получить <style=\"highlight\">2</style> [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Дон Кихот</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +<style=\"highlight\">2</style>\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Повторно использовать последнюю монету 1 раз",
+          "desc": "<style=\"highlight\">[WhenUse] За каждые 4 суммарного потенциала [Breath] у себя и [Vibration] у цели итоговая сила +1 (макс. 2)</style>\n[WhenUse] Получить <style=\"highlight\">2</style> [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Дон Кихот</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +<style=\"highlight\">2</style>\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Повторно использовать последнюю монету 1 раз",
           "coinlist": [
             {
               "coindescs": [
@@ -3242,7 +3242,7 @@
         {
           "level": 4,
           "name": "Столкновение",
-          "desc": "[WhenUse] За каждые 4 суммарной силы [Breath] у себя и [Vibration] у цели итоговая сила +1 (макс. <style=\"highlight\">3</style>)\n[WhenUse] Получить 2 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Дон Кихот</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +2\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Повторно использовать последнюю монету 1 раз",
+          "desc": "[WhenUse] За каждые 4 суммарного потенциала [Breath] у себя и [Vibration] у цели итоговая сила +1 (макс. <style=\"highlight\">3</style>)\n[WhenUse] Получить 2 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Дон Кихот</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +2\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Повторно использовать последнюю монету 1 раз",
           "coinlist": [
             {
               "coindescs": [
@@ -3293,7 +3293,7 @@
         {
           "level": 2,
           "name": "Оседлав волну наступления",
-          "desc": "<style=\"highlight\">[WhenUse] Если сумма силы [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1</style>\n[WhenUse] Получить <style=\"highlight\">3</style> [Breath]",
+          "desc": "<style=\"highlight\">[WhenUse] Если сумма потенциала [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1</style>\n[WhenUse] Получить <style=\"highlight\">3</style> [Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -3321,7 +3321,7 @@
         {
           "level": 4,
           "name": "Оседлав волну наступления",
-          "desc": "[WhenUse] Если сумма силы [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1\n[WhenUse] Получить 3 [Breath]<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Если сумма потенциала [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1\n[WhenUse] Получить 3 [Breath]<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -3354,7 +3354,7 @@
         {
           "level": 3,
           "name": "Копейный круговой удар",
-          "desc": "[WhenUse] Если сумма силы [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1\n[WhenUse] Получить 2 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Дон Кихот</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +1\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Урон +20%",
+          "desc": "[WhenUse] Если сумма потенциала [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1\n[WhenUse] Получить 2 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Дон Кихот</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +1\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Урон +20%",
           "coinlist": [
             {},
             {
@@ -3392,7 +3392,7 @@
         {
           "level": 4,
           "name": "Копейный круговой удар",
-          "desc": "[WhenUse] Если сумма силы [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1\n[WhenUse] Получить 2 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Дон Кихот</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +<style=\"highlight\">3</style>\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Урон +<style=\"highlight\">30%</style>",
+          "desc": "[WhenUse] Если сумма потенциала [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1\n[WhenUse] Получить 2 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Дон Кихот</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +<style=\"highlight\">3</style>\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Урон +<style=\"highlight\">30%</style>",
           "coinlist": [
             {},
             {
@@ -3435,7 +3435,7 @@
         {
           "level": 1,
           "name": "Перевести дух",
-          "desc": "[WhenUse] Если сила [Breath] у себя не меньше 6, сила монеты +1\n[OnSucceedEvade] Получить 1 [Breath] (3 раза за ход)\n[OnBattleEnd] Если в этом ходу эффект навыка не дал [BattleFieldKnow], получить 1 [BattleFieldKnow] (1 раз за ход)",
+          "desc": "[WhenUse] Если потенциал [Breath] у себя не меньше 6, сила монеты +1\n[OnSucceedEvade] Получить 1 [Breath] (3 раза за ход)\n[OnBattleEnd] Если в этом ходу эффект навыка не дал [BattleFieldKnow], получить 1 [BattleFieldKnow] (1 раз за ход)",
           "coinlist": [
             {}
           ]
@@ -3443,7 +3443,7 @@
         {
           "level": 3,
           "name": "Перевести дух",
-          "desc": "<style=\"highlight\">[StartBattle] Если у цели 4+ [WedgeMarkYellow], вместо этого активировать «Пронжу тебя быстро и наверняка» (1 раз за ход, срабатывает и при безответных атаках)</style>\n[WhenUse] Если сила [Breath] у себя не меньше 6, сила монеты +1\n[OnSucceedEvade] Получить <style=\"highlight\">2</style> [Breath] (3 раза за ход)\n[OnBattleEnd] Если в этом ходу эффект навыка не дал [BattleFieldKnow], получить 1 [BattleFieldKnow] (1 раз за ход)",
+          "desc": "<style=\"highlight\">[StartBattle] Если у цели 4+ [WedgeMarkYellow], вместо этого активировать «Пронжу тебя быстро и наверняка» (1 раз за ход, срабатывает и при безответных атаках)</style>\n[WhenUse] Если потенциал [Breath] у себя не меньше 6, сила монеты +1\n[OnSucceedEvade] Получить <style=\"highlight\">2</style> [Breath] (3 раза за ход)\n[OnBattleEnd] Если в этом ходу эффект навыка не дал [BattleFieldKnow], получить 1 [BattleFieldKnow] (1 раз за ход)",
           "coinlist": [
             {}
           ]
@@ -3451,7 +3451,7 @@
         {
           "level": 4,
           "name": "Перевести дух",
-          "desc": "[StartBattle] Если у цели 4+ [WedgeMarkYellow], вместо этого активировать «Пронжу тебя быстро и наверняка» (1 раз за ход, срабатывает и при безответных атаках)\n[WhenUse] Если сила [Breath] у себя не меньше 6, сила монеты +1\n[OnSucceedEvade] Получить 2 [Breath] (3 раза за ход)\n<style=\"highlight\">[OnSucceedEvade] Получить 1 [Agility] на следующий ход (1 раз за ход)</style>\n[OnBattleEnd] Если в этом ходу эффект навыка не дал [BattleFieldKnow], получить 1 [BattleFieldKnow] (1 раз за ход)",
+          "desc": "[StartBattle] Если у цели 4+ [WedgeMarkYellow], вместо этого активировать «Пронжу тебя быстро и наверняка» (1 раз за ход, срабатывает и при безответных атаках)\n[WhenUse] Если потенциал [Breath] у себя не меньше 6, сила монеты +1\n[OnSucceedEvade] Получить 2 [Breath] (3 раза за ход)\n<style=\"highlight\">[OnSucceedEvade] Получить 1 [Agility] на следующий ход (1 раз за ход)</style>\n[OnBattleEnd] Если в этом ходу эффект навыка не дал [BattleFieldKnow], получить 1 [BattleFieldKnow] (1 раз за ход)",
           "coinlist": [
             {}
           ]
@@ -3464,7 +3464,7 @@
         {
           "level": 3,
           "name": "Я пронжу тебя быстро и точно",
-          "desc": "Этот навык считается атакующим даже при активации вместо защитного: на него не действуют эффекты изменения силы защиты, зато действуют эффекты изменения силы атаки\nЗа каждые 2 [WedgeMarkYellow] у цели сила столкновения +1 (макс. 4)\n[WhenUse] Если сумма силы [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1\n[WhenUse] Получить 2 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Дон Кихот</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +1\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Урон +20%\n[EndSkill] Снять все [WedgeMarkYellow] с цели\n[EndSkill] Увеличить [ComboWedge] на 3 у союзной Идентичности представителя <noparse>Офиса Клина</noparse> Отис",
+          "desc": "Этот навык считается атакующим даже при активации вместо защитного: на него не действуют эффекты изменения силы защиты, зато действуют эффекты изменения силы атаки\nЗа каждые 2 [WedgeMarkYellow] у цели сила столкновения +1 (макс. 4)\n[WhenUse] Если сумма потенциала [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1\n[WhenUse] Получить 2 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Дон Кихот</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +1\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Урон +20%\n[EndSkill] Снять все [WedgeMarkYellow] с цели\n[EndSkill] Увеличить [ComboWedge] на 3 у союзной Идентичности представителя <noparse>Офиса Клина</noparse> Отис",
           "coinlist": [
             {
               "coindescs": [
@@ -3520,7 +3520,7 @@
         {
           "level": 4,
           "name": "Я пронжу тебя быстро и точно",
-          "desc": "Этот навык считается атакующим даже при активации вместо защитного: на него не действуют эффекты изменения силы защиты, зато действуют эффекты изменения силы атаки\nЗа каждые 2 [WedgeMarkYellow] у цели сила столкновения +1 (макс. 4)\n[WhenUse] Если сумма силы [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1\n[WhenUse] Получить 2 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Дон Кихот</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +<style=\"highlight\">3</style>\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Урон +<style=\"highlight\">30%</style>\n[EndSkill] Снять все [WedgeMarkYellow] с цели\n[EndSkill] Увеличить [ComboWedge] на 3 у союзной Идентичности представителя <noparse>Офиса Клина</noparse> Отис",
+          "desc": "Этот навык считается атакующим даже при активации вместо защитного: на него не действуют эффекты изменения силы защиты, зато действуют эффекты изменения силы атаки\nЗа каждые 2 [WedgeMarkYellow] у цели сила столкновения +1 (макс. 4)\n[WhenUse] Если сумма потенциала [Breath] у себя и [Vibration] у цели не меньше 6, сила монеты +1\n[WhenUse] Получить 2 [Breath]\n[ComboSkill]: При резонансе с навыками <noparse>Клин — Дон Кихот</noparse> срабатывают эффекты ниже (1 раз за ход)\n- [WhenUse] Сила столкновения +<style=\"highlight\">3</style>\n- [WhenUse] Получить 1 [BattleFieldKnow]\n- [WhenUse] Урон +<style=\"highlight\">30%</style>\n[EndSkill] Снять все [WedgeMarkYellow] с цели\n[EndSkill] Увеличить [ComboWedge] на 3 у союзной Идентичности представителя <noparse>Офиса Клина</noparse> Отис",
           "coinlist": [
             {
               "coindescs": [

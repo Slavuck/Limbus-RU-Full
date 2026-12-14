@@ -191,7 +191,7 @@
         {
           "level": 1,
           "name": "Слабость...",
-          "desc": "[WhenUse] Если у цели есть [Burst], базовая сила +1 за каждые 3 ед. силы [Burst] на цели (максимум 3)",
+          "desc": "[WhenUse] Если у цели есть [Burst], базовая сила +1 за каждые 3 ед. потенциала [Burst] на цели (максимум 3)",
           "coinlist": [
             {
               "coindescs": [
@@ -953,7 +953,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Если у цели сила [Laceration] не менее 5, наносит 1 [Paralysis] на следующий ход"
+                  "desc": "[OnSucceedAttack] Если у цели потенциал [Laceration] не менее 5, наносит 1 [Paralysis] на следующий ход"
                 }
               ]
             }
@@ -989,14 +989,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Если сила [Laceration] у цели равна 7 или выше, наносит ещё 20% от нанесённого урона"
+                  "desc": "[OnSucceedAttack] Если потенциал [Laceration] у цели равен 7 или выше, наносит ещё 20% от нанесённого урона"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Если сила [Laceration] у цели равна 7 или выше, наносит ещё 20% от нанесённого урона"
+                  "desc": "[OnSucceedAttack] Если потенциал [Laceration] у цели равен 7 или выше, наносит ещё 20% от нанесённого урона"
                 }
               ]
             }
@@ -1051,14 +1051,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Если сила [Laceration] у цели равна 7 или выше, наносит ещё 20% от нанесённого урона"
+                  "desc": "[OnSucceedAttack] Если потенциал [Laceration] у цели равен 7 или выше, наносит ещё 20% от нанесённого урона"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Если сила [Laceration] у цели равна 7 или выше, наносит ещё 20% от нанесённого урона"
+                  "desc": "[OnSucceedAttack] Если потенциал [Laceration] у цели равен 7 или выше, наносит ещё 20% от нанесённого урона"
                 }
               ]
             }
@@ -1279,7 +1279,7 @@
         {
           "level": 1,
           "name": "Этика приёма гостей, 2-ая церемония: Связывание",
-          "desc": "[WhenUse] Базовая сила +1 за каждые 5 силы [Sinking] на цели (до 2)",
+          "desc": "[WhenUse] Базовая сила +1 за каждые 5 потенциала [Sinking] на цели (до 2)",
           "coinlist": [
             {
               "coindescs": [
@@ -1304,7 +1304,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Если у цели 8 или более силы [Sinking], повторно использовать эту монету (макс. 1 раз)"
+                  "desc": "[OnSucceedAttack] Если у цели 8 или более потенциала [Sinking], повторно использовать эту монету (макс. 1 раз)"
                 },
                 {
                   "desc": "[OnSucceedAttackHead] Наносит 4 [DefenseDown] и 1 [Vulnerable]"
@@ -1456,7 +1456,7 @@
         {
           "level": 1,
           "name": "Стук",
-          "desc": "[WhenUse] Наносит 1 [AttackDown] целям, у которых сила [Sinking] не менее 5",
+          "desc": "[WhenUse] Наносит 1 [AttackDown] целям, у которых потенциал [Sinking] не менее 5",
           "coinlist": [
             {
               "coindescs": [

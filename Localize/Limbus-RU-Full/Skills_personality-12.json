@@ -1696,7 +1696,7 @@
         {
           "level": 2,
           "name": "Атака в брешь",
-          "desc": "[WhenUse] Если сумма силы [Laceration] и [Vibration] на цели равна 6 и более, Сила монет +1",
+          "desc": "[WhenUse] Если сумма потенциала [Laceration] и [Vibration] на цели равна 6 и более, Сила монет +1",
           "coinlist": [
             {
               "coindescs": [
@@ -1720,7 +1720,7 @@
         {
           "level": 4,
           "name": "Атака в брешь",
-          "desc": "<style=\"highlight\">[WhenUse] Получает 1 [Agility] на следующий ход (Единожды за ход)</style>\n[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы [Laceration] и [Vibration] на цели <style=\"highlight\">(До 2)</style>",
+          "desc": "<style=\"highlight\">[WhenUse] Получает 1 [Agility] на следующий ход (Единожды за ход)</style>\n[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме потенциала [Laceration] и [Vibration] на цели <style=\"highlight\">(До 2)</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1809,7 +1809,7 @@
         {
           "level": 4,
           "name": "Двойной стилет",
-          "desc": "[WhenUse] сила монеты +1 <style=\"highlight\"> для каждого 6 </style> ([Laceration] + [Vibration]) на цели <style=\"highlight\">(максимальный 2)</style>\n[WinDuel] <style=\"highlight\">накладывает 1 [Vibration]</style> и спусковой [VibrationExplosion]; затем сократите [Vibration] Счёт цели на 1",
+          "desc": "[WhenUse] сила монеты +1 <style=\"highlight\"> для каждого 6 </style> ([Laceration] + [Vibration]) на цели <style=\"highlight\">(максимальный 2)</style>\n[WinDuel] <style=\"highlight\">накладывает 1 [Vibration]</style> и спусковой [VibrationExplosion]; затем сократите [Vibration] Счётчик цели на 1",
           "coinlist": [
             {
               "coindescs": [
@@ -1935,7 +1935,7 @@
         {
           "level": 1,
           "name": "Отчаянное положение",
-          "desc": "[CanDuelGuard]\n[StartBattle] Получает 1 [Agility] на следующий ход (Единожды за ход)\n[WhenUse] Если сумма силы [Laceration] и [Vibration] на цели равна 6 или более, сила монеты +1",
+          "desc": "[CanDuelGuard]\n[StartBattle] Получает 1 [Agility] на следующий ход (Единожды за ход)\n[WhenUse] Если сумма потенциала [Laceration] и [Vibration] на цели равна 6 или более, сила монеты +1",
           "coinlist": [
             {
               "coindescs": [
@@ -1949,7 +1949,7 @@
         {
           "level": 4,
           "name": "Отчаянное положение",
-          "desc": "[CanDuelGuard]\n<style=\"highlight\">[StartBattle] Увеличивает в течение этого хода лимит активаций своего альтернативного первого навыка 「Милость」 через эффект пассивного умения 「Изгнанный из семьи блюститель порядка」 до 2 раз за ход</style>\n[StartBattle] Получает 1 [Agility] на следующий ход (Единожды за ход)\n[WhenUse] Сила монеты +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы [Laceration] и [Vibration] на атакующем <style=\"highlight\">(До 2)</style>\n<style=\"highlight\">[WinDuel] Наносит 2 [Vibration] атаковавшему</style>",
+          "desc": "[CanDuelGuard]\n<style=\"highlight\">[StartBattle] Увеличивает в течение этого хода лимит активаций своего альтернативного первого навыка 「Милость」 через эффект пассивного умения 「Изгнанный из семьи блюститель порядка」 до 2 раз за ход</style>\n[StartBattle] Получает 1 [Agility] на следующий ход (Единожды за ход)\n[WhenUse] Сила монеты +1 <style=\"highlight\">за каждые 6</style> единиц в сумме потенциала [Laceration] и [Vibration] на атакующем <style=\"highlight\">(До 2)</style>\n<style=\"highlight\">[WinDuel] Наносит 2 [Vibration] атаковавшему</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2007,7 +2007,7 @@
         {
           "level": 3,
           "name": "Ночное шило",
-          "desc": "Наносит на 10% больше урона за каждую единицу в сумме своей [Agility] и [Binding] на цели (До 40%)\nЕсли текущие ОЗ цели равны 20% или ниже, наносит ей на 50% больше урона (В фокусированных битвах учитываются ОЗ Ядра цели)\n[WhenUse] Сила монет +1 за каждые 4 единицы в сумме силы [Laceration] и [Vibration] на цели (До 2)\n[WinDuel] [VibrationExplosion] цели",
+          "desc": "Наносит на 10% больше урона за каждую единицу в сумме своей [Agility] и [Binding] на цели (До 40%)\nЕсли текущие ОЗ цели равны 20% или ниже, наносит ей на 50% больше урона (В фокусированных битвах учитываются ОЗ Ядра цели)\n[WhenUse] Сила монет +1 за каждые 4 единицы в сумме потенциала [Laceration] и [Vibration] на цели (До 2)\n[WinDuel] [VibrationExplosion] цели",
           "coinlist": [
             {
               "coindescs": [
@@ -2060,7 +2060,7 @@
         {
           "level": 4,
           "name": "Ночное шило",
-          "desc": "Наносит на <style=\"highlight\">15%</style> больше урона за каждую единицу в сумме своей [Agility] и [Binding] на цели (До <style=\"highlight\">60%</style>)\n<style=\"highlight\">Если цель (Ядро или Часть цели в фокусированных битвах) имеет щит, наносит на 30% больше урона</style>\n<style=\"highlight\">Наносит на 1% больше урона за каждый 1% потерянных ОЗ цели</style>\n- Если текущие ОЗ цели равны 20% или ниже, <style=\"highlight\">наносит ей на 100% больше урона вместо этого</style>\n(В фокусированных битвах учитываются ОЗ Ядра цели)\n<style=\"highlight\">[WhenUse] Наносит цели 5 [DefenseDown]</style>\n[WhenUse] Сила монет +1 за каждые 4 единицы в сумме силы [Laceration] и [Vibration] на цели (До <style=\"highlight\">3</style>)\n[WinDuel] <style=\"highlight\">Наносит цели 4 [Vibration] и затем</style> [VibrationExplosion]",
+          "desc": "Наносит на <style=\"highlight\">15%</style> больше урона за каждую единицу в сумме своей [Agility] и [Binding] на цели (До <style=\"highlight\">60%</style>)\n<style=\"highlight\">Если цель (Ядро или Часть цели в фокусированных битвах) имеет щит, наносит на 30% больше урона</style>\n<style=\"highlight\">Наносит на 1% больше урона за каждый 1% потерянных ОЗ цели</style>\n- Если текущие ОЗ цели равны 20% или ниже, <style=\"highlight\">наносит ей на 100% больше урона вместо этого</style>\n(В фокусированных битвах учитываются ОЗ Ядра цели)\n<style=\"highlight\">[WhenUse] Наносит цели 5 [DefenseDown]</style>\n[WhenUse] Сила монет +1 за каждые 4 единицы в сумме потенциала [Laceration] и [Vibration] на цели (До <style=\"highlight\">3</style>)\n[WinDuel] <style=\"highlight\">Наносит цели 4 [Vibration] и затем</style> [VibrationExplosion]",
           "coinlist": [
             {
               "coindescs": [
@@ -2160,7 +2160,7 @@
         {
           "level": 4,
           "name": "Пристальный взгляд: нулевая дальность",
-          "desc": "Сила монет +1 при выполнении хотя бы одного условия:\n<style=\"highlight\">- Скорость цели выше скорости этой единицы на 3 или более</style>\n- Скорость этой единицы равна 1 или ниже\n- У цели есть [DelusionGregBigBird]\n<style=\"highlight\">[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме силы [Sinking] и [Combustion]</style>\n[WhenUse] Получает 1 [Binding] на следующий ход",
+          "desc": "Сила монет +1 при выполнении хотя бы одного условия:\n<style=\"highlight\">- Скорость цели выше скорости этой единицы на 3 или более</style>\n- Скорость этой единицы равна 1 или ниже\n- У цели есть [DelusionGregBigBird]\n<style=\"highlight\">[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме потенциала [Sinking] и [Combustion]</style>\n[WhenUse] Получает 1 [Binding] на следующий ход",
           "coinlist": [
             {
               "coindescs": [
@@ -2268,7 +2268,7 @@
         {
           "level": 4,
           "name": "Уничтожить зримое с помощью незримого",
-          "desc": "Сила в столкновении +2 при одном из следующих условий:\n<style=\"highlight\">- Скорость цели выше скорости этой единицы на 3 или более</style>\n- Скорость этой единицы равна 1 или ниже\n- У цели есть [DelusionGregBigBird]\n<style=\"highlight\">[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме силы [Sinking] и [Combustion]</style>",
+          "desc": "Сила в столкновении +2 при одном из следующих условий:\n<style=\"highlight\">- Скорость цели выше скорости этой единицы на 3 или более</style>\n- Скорость этой единицы равна 1 или ниже\n- У цели есть [DelusionGregBigBird]\n<style=\"highlight\">[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме потенциала [Sinking] и [Combustion]</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2350,7 +2350,7 @@
         {
           "level": 4,
           "name": "Спасение для тех, кто очарован лампой",
-          "desc": "Сила монет +1 и на <style=\"highlight\">40%</style> больше урона при одном из следующих условий:\n<style=\"highlight\">- Скорость цели выше скорости этой единицы на 3 или более</style>\n- Скорость этой единицы равна 1 или ниже\n- Цель имеет [DelusionGregBigBird]\n<style=\"highlight\">[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме силы [Sinking] и [Combustion]</style>\n[WhenUse] Если цель имеет [DelusionGregBigBird]:\n- Все монеты этого навыка становятся [SuperCoin]\n- Сила в столкновении +3\n[EndSkill] Если цель убита или имеет 3 [DelusionGregBigBird], получает 1 [PlusCoinValueUp] на следующий ход (Единожды за ход)",
+          "desc": "Сила монет +1 и на <style=\"highlight\">40%</style> больше урона при одном из следующих условий:\n<style=\"highlight\">- Скорость цели выше скорости этой единицы на 3 или более</style>\n- Скорость этой единицы равна 1 или ниже\n- Цель имеет [DelusionGregBigBird]\n<style=\"highlight\">[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме потенциала [Sinking] и [Combustion]</style>\n[WhenUse] Если цель имеет [DelusionGregBigBird]:\n- Все монеты этого навыка становятся [SuperCoin]\n- Сила в столкновении +3\n[EndSkill] Если цель убита или имеет 3 [DelusionGregBigBird], получает 1 [PlusCoinValueUp] на следующий ход (Единожды за ход)",
           "coinlist": [
             {
               "coindescs": [
@@ -2427,7 +2427,7 @@
         {
           "level": 1,
           "name": "Выпуск электричества",
-          "desc": "[WhenUse] Сила монет +1, если сила своего [Charge] равна 3 и более",
+          "desc": "[WhenUse] Сила монет +1, если потенциал своего [Charge] равен 3 и более",
           "coinlist": [
             {
               "coindescs": [
@@ -2454,7 +2454,7 @@
         {
           "level": 2,
           "name": "Выпуск электричества",
-          "desc": "[WhenUse] Сила монет +1, если сила своего [Charge] равна 3 и более\n<style=\"highlight\">[WhenUse] Сила в столкновении +1, если свой счётчик [Charge] равен 5 и более</style>",
+          "desc": "[WhenUse] Сила монет +1, если потенциал своего [Charge] равен 3 и более\n<style=\"highlight\">[WhenUse] Сила в столкновении +1, если свой счётчик [Charge] равен 5 и более</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2528,7 +2528,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Повышает свой счётчик [Charge] на текущую силу [Charge] (До 3)"
+                  "desc": "[OnSucceedAttack] Повышает свой счётчик [Charge] на текущий потенциал [Charge] (До 3)"
                 },
                 {
                   "desc": "[OnSucceedAttack] Наносит 2 [Burst]"
@@ -2562,7 +2562,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Повышает свой счётчик [Charge] на <style=\"highlight\">(</style>Сила своего [Charge] <style=\"highlight\">+ 1</style>) (До 4)"
+                  "desc": "[OnSucceedAttack] Повышает свой счётчик [Charge] на <style=\"highlight\">(</style>Потенциал своего [Charge] <style=\"highlight\">+ 1</style>) (До 4)"
                 },
                 {
                   "desc": "[OnSucceedAttack] Накладывает 2 [Burst]<style=\"highlight\"></style>"
@@ -2596,7 +2596,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Повышает свой счётчик [Charge] на (Сила своего [Charge] + <style=\"highlight\">2</style>) (До <style=\"highlight\">5</style>)"
+                  "desc": "[OnSucceedAttack] Повышает свой счётчик [Charge] на (Потенциал своего [Charge] + <style=\"highlight\">2</style>) (До <style=\"highlight\">5</style>)"
                 },
                 {
                   "desc": "[OnSucceedAttack] Накладывает 2 [Burst]<style=\"highlight\"></style>"
@@ -2606,7 +2606,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 2 [PhotoElectricity]\n<style=\"highlight\">- Наносит на 1 [PhotoElectricity] больше, если сила своего [Charge] равна 3 и более</style>"
+                  "desc": "[OnSucceedAttack] Наносит 2 [PhotoElectricity]\n<style=\"highlight\">- Наносит на 1 [PhotoElectricity] больше, если потенциал своего [Charge] равен 3 и более</style>"
                 }
               ]
             }
@@ -2636,10 +2636,10 @@
                   "desc": "[OnSucceedAttack] Наносит 2 [Burst] и повышает счётчик [Burst] на 2"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит 2 [PhotoElectricity]\n- Наносит на 1 [PhotoElectricity] больше, если сила своего [Charge] равна 3 и более"
+                  "desc": "[OnSucceedAttack] Наносит 2 [PhotoElectricity]\n- Наносит на 1 [PhotoElectricity] больше, если потенциал своего [Charge] равен 3 и более"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит [ChargedSting] на следующий ход в количестве силы своего [Charge] (До 3)\n- Если сила своего [Charge] равна 5 и более, то наносит 3 [ChargedSting] на этот и следующий ход вместо этого (Единожды за ход)"
+                  "desc": "[OnSucceedAttack] Наносит [ChargedSting] на следующий ход в количестве потенциала своего [Charge] (До 3)\n- Если потенциал своего [Charge] равен 5 и более, то наносит 3 [ChargedSting] на этот и следующий ход вместо этого (Единожды за ход)"
                 }
               ]
             }
@@ -2673,7 +2673,7 @@
                   "desc": "[OnSucceedAttack] Нанести 2 [PhotoElectricity]\n- При 3+ [Charge] нанести 3 [PhotoElectricity] вместо <style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит [ChargedSting] на следующий ход в количестве силы своего [Charge] (До <style=\"highlight\">5</style>)\n- Если сила своего [Charge] равна 5 и более, то наносит <style=\"highlight\">5</style> [ChargedSting] на этот и следующий ход вместо этого (Единожды за ход)"
+                  "desc": "[OnSucceedAttack] Наносит [ChargedSting] на следующий ход в количестве потенциала своего [Charge] (До <style=\"highlight\">5</style>)\n- Если потенциал своего [Charge] равен 5 и более, то наносит <style=\"highlight\">5</style> [ChargedSting] на этот и следующий ход вместо этого (Единожды за ход)"
                 }
               ]
             }
@@ -2695,7 +2695,7 @@
         {
           "level": 4,
           "name": "Защитные способности этого ЭГО-дара обладают уникальным превосходством",
-          "desc": "[StartBattle] Получает <style=\"highlight\">2</style> [HighVoltageExoshell] (Единожды за ход)\n<style=\"highlight\">[WhenUse] Сила монеты повышается на текущую силу [Charge] (До 5)</style>\n[WhenUse] Повышает свой счётчик [Charge] на 2 (До 2 раз за ход)\n[WhenUse] Этот слот получает 5 [Aggro] на следующий ход",
+          "desc": "[StartBattle] Получает <style=\"highlight\">2</style> [HighVoltageExoshell] (Единожды за ход)\n<style=\"highlight\">[WhenUse] Сила монеты повышается на текущий потенциал [Charge] (До 5)</style>\n[WhenUse] Повышает свой счётчик [Charge] на 2 (До 2 раз за ход)\n[WhenUse] Этот слот получает 5 [Aggro] на следующий ход",
           "coinlist": [
             {}
           ]
@@ -2739,7 +2739,7 @@
                   "desc": "[OnSucceedAttack] Наносит 3 [PhotoElectricity]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит [ChargedSting] на следующий ход в количестве силы своего [Charge] (До 3)\n- Если сила своего [Charge] равна 5 и более, то наносит 3 [ChargedSting] на этот и следующий ход вместо этого (Единожды за ход)"
+                  "desc": "[OnSucceedAttack] Наносит [ChargedSting] на следующий ход в количестве потенциала своего [Charge] (До 3)\n- Если потенциал своего [Charge] равен 5 и более, то наносит 3 [ChargedSting] на этот и следующий ход вместо этого (Единожды за ход)"
                 }
               ]
             }
@@ -2779,7 +2779,7 @@
                   "desc": "[OnSucceedAttack] Наносит 3 [PhotoElectricity]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит [ChargedSting] на следующий ход в количестве силы своего [Charge] (До <style=\"highlight\">5</style>)\n- Если сила своего [Charge] равна 5 и более, то наносит <style=\"highlight\">5</style> [ChargedSting] на этот и следующий ход вместо этого (Единожды за ход)"
+                  "desc": "[OnSucceedAttack] Наносит [ChargedSting] на следующий ход в количестве потенциала своего [Charge] (До <style=\"highlight\">5</style>)\n- Если потенциал своего [Charge] равен 5 и более, то наносит <style=\"highlight\">5</style> [ChargedSting] на этот и следующий ход вместо этого (Единожды за ход)"
                 }
               ]
             }
@@ -2817,7 +2817,7 @@
         {
           "level": 2,
           "name": "Вспышка восхода",
-          "desc": "<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме силы [Combustion] и [Vibration] на цели (До 3)</style>\n[WhenUse] Если текущее значение [StigmaWorkshopHandStep1] максимально, то вторая монета этого навыка дублируется в качестве [SuperCoin]",
+          "desc": "<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме потенциала [Combustion] и [Vibration] на цели (До 3)</style>\n[WhenUse] Если текущее значение [StigmaWorkshopHandStep1] максимально, то вторая монета этого навыка дублируется в качестве [SuperCoin]",
           "coinlist": [
             {
               "coindescs": [
@@ -2841,7 +2841,7 @@
         {
           "level": 4,
           "name": "Вспышка восхода",
-          "desc": "[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме силы [Combustion] и [Vibration] на цели (До 3)\n[WhenUse] При <style=\"highlight\">20 и более</style> [StigmaWorkshopHandStep1] вторая монета этого навыка дублируется в качестве [SuperCoin]",
+          "desc": "[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме потенциала [Combustion] и [Vibration] на цели (До 3)\n[WhenUse] При <style=\"highlight\">20 и более</style> [StigmaWorkshopHandStep1] вторая монета этого навыка дублируется в качестве [SuperCoin]",
           "coinlist": [
             {
               "coindescs": [
@@ -2904,7 +2904,7 @@
         {
           "level": 2,
           "name": "Клинок зарева",
-          "desc": "<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме силы [Combustion] и [Vibration] на цели (До 4)</style>\n[WhenUse] При 20 и более [StigmaWorkshopHandStep1] третья монета этого навыка дублируется в качестве [SuperCoin]",
+          "desc": "<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме потенциала [Combustion] и [Vibration] на цели (До 4)</style>\n[WhenUse] При 20 и более [StigmaWorkshopHandStep1] третья монета этого навыка дублируется в качестве [SuperCoin]",
           "coinlist": [
             {
               "coindescs": [
@@ -3064,7 +3064,7 @@
         {
           "level": 1,
           "name": "Защитник",
-          "desc": "[DuelCounter]\n[StartBattle] Получает 1 [SupportProtect] (Единожды за ход)\n[WhenUse] Повышает значение [StigmaWorkshopHandStep1] на 5 (Единожды за ход)\n[WinDuel] Понижает свой счётчик [Combustion] на 2 (Единожды за ход)\n[EndSkillAll] Понижает свою силу [Combustion] на 5 (Единожды за ход)",
+          "desc": "[DuelCounter]\n[StartBattle] Получает 1 [SupportProtect] (Единожды за ход)\n[WhenUse] Повышает значение [StigmaWorkshopHandStep1] на 5 (Единожды за ход)\n[WinDuel] Понижает свой счётчик [Combustion] на 2 (Единожды за ход)\n[EndSkillAll] Понижает свой потенциал [Combustion] на 5 (Единожды за ход)",
           "coinlist": [
             {
               "coindescs": [
@@ -3088,7 +3088,7 @@
         {
           "level": 3,
           "name": "Защитник",
-          "desc": "[DuelCounter]\n[StartBattle] Получает 1 [SupportProtect] (Единожды за ход)\n<style=\"highlight\">[BeforeUse] Использует альтернативный третий навык 「На заре」 вместо этого при максимальном значении [StigmaWorkshopHandStep1] (Единожды за ход)</style>\n[WhenUse] Повышает значение [StigmaWorkshopHandStep1] на 5 (Единожды за ход)\n[WinDuel] Понижает свой счётчик [Combustion] на 2 (Единожды за ход)\n[EndSkillAll] Понижает свою силу [Combustion] на 5 (Единожды за ход)",
+          "desc": "[DuelCounter]\n[StartBattle] Получает 1 [SupportProtect] (Единожды за ход)\n<style=\"highlight\">[BeforeUse] Использует альтернативный третий навык 「На заре」 вместо этого при максимальном значении [StigmaWorkshopHandStep1] (Единожды за ход)</style>\n[WhenUse] Повышает значение [StigmaWorkshopHandStep1] на 5 (Единожды за ход)\n[WinDuel] Понижает свой счётчик [Combustion] на 2 (Единожды за ход)\n[EndSkillAll] Понижает свой потенциал [Combustion] на 5 (Единожды за ход)",
           "coinlist": [
             {
               "coindescs": [
@@ -3112,7 +3112,7 @@
         {
           "level": 4,
           "name": "Защитник",
-          "desc": "[DuelCounter]\n[StartBattle] Получает 1 [SupportProtect] (Единожды за ход)\n[BeforeUse] Использует альтернативный третий навык 「На заре」 вместо этого при максимальном значении [StigmaWorkshopHandStep1] (Единожды за ход)\n[WhenUse] Повышает значение [StigmaWorkshopHandStep1] на 5 (Единожды за ход)\n<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме силы [Combustion] и [Vibration] на цели (До 2)</style>\n[WinDuel] Понижает свой счётчик [Combustion] на 2 (Единожды за ход)\n[EndSkillAll] Понижает свою силу [Combustion] на 5 (Единожды за ход)",
+          "desc": "[DuelCounter]\n[StartBattle] Получает 1 [SupportProtect] (Единожды за ход)\n[BeforeUse] Использует альтернативный третий навык 「На заре」 вместо этого при максимальном значении [StigmaWorkshopHandStep1] (Единожды за ход)\n[WhenUse] Повышает значение [StigmaWorkshopHandStep1] на 5 (Единожды за ход)\n<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме потенциала [Combustion] и [Vibration] на цели (До 2)</style>\n[WinDuel] Понижает свой счётчик [Combustion] на 2 (Единожды за ход)\n[EndSkillAll] Понижает свой потенциал [Combustion] на 5 (Единожды за ход)",
           "coinlist": [
             {
               "coindescs": [
@@ -3198,7 +3198,7 @@
         {
           "level": 4,
           "name": "На заре",
-          "desc": "Наносите +<style=\"highlight\">75</style>% урона за каждую единицу веса атаки сверх # фактических целей (в сфокусированных столкновениях за цели считаются части)\n[WhenUse] На следующий ход наложить 2 [Protection] на 2 случайных союзников, кроме себя\n(сначала союзникам без [Protection], а среди них — союзникам Бюро «Рассвет»[TabExplain]; применяется 1 раз за ход)\n[WhenUse] Если сила [Combustion] на себе составляет 15 или больше, сила монеты +1\n<style=\"highlight\">[WhenUse] Сила монеты +1 за каждые 6 единиц суммы [Combustion] и [Vibration] на основной цели (максимум 2)</style>\n[EndSkill] Активировать следующие эффекты:\n- Применить 3 [DawnLight] следующий ход ко всем союзникам\n- Потреблять до 15 [Combustion] на себе и исцелять (15 + [Combustion] поглощённого) % ОЗ\n- Потреблять всё [StigmaWorkshopHandStep1] на себе",
+          "desc": "Наносите +<style=\"highlight\">75</style>% урона за каждую единицу веса атаки сверх # фактических целей (в сфокусированных столкновениях за цели считаются части)\n[WhenUse] На следующий ход наложить 2 [Protection] на 2 случайных союзников, кроме себя\n(сначала союзникам без [Protection], а среди них — союзникам Бюро «Рассвет»[TabExplain]; применяется 1 раз за ход)\n[WhenUse] Если потенциал [Combustion] на себе составляет 15 или больше, сила монеты +1\n<style=\"highlight\">[WhenUse] Сила монеты +1 за каждые 6 единиц суммы [Combustion] и [Vibration] на основной цели (максимум 2)</style>\n[EndSkill] Активировать следующие эффекты:\n- Применить 3 [DawnLight] следующий ход ко всем союзникам\n- Потреблять до 15 [Combustion] на себе и исцелять (15 + [Combustion] поглощённого) % ОЗ\n- Потреблять всё [StigmaWorkshopHandStep1] на себе",
           "flavor": "    На одном из бесчисленных бушующих полей сражений Дымовой Войны эта самая техника расплавила и расколола последнюю пару крыльев некоего решающего оружия и пространство, в котором оно находилось, предвещая конец рассвета.\n\n    «Ха... Я чуть не умерла...!»\n    «Эй. Сможешь... прикончить этого монстра?»",
           "coinlist": [
             {
@@ -3246,7 +3246,7 @@
                   "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Активировать [Combustion] по цели; затем уменьшите [Combustion] Счёт цели на 1<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Активировать [Combustion] по цели; затем уменьшите [Combustion] Счётчик цели на 1<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3335,7 +3335,7 @@
         {
           "level": 2,
           "name": "Пульсирующая нить",
-          "desc": "[StartBattle] Восстановить 10% ОЗ союзнику со статусом [RougeGregLink] (1 раз за ход)\n[WhenUse] Если счётчик [ChargeRougeAlly] ниже 5, потратить (2 × (5 − текущий счётчик [ChargeRougeAlly]))% ОЗ, чтобы поднять счётчик [ChargeRougeAlly] до 5\n<style=\"highlight\">[WhenUse] Если сила [Laceration] цели не ниже 6, сила монеты +1</style>",
+          "desc": "[StartBattle] Восстановить 10% ОЗ союзнику со статусом [RougeGregLink] (1 раз за ход)\n[WhenUse] Если счётчик [ChargeRougeAlly] ниже 5, потратить (2 × (5 − текущий счётчик [ChargeRougeAlly]))% ОЗ, чтобы поднять счётчик [ChargeRougeAlly] до 5\n<style=\"highlight\">[WhenUse] Если потенциал [Laceration] цели не ниже 6, сила монеты +1</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -3363,7 +3363,7 @@
         {
           "level": 4,
           "name": "Пульсирующая нить",
-          "desc": "[StartBattle] Восстановить 10% ОЗ союзнику со статусом [RougeGregLink] (1 раз за ход)\n[WhenUse] Если счётчик [ChargeRougeAlly] ниже 5, потратить (2 × (5 − текущий счётчик [ChargeRougeAlly]))% ОЗ, чтобы поднять счётчик [ChargeRougeAlly] до 5\n<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 2 силы [ChargeRougeAlly] у себя (макс. 2)</style>\n[WhenUse] Если сила [Laceration] цели не ниже 6, сила монеты +1",
+          "desc": "[StartBattle] Восстановить 10% ОЗ союзнику со статусом [RougeGregLink] (1 раз за ход)\n[WhenUse] Если счётчик [ChargeRougeAlly] ниже 5, потратить (2 × (5 − текущий счётчик [ChargeRougeAlly]))% ОЗ, чтобы поднять счётчик [ChargeRougeAlly] до 5\n<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 2 потенциала [ChargeRougeAlly] у себя (макс. 2)</style>\n[WhenUse] Если потенциал [Laceration] цели не ниже 6, сила монеты +1",
           "coinlist": [
             {
               "coindescs": [
@@ -3423,7 +3423,7 @@
         {
           "level": 2,
           "name": "Жажда и желание в одной пряди",
-          "desc": "[StartBattle] Увеличить счётчик [Charge] на 4 у союзников со статусом [RougeGregLink] (1 раз за ход)\n[StartBattle] Наложить 1 [AttackUp] на все союзные Идентичности из «Ле Руж» или с экипированными навыками Похоти, включая себя (1 раз за ход)\n\n<style=\"highlight\">[WhenUse] Сила монеты +1 за каждые 6 силы [Laceration] на цели (макс. 2)</style>\n[WhenUse] Потратить 4 счётчика [ChargeRougeAlly] для получения +1 к итоговой силе",
+          "desc": "[StartBattle] Увеличить счётчик [Charge] на 4 у союзников со статусом [RougeGregLink] (1 раз за ход)\n[StartBattle] Наложить 1 [AttackUp] на все союзные Идентичности из «Ле Руж» или с экипированными навыками Похоти, включая себя (1 раз за ход)\n\n<style=\"highlight\">[WhenUse] Сила монеты +1 за каждые 6 потенциала [Laceration] на цели (макс. 2)</style>\n[WhenUse] Потратить 4 счётчика [ChargeRougeAlly] для получения +1 к итоговой силе",
           "coinlist": [
             {
               "coindescs": [
@@ -3450,7 +3450,7 @@
         {
           "level": 4,
           "name": "Жажда и желание в одной пряди",
-          "desc": "[StartBattle] Увеличить счётчик [Charge] на 4 у союзников со статусом [RougeGregLink] (1 раз за ход)\n[StartBattle] Наложить 1 [AttackUp] на все союзные Идентичности из «Ле Руж» или с экипированными навыками Похоти, включая себя (1 раз за ход)\n\n<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 2 силы [ChargeRougeAlly] у себя (макс. 2)</style>\n[WhenUse] Сила монеты +1 за каждые 6 силы [Laceration] на цели (макс. 2)\n[WhenUse] Потратить 4 счётчика [ChargeRougeAlly] для получения +1 к итоговой силе",
+          "desc": "[StartBattle] Увеличить счётчик [Charge] на 4 у союзников со статусом [RougeGregLink] (1 раз за ход)\n[StartBattle] Наложить 1 [AttackUp] на все союзные Идентичности из «Ле Руж» или с экипированными навыками Похоти, включая себя (1 раз за ход)\n\n<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 2 потенциала [ChargeRougeAlly] у себя (макс. 2)</style>\n[WhenUse] Сила монеты +1 за каждые 6 потенциала [Laceration] на цели (макс. 2)\n[WhenUse] Потратить 4 счётчика [ChargeRougeAlly] для получения +1 к итоговой силе",
           "coinlist": [
             {
               "coindescs": [
@@ -3482,7 +3482,7 @@
         {
           "level": 3,
           "name": "Сияющий клубок нитей",
-          "desc": "[StartBattle] Наложить 2 [AttackUp] на себя и на союзника со статусом [RougeGregLink]\n[StartBattle] Наложить 2 [Enhancement] и 3 [RougeGregAutoHeal] на союзника со статусом [RougeGregLink] (2 раза за ход)\n- Если этот союзник из «Ле Руж», дополнительно наложить 2 [AttackDmgUp]\n\n[WhenUse] При силе [ChargeRougeAlly] 2 или выше итоговая сила +1\n[WhenUse] Если сила [Laceration] цели не ниже 6, сила монеты +1\n[WhenUse] Урон +30% за каждый [RougeGregWarmUp] у себя\n\n[EndSkill] Потратить до 15 счётчика [ChargeRougeAlly], чтобы увеличить счётчик [Charge] на столько же единиц счётчика [ChargeRougeAlly] у союзника со статусом [RougeGregLink]\n- Если от этого счётчик [Charge] цели превышает максимум, восстановить ей процент ОЗ, равный избытку",
+          "desc": "[StartBattle] Наложить 2 [AttackUp] на себя и на союзника со статусом [RougeGregLink]\n[StartBattle] Наложить 2 [Enhancement] и 3 [RougeGregAutoHeal] на союзника со статусом [RougeGregLink] (2 раза за ход)\n- Если этот союзник из «Ле Руж», дополнительно наложить 2 [AttackDmgUp]\n\n[WhenUse] При потенциале [ChargeRougeAlly] 2 или выше итоговая сила +1\n[WhenUse] Если потенциал [Laceration] цели не ниже 6, сила монеты +1\n[WhenUse] Урон +30% за каждый [RougeGregWarmUp] у себя\n\n[EndSkill] Потратить до 15 счётчика [ChargeRougeAlly], чтобы увеличить счётчик [Charge] на столько же единиц счётчика [ChargeRougeAlly] у союзника со статусом [RougeGregLink]\n- Если от этого счётчик [Charge] цели превышает максимум, восстановить ей процент ОЗ, равный избытку",
           "coinlist": [
             {
               "coindescs": [
@@ -3510,7 +3510,7 @@
         {
           "level": 4,
           "name": "Сияющий клубок нитей",
-          "desc": "[StartBattle] Наложить 2 [AttackUp] на себя и на союзника со статусом [RougeGregLink]\n[StartBattle] Наложить 2 [Enhancement] и 3 [RougeGregAutoHeal] на союзника со статусом [RougeGregLink] (2 раза за ход)\n- Если этот союзник из «Ле Руж», дополнительно наложить 2 [AttackDmgUp]\n\n[WhenUse] Итоговая сила +1 за каждые 2 силы [ChargeRougeAlly] у себя (макс. 3)\n[WhenUse] Сила монеты +1 за каждые 6 силы [Laceration] на цели (макс. 2)\n[WhenUse] Урон +30% за каждый [RougeGregWarmUp] у себя\n\n[EndSkill] Потратить до 15 счётчика [ChargeRougeAlly], чтобы увеличить счётчик [Charge] на столько же единиц счётчика [ChargeRougeAlly] у союзника со статусом [RougeGregLink]\n- Если от этого счётчик [Charge] цели превышает максимум, восстановить ей процент ОЗ, равный избытку",
+          "desc": "[StartBattle] Наложить 2 [AttackUp] на себя и на союзника со статусом [RougeGregLink]\n[StartBattle] Наложить 2 [Enhancement] и 3 [RougeGregAutoHeal] на союзника со статусом [RougeGregLink] (2 раза за ход)\n- Если этот союзник из «Ле Руж», дополнительно наложить 2 [AttackDmgUp]\n\n[WhenUse] Итоговая сила +1 за каждые 2 потенциала [ChargeRougeAlly] у себя (макс. 3)\n[WhenUse] Сила монеты +1 за каждые 6 потенциала [Laceration] на цели (макс. 2)\n[WhenUse] Урон +30% за каждый [RougeGregWarmUp] у себя\n\n[EndSkill] Потратить до 15 счётчика [ChargeRougeAlly], чтобы увеличить счётчик [Charge] на столько же единиц счётчика [ChargeRougeAlly] у союзника со статусом [RougeGregLink]\n- Если от этого счётчик [Charge] цели превышает максимум, восстановить ей процент ОЗ, равный избытку",
           "coinlist": [
             {
               "coindescs": [

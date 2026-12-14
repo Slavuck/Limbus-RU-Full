@@ -974,7 +974,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "Если сила своего [Charge] равна 3 и более, наносит на (Сила своего [Charge] × <style=\"highlight\">8</style>)% больше урона этой монетой (До <style=\"highlight\">40%</style>)"
+                  "desc": "Если потенциал своего [Charge] равен 3 и более, наносит на (Потенциал своего [Charge] × <style=\"highlight\">8</style>)% больше урона этой монетой (До <style=\"highlight\">40%</style>)"
                 },
                 {
                   "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит 1 [VioletTakeDamageUp] на следующий ход\n- При 2 и более [Charge] дополнительно наносит ещё 1 [VioletTakeDamageUp]</style>"
@@ -2142,7 +2142,7 @@
         {
           "level": 2,
           "name": "Безошибочно, как того требует предписание",
-          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на 10% больше урона\n<style=\"highlight\">Если сумма силы своего [Breath] и [Sinking] на цели равна 6 и более, Сила монет +1</style>\n[WhenUse] Повышает свой счётчик [Breath] на 2",
+          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на 10% больше урона\n<style=\"highlight\">Если сумма потенциала своего [Breath] и [Sinking] на цели равна 6 и более, Сила монет +1</style>\n[WhenUse] Повышает свой счётчик [Breath] на 2",
           "coinlist": [
             {
               "coindescs": [
@@ -2214,7 +2214,7 @@
         {
           "level": 2,
           "name": "Исполнять предписание, практиковаться вновь",
-          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], он получает +1 к Силе в столкновении\n<style=\"highlight\">Если сумма силы своего [Breath] и [Sinking] на цели равна 6 и более, Сила монет +1</style>\n[WhenUse] Получает 3 [Breath] <style=\"highlight\">и повышает счётчик [Breath] на 1</style>",
+          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], он получает +1 к Силе в столкновении\n<style=\"highlight\">Если сумма потенциала своего [Breath] и [Sinking] на цели равна 6 и более, Сила монет +1</style>\n[WhenUse] Получает 3 [Breath] <style=\"highlight\">и повышает счётчик [Breath] на 1</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2242,7 +2242,7 @@
         {
           "level": 4,
           "name": "Исполнять предписание, практиковаться вновь",
-          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], он получает +1 к <style=\"highlight\">Итоговой силе</style>\nСила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы своего [Breath] и [Sinking] на цели <style=\"highlight\">(До 2)</style>\n[WhenUse] Получает 3 [Breath] и повышает счётчик [Breath] на 2",
+          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], он получает +1 к <style=\"highlight\">Итоговой силе</style>\nСила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме потенциала своего [Breath] и [Sinking] на цели <style=\"highlight\">(До 2)</style>\n[WhenUse] Получает 3 [Breath] и повышает счётчик [Breath] на 2",
           "coinlist": [
             {
               "coindescs": [
@@ -2278,7 +2278,7 @@
         {
           "level": 3,
           "name": "Как того требует предписание, вы будете устранены.",
-          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на 20% больше урона при критических попаданиях\nЕсли сумма силы своего [Breath] и [Sinking] на цели равна 6 и более, Сила монет +1\n[StartBattle] При 6 и более [BlessingOfIndexPrescriptAlly] все монеты этого навыка становятся [SuperCoin]\n[WhenUse] Повышает свой счётчик [Breath] на 3",
+          "desc": "Если этот навык имеет [IndexPrescriptTargetMarkToEnemy], наносит им на 20% больше урона при критических попаданиях\nЕсли сумма потенциала своего [Breath] и [Sinking] на цели равна 6 и более, Сила монет +1\n[StartBattle] При 6 и более [BlessingOfIndexPrescriptAlly] все монеты этого навыка становятся [SuperCoin]\n[WhenUse] Повышает свой счётчик [Breath] на 3",
           "coinlist": [
             {
               "coindescs": [
@@ -2641,7 +2641,7 @@
         {
           "level": 1,
           "name": "Подготовка к выставке",
-          "desc": "[CanDuelGuard]\nЭксклюзивный навык [IronMaidenPersonality]\n[WinDuel] Повышает счётчик [Laceration] атакующего на 1 (до 2 раз за ход)\n[WinDuel] Наносит атакующему проникающий урон, равный силе его [Laceration] (максимум 20 урона)",
+          "desc": "[CanDuelGuard]\nЭксклюзивный навык [IronMaidenPersonality]\n[WinDuel] Повышает счётчик [Laceration] атакующего на 1 (до 2 раз за ход)\n[WinDuel] Наносит атакующему проникающий урон, равный потенциалу его [Laceration] (максимум 20 урона)",
           "coinlist": [
             {
               "coindescs": [
@@ -2655,7 +2655,7 @@
         {
           "level": 4,
           "name": "Подготовка к выставке",
-          "desc": "[CanDuelGuard]\nЭксклюзивный навык [IronMaidenPersonality]\n[WinDuel] Повышает счётчик [Laceration] атаковавшего на <style=\"highlight\">2</style> (До 2 раз за ход)\n[WinDuel] Наносит атаковавшему Пронзающий урон, равный <style=\"highlight\">(</style>Сила его [Laceration] × 2) (До 30)",
+          "desc": "[CanDuelGuard]\nЭксклюзивный навык [IronMaidenPersonality]\n[WinDuel] Повышает счётчик [Laceration] атаковавшего на <style=\"highlight\">2</style> (До 2 раз за ход)\n[WinDuel] Наносит атаковавшему Пронзающий урон, равный <style=\"highlight\">(</style>Потенциал его [Laceration] × 2) (До 30)",
           "coinlist": [
             {
               "coindescs": [
@@ -3019,7 +3019,7 @@
         {
           "level": 2,
           "name": "Вспышка восхода",
-          "desc": "<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме силы [Combustion] и [Vibration] на цели (До 2)</style>\n[WhenUse] Сила в столкновении +1 за каждые 10 [StigmaWorkshopCelloCaseOne] (До 2)\n[WhenUse] Вновь подкидывает последнюю монету 1 раз при 20 и более [StigmaWorkshopCelloCaseOne]",
+          "desc": "<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме потенциала [Combustion] и [Vibration] на цели (До 2)</style>\n[WhenUse] Сила в столкновении +1 за каждые 10 [StigmaWorkshopCelloCaseOne] (До 2)\n[WhenUse] Вновь подкидывает последнюю монету 1 раз при 20 и более [StigmaWorkshopCelloCaseOne]",
           "coinlist": [
             {
               "coindescs": [
@@ -3040,7 +3040,7 @@
         {
           "level": 4,
           "name": "Вспышка восхода",
-          "desc": "[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме силы [Combustion] и [Vibration] на цели (До <style=\"highlight\">3</style>)\n<style=\"highlight\">[WhenUse] Повышает значение [StigmaWorkshopCelloCaseOne] на 4</style>\n[WhenUse] Сила в столкновении +1 за каждые 10 [StigmaWorkshopCelloCaseOne] (До <style=\"highlight\">3</style>)\n[WhenUse] Вновь подкидывает последнюю монету 1 раз при 20 и более [StigmaWorkshopCelloCaseOne]",
+          "desc": "[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме потенциала [Combustion] и [Vibration] на цели (До <style=\"highlight\">3</style>)\n<style=\"highlight\">[WhenUse] Повышает значение [StigmaWorkshopCelloCaseOne] на 4</style>\n[WhenUse] Сила в столкновении +1 за каждые 10 [StigmaWorkshopCelloCaseOne] (До <style=\"highlight\">3</style>)\n[WhenUse] Вновь подкидывает последнюю монету 1 раз при 20 и более [StigmaWorkshopCelloCaseOne]",
           "coinlist": [
             {
               "coindescs": [
@@ -3087,7 +3087,7 @@
         {
           "level": 2,
           "name": "Разрез бабочки",
-          "desc": "<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме силы [Combustion] и [Vibration] на цели (До 2)\n[WhenUse] Повышает значение [StigmaWorkshopCelloCaseOne] на 3</style>\n[WhenUse] За каждые 10 [StigmaWorkshopCelloCaseOne]:\n- Сила в столкновении +1 (До 2)\n- Повторно использует последнюю монету один раз (максимум 2 раза за навык)",
+          "desc": "<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме потенциала [Combustion] и [Vibration] на цели (До 2)\n[WhenUse] Повышает значение [StigmaWorkshopCelloCaseOne] на 3</style>\n[WhenUse] За каждые 10 [StigmaWorkshopCelloCaseOne]:\n- Сила в столкновении +1 (До 2)\n- Повторно использует последнюю монету один раз (максимум 2 раза за навык)",
           "coinlist": [
             {
               "coindescs": [
@@ -3114,7 +3114,7 @@
         {
           "level": 4,
           "name": "Разрез бабочки",
-          "desc": "[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме силы [Combustion] и [Vibration] на цели (До <style=\"highlight\">3</style>)\n[WhenUse] Повышает значение [StigmaWorkshopCelloCaseOne] на <style=\"highlight\">6</style>\n[WhenUse] За каждые 10 [StigmaWorkshopCelloCaseOne]:\n- Сила в столкновении +1 (До <style=\"highlight\">3</style>)\n- Повторно использует последнюю монету один раз (максимум 2 раза за навык)",
+          "desc": "[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме потенциала [Combustion] и [Vibration] на цели (До <style=\"highlight\">3</style>)\n[WhenUse] Повышает значение [StigmaWorkshopCelloCaseOne] на <style=\"highlight\">6</style>\n[WhenUse] За каждые 10 [StigmaWorkshopCelloCaseOne]:\n- Сила в столкновении +1 (До <style=\"highlight\">3</style>)\n- Повторно использует последнюю монету один раз (максимум 2 раза за навык)",
           "coinlist": [
             {
               "coindescs": [
@@ -3146,7 +3146,7 @@
         {
           "level": 3,
           "name": "Выпуск",
-          "desc": "[BeforeUse] Использует альтернативный третий навык 「Выпуск - Полдень[TabExplain]」 вместо этого при максимальном значении [StigmaWorkshopCelloCaseOne] (Единожды за ход)\n[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме силы [Combustion] и [Vibration]\n[WhenUse] Повышает значение [StigmaWorkshopCelloCaseOne] на 5\n[WhenUse] За каждые 10 [StigmaWorkshopCelloCaseOne]:\n- Сила в столкновении +1 (До 2)\n- Повышает счётчик [Combustion] и [Vibration] цели на 1 (До 2 каждого)\n- Повторно использует последнюю монету 1 раз (макс. 2 раза за навык)",
+          "desc": "[BeforeUse] Использует альтернативный третий навык 「Выпуск - Полдень[TabExplain]」 вместо этого при максимальном значении [StigmaWorkshopCelloCaseOne] (Единожды за ход)\n[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме потенциала [Combustion] и [Vibration]\n[WhenUse] Повышает значение [StigmaWorkshopCelloCaseOne] на 5\n[WhenUse] За каждые 10 [StigmaWorkshopCelloCaseOne]:\n- Сила в столкновении +1 (До 2)\n- Повышает счётчик [Combustion] и [Vibration] цели на 1 (До 2 каждого)\n- Повторно использует последнюю монету 1 раз (макс. 2 раза за навык)",
           "coinlist": [
             {
               "coindescs": [
@@ -3177,7 +3177,7 @@
         {
           "level": 4,
           "name": "Выпуск",
-          "desc": "[BeforeUse] Использует альтернативный третий навык 「Выпуск - Полдень[TabExplain]」 вместо этого при максимальном значении [StigmaWorkshopCelloCaseOne] (Единожды за ход)\n[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы [Combustion] и [Vibration] на цели <style=\"highlight\">(До 2)</style>\n[WhenUse] Повышает значение [StigmaWorkshopCelloCaseOne] на <style=\"highlight\">8</style>\n[WhenUse] За каждые 10 [StigmaWorkshopCelloCaseOne]:\n- Сила в столкновении +1 (До <style=\"highlight\">3</style>)\n- Повышает счётчик [Combustion] и [Vibration] цели на 1 (До <style=\"highlight\">3</style> каждого)\n- Вновь подкидывает последнюю монету (До 2 раз)",
+          "desc": "[BeforeUse] Использует альтернативный третий навык 「Выпуск - Полдень[TabExplain]」 вместо этого при максимальном значении [StigmaWorkshopCelloCaseOne] (Единожды за ход)\n[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме потенциала [Combustion] и [Vibration] на цели <style=\"highlight\">(До 2)</style>\n[WhenUse] Повышает значение [StigmaWorkshopCelloCaseOne] на <style=\"highlight\">8</style>\n[WhenUse] За каждые 10 [StigmaWorkshopCelloCaseOne]:\n- Сила в столкновении +1 (До <style=\"highlight\">3</style>)\n- Повышает счётчик [Combustion] и [Vibration] цели на 1 (До <style=\"highlight\">3</style> каждого)\n- Вновь подкидывает последнюю монету (До 2 раз)",
           "coinlist": [
             {
               "coindescs": [
@@ -3213,7 +3213,7 @@
         {
           "level": 1,
           "name": "Клеймо",
-          "desc": "[DuelCounter]\n[WhenUse] Сила монет +1 при 5 и более [Combustion] на себе\n[WhenUse] Понижает свою силу [Combustion] на 5 (Единожды за ход)\n[WinDuel] Понижает свою силу [Combustion] ещё на 3 (Единожды за ход)",
+          "desc": "[DuelCounter]\n[WhenUse] Сила монет +1 при 5 и более [Combustion] на себе\n[WhenUse] Понижает свой потенциал [Combustion] на 5 (Единожды за ход)\n[WinDuel] Понижает свой потенциал [Combustion] ещё на 3 (Единожды за ход)",
           "coinlist": [
             {
               "coindescs": [
@@ -3408,7 +3408,7 @@
                   "desc": "Повторно использует эту монету (до 2 раз)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">Если уже есть [Firstlight], то на (Сила [Combustion] на цели / 2)% больше урона (До 20%)</style>"
+                  "desc": "<style=\"highlight\">Если уже есть [Firstlight], то на (Потенциал [Combustion] на цели / 2)% больше урона (До 20%)</style>"
                 },
                 {
                   "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1 (<style=\"highlight\">3</style> раза за навык)"
@@ -3459,7 +3459,7 @@
         {
           "level": 4,
           "name": "Полуденное расчленение",
-          "desc": "[WideAreaRampage]\nНаносить +(<style=\"highlight\">процент потерянного ОЗ у себя</style>)% урона (максимальный <style=\"highlight\">50%</style>)\n<style=\"highlight\">Урон +([Combustion] сила на цели)% (максимум 20%, считается отдельно для каждой цели)</style>\nАктивируйте следующие эффекты по цели при каждом попадании этого навыка:\n- Наносить 1 [Combustion] или 1 [Vibration]\n- Если у цели нет [VibrationIgnition], триггер [Switch_Vibration] в [VibrationIgnition] (один раз на цель)\n[WhenUse]\n- сила в столкновении +3\n- <style=\"highlight\">Монетная сила +1 и Сила Столкновения +2 за каждую 6 ([Combustion] + [Vibration]) на основной цели (максимальные 2 и 4 соответственно)</style>\n- Увеличить счётчик [Combustion] на <style=\"highlight\">3</style> у всех целей\n- Увеличить счётчик [Vibration] на <style=\"highlight\">3</style> у всех целей\n[EndSkill]\n- Потреблять до 30 [Combustion] на себе и восстанавливать (<style=\"highlight\">20</style> + количество израсходованного [Combustion])% от максимального ОЗ (максимум <style=\"highlight\">50%</style>)\n- Потреблять всё [StigmaWorkshopCelloCaseOne] на себе\n- Усиление 3 [Firstlight]",
+          "desc": "[WideAreaRampage]\nНаносить +(<style=\"highlight\">процент потерянного ОЗ у себя</style>)% урона (максимальный <style=\"highlight\">50%</style>)\n<style=\"highlight\">Урон +([Combustion] потенциал на цели)% (максимум 20%, считается отдельно для каждой цели)</style>\nАктивируйте следующие эффекты по цели при каждом попадании этого навыка:\n- Наносить 1 [Combustion] или 1 [Vibration]\n- Если у цели нет [VibrationIgnition], триггер [Switch_Vibration] в [VibrationIgnition] (один раз на цель)\n[WhenUse]\n- сила в столкновении +3\n- <style=\"highlight\">Монетная сила +1 и Сила Столкновения +2 за каждую 6 ([Combustion] + [Vibration]) на основной цели (максимальные 2 и 4 соответственно)</style>\n- Увеличить счётчик [Combustion] на <style=\"highlight\">3</style> у всех целей\n- Увеличить счётчик [Vibration] на <style=\"highlight\">3</style> у всех целей\n[EndSkill]\n- Потреблять до 30 [Combustion] на себе и восстанавливать (<style=\"highlight\">20</style> + количество израсходованного [Combustion])% от максимального ОЗ (максимум <style=\"highlight\">50%</style>)\n- Потреблять всё [StigmaWorkshopCelloCaseOne] на себе\n- Усиление 3 [Firstlight]",
           "coinlist": [
             {
               "coindescs": [
@@ -3484,7 +3484,7 @@
                   "desc": "Повторно использует эту монету (до 2 раз)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">Если у Фауст есть [Firstlight], урон +([Combustion] сила на цели)% (до 20%)</style>"
+                  "desc": "<style=\"highlight\">Если у Фауст есть [Firstlight], урон +([Combustion] потенциал на цели)% (до 20%)</style>"
                 },
                 {
                   "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1 (<style=\"highlight\">3</style> раза за навык)"

@@ -1069,7 +1069,7 @@
         {
           "level": 4,
           "name": "Срочная остановка кровотечения",
-          "desc": "[StartBattle] Понижает собственную силу <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> на 2 (До трёх раз за ход; если сила <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> снижается до 0 или ниже, эффект прекращает действие)",
+          "desc": "[StartBattle] Понижает собственный потенциал <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> на 2 (До трёх раз за ход; если потенциал <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> снижается до 0 или ниже, эффект прекращает действие)",
           "coinlist": [
             {
               "coindescs": [
@@ -3075,7 +3075,7 @@
         {
           "level": 2,
           "name": "Сужение алых пут",
-          "desc": "[WhenUse] Сила монет +1, если сумма силы своего [Breath] и [Laceration] на цели равна 6 и более\n[WhenUse] Повышает свой счётчик [Breath] на 3",
+          "desc": "[WhenUse] Сила монет +1, если сумма потенциала своего [Breath] и [Laceration] на цели равна 6 и более\n[WhenUse] Повышает свой счётчик [Breath] на 3",
           "coinlist": [
             {
               "coindescs": [
@@ -3109,7 +3109,7 @@
         {
           "level": 4,
           "name": "Сужение алых пут",
-          "desc": "[WhenUse] Сила монет +1 за каждые 6 единиц в сумме силы своего [Breath] и [Laceration] на цели (До 2)\n[WhenUse] Итоговая сила +1 против целей, имеющих [TiedRopeHonglu]\n[WhenUse] Повышает свой счётчик [Breath] на 3",
+          "desc": "[WhenUse] Сила монет +1 за каждые 6 единиц в сумме потенциала своего [Breath] и [Laceration] на цели (До 2)\n[WhenUse] Итоговая сила +1 против целей, имеющих [TiedRopeHonglu]\n[WhenUse] Повышает свой счётчик [Breath] на 3",
           "coinlist": [
             {
               "coindescs": [
@@ -3181,7 +3181,7 @@
         {
           "level": 2,
           "name": "Отрывной разрез",
-          "desc": "[WhenUse] Сила монет +1, если сумма силы своего [Breath] и [Laceration] на цели равна 6 и более\n[WhenUse] Повышает свой счётчик [Breath] на 2",
+          "desc": "[WhenUse] Сила монет +1, если сумма потенциала своего [Breath] и [Laceration] на цели равна 6 и более\n[WhenUse] Повышает свой счётчик [Breath] на 2",
           "coinlist": [
             {
               "coindescs": [
@@ -3214,7 +3214,7 @@
         {
           "level": 4,
           "name": "Отрывной разрез",
-          "desc": "[WhenUse] Сила монет +1 за каждые 6 единиц в сумме силы своего [Breath] и [Laceration] на цели (До 2)\n[WhenUse] Итоговая сила +1 против целей, имеющих [TiedRopeHonglu]\n[WhenUse] Повышает свой счётчик [Breath] на 2",
+          "desc": "[WhenUse] Сила монет +1 за каждые 6 единиц в сумме потенциала своего [Breath] и [Laceration] на цели (До 2)\n[WhenUse] Итоговая сила +1 против целей, имеющих [TiedRopeHonglu]\n[WhenUse] Повышает свой счётчик [Breath] на 2",
           "coinlist": [
             {
               "coindescs": [
@@ -3351,7 +3351,7 @@
         {
           "level": 1,
           "name": "Бросок алых пут",
-          "desc": "[DuelCounter]\n[WhenUse] Сила в столкновении +2, если сумма силы своего [Breath] и [Laceration] на цели равна 6 и более\n[WhenUse] Получает 5 [Breath]",
+          "desc": "[DuelCounter]\n[WhenUse] Сила в столкновении +2, если сумма потенциала своего [Breath] и [Laceration] на цели равна 6 и более\n[WhenUse] Получает 5 [Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -3371,7 +3371,7 @@
         {
           "level": 4,
           "name": "Бросок алых пут",
-          "desc": "[DuelCounter]\n[WhenUse] Сила в столкновении +2, если сумма силы своего [Breath] и [Laceration] на цели равна 6 и более\n[WhenUse] Получает 5 [Breath]\n[WinDuel] Повышает свой счётчик [Breath] на 3",
+          "desc": "[DuelCounter]\n[WhenUse] Сила в столкновении +2, если сумма потенциала своего [Breath] и [Laceration] на цели равна 6 и более\n[WhenUse] Получает 5 [Breath]\n[WinDuel] Повышает свой счётчик [Breath] на 3",
           "coinlist": [
             {
               "coindescs": [
@@ -3695,7 +3695,7 @@
         {
           "level": 4,
           "name": "Пожалуйста, выслушайте меня",
-          "desc": "<style=\"highlight\">Урон +5% за каждые 2 силы [ChargeNoirAlly] на себе (макс. 10%)</style>\n[WhenUse] Потратить 3 счётчика [ChargeNoirAlly], чтобы получить +1 к силе монеты (макс. 2 раза)\n<style=\"highlight\">[EndSkillAll] Если у бойца меньше 10 счётчиков [ChargeNoirAlly], получить 3 счётчика [ChargeNoirAlly]</style>",
+          "desc": "<style=\"highlight\">Урон +5% за каждые 2 потенциала [ChargeNoirAlly] на себе (макс. 10%)</style>\n[WhenUse] Потратить 3 счётчика [ChargeNoirAlly], чтобы получить +1 к силе монеты (макс. 2 раза)\n<style=\"highlight\">[EndSkillAll] Если у бойца меньше 10 счётчиков [ChargeNoirAlly], получить 3 счётчика [ChargeNoirAlly]</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -3787,7 +3787,7 @@
         {
           "level": 4,
           "name": "Повтор за повтором",
-          "desc": "<style=\"highlight\">Урон +10% за каждые 2 силы [ChargeNoirAlly] на себе (макс. 20%)</style>\n[WhenUse] Потратить 3 счётчика [ChargeNoirAlly], чтобы получить +1 к силе монеты (макс. 2 раза)",
+          "desc": "<style=\"highlight\">Урон +10% за каждые 2 потенциала [ChargeNoirAlly] на себе (макс. 20%)</style>\n[WhenUse] Потратить 3 счётчика [ChargeNoirAlly], чтобы получить +1 к силе монеты (макс. 2 раза)",
           "coinlist": [
             {
               "coindescs": [
@@ -3825,7 +3825,7 @@
         {
           "level": 3,
           "name": "Ужасное повторное воспроизведение",
-          "desc": "Урон +10% за каждые 2 силы [ChargeNoirAlly] на себе (макс. 30%)\n[WhenUse] Получить [NoirBindArmorAlly] в размере (сила [ChargeNoirAlly] на себе x 2) (макс. 10 за навык)\n[WhenUse] Потратить 5 счётчиков [ChargeNoirAlly], чтобы получить +1 к силе монеты (макс. 3 раза)\n[EndSkill] Если у этого бойца нет [TimeToListenHonglu], получить 1 [ReadyToListenHonglu] (1 раз за ход)",
+          "desc": "Урон +10% за каждые 2 потенциала [ChargeNoirAlly] на себе (макс. 30%)\n[WhenUse] Получить [NoirBindArmorAlly] в размере (потенциал [ChargeNoirAlly] на себе x 2) (макс. 10 за навык)\n[WhenUse] Потратить 5 счётчиков [ChargeNoirAlly], чтобы получить +1 к силе монеты (макс. 3 раза)\n[EndSkill] Если у этого бойца нет [TimeToListenHonglu], получить 1 [ReadyToListenHonglu] (1 раз за ход)",
           "coinlist": [
             {
               "coindescs": [
@@ -3865,7 +3865,7 @@
         {
           "level": 4,
           "name": "Ужасное повторное воспроизведение",
-          "desc": "Урон +10% за каждые 2 силы [ChargeNoirAlly] на себе (макс. 30%)\n[WhenUse] Получить [NoirBindArmorAlly] в размере (сила [ChargeNoirAlly] на себе x <style=\"highlight\">3</style>) (макс. <style=\"highlight\">15</style> за навык)\n[WhenUse] Потратить 5 счётчиков [ChargeNoirAlly], чтобы получить +1 к силе монеты (макс. 3 раза)\n[EndSkill] Если у этого бойца нет [TimeToListenHonglu], получить 1 [ReadyToListenHonglu] (1 раз за ход)",
+          "desc": "Урон +10% за каждые 2 потенциала [ChargeNoirAlly] на себе (макс. 30%)\n[WhenUse] Получить [NoirBindArmorAlly] в размере (потенциал [ChargeNoirAlly] на себе x <style=\"highlight\">3</style>) (макс. <style=\"highlight\">15</style> за навык)\n[WhenUse] Потратить 5 счётчиков [ChargeNoirAlly], чтобы получить +1 к силе монеты (макс. 3 раза)\n[EndSkill] Если у этого бойца нет [TimeToListenHonglu], получить 1 [ReadyToListenHonglu] (1 раз за ход)",
           "coinlist": [
             {
               "coindescs": [
@@ -3890,7 +3890,7 @@
                   "desc": "Если у бойца есть [TimeToListenHonglu], повторно использовать эту монету 1 раз (1 раз за навык)"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Если собственная сила [ChargeNoirAlly] не меньше 2, активировать [VibrationExplosion], затем уменьшить счётчик [Vibration] цели на 1</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Если собственный потенциал [ChargeNoirAlly] не меньше 2, активировать [VibrationExplosion], затем уменьшить счётчик [Vibration] цели на 1</style>"
                 },
                 {
                   "desc": "[OnSucceedAttack] Наложить 1 [WarinessHonglu]<style=\"highlight\"></style>"
@@ -3913,7 +3913,7 @@
         {
           "level": 1,
           "name": "Объявление для клиентов",
-          "desc": "[DuelCounter]\n[StartBattle] Если у этого бойца нет [SupportProtect], получить 1 [SupportProtect]\n[WhenUse] Получить [NoirBindArmorAlly] в количестве, равном силе [ChargeNoirAlly] на себе (макс. 5 за навык)\n[WhenUse] Получить 2 счётчика [ChargeNoirAlly]",
+          "desc": "[DuelCounter]\n[StartBattle] Если у этого бойца нет [SupportProtect], получить 1 [SupportProtect]\n[WhenUse] Получить [NoirBindArmorAlly] в количестве, равном потенциалу [ChargeNoirAlly] на себе (макс. 5 за навык)\n[WhenUse] Получить 2 счётчика [ChargeNoirAlly]",
           "coinlist": [
             {
               "coindescs": [
@@ -3934,7 +3934,7 @@
         {
           "level": 4,
           "name": "Объявление для клиентов",
-          "desc": "[DuelCounter]\n<style=\"highlight\">Урон +25% за каждые 2 силы [ChargeNoirAlly] на себе (макс. 75%)</style>\n[StartBattle] Если у этого бойца нет [SupportProtect], получить 1 [SupportProtect]\n<style=\"highlight\">[BeforeUse] Если у этого бойца есть [TimeToListenHonglu], вместо этого активировать «Ужасно бесконечное повторение» (1 раз за бой)\n[WhenUse] Сила монеты +1 за каждые 3 силы [ChargeNoirAlly] на себе (макс. 2)</style>\n[WhenUse] <style=\"highlight\">Получить [NoirBindArmorAlly] в размере (сила [ChargeNoirAlly] на себе x 3)</style> (макс. <style=\"highlight\">15</style> за навык)\n[WhenUse] Получить <style=\"highlight\">4</style> счётчика [ChargeNoirAlly]",
+          "desc": "[DuelCounter]\n<style=\"highlight\">Урон +25% за каждые 2 потенциала [ChargeNoirAlly] на себе (макс. 75%)</style>\n[StartBattle] Если у этого бойца нет [SupportProtect], получить 1 [SupportProtect]\n<style=\"highlight\">[BeforeUse] Если у этого бойца есть [TimeToListenHonglu], вместо этого активировать «Ужасно бесконечное повторение» (1 раз за бой)\n[WhenUse] Сила монеты +1 за каждые 3 потенциала [ChargeNoirAlly] на себе (макс. 2)</style>\n[WhenUse] <style=\"highlight\">Получить [NoirBindArmorAlly] в размере (потенциал [ChargeNoirAlly] на себе x 3)</style> (макс. <style=\"highlight\">15</style> за навык)\n[WhenUse] Получить <style=\"highlight\">4</style> счётчика [ChargeNoirAlly]",
           "coinlist": [
             {
               "coindescs": [
@@ -3974,7 +3974,7 @@
         {
           "level": 4,
           "name": "Объявление предупреждения",
-          "desc": "[CanDuelGuard]\nЭксклюзивный навык [SupportProtect]\n<style=\"highlight\">Итоговая сила +1 за каждые 2 силы [ChargeNoirAlly] на себе (макс. 3)</style>\n[WhenUse] Потратить 6 счётчиков [ChargeNoirAlly], чтобы получить 1 [SupportProtect] на следующий ход (1 раз за ход)\n[WhenUse] Если у этого бойца нет [TimeToListenHonglu], получить 1 [ReadyToListenHonglu] (1 раз за ход)\n[WinDuel] Получить <style=\"highlight\">4</style> счётчика [ChargeNoirAlly]\n[WinDuel] Активировать [VibrationExplosion], затем уменьшить счётчик [Vibration] цели на 1",
+          "desc": "[CanDuelGuard]\nЭксклюзивный навык [SupportProtect]\n<style=\"highlight\">Итоговая сила +1 за каждые 2 потенциала [ChargeNoirAlly] на себе (макс. 3)</style>\n[WhenUse] Потратить 6 счётчиков [ChargeNoirAlly], чтобы получить 1 [SupportProtect] на следующий ход (1 раз за ход)\n[WhenUse] Если у этого бойца нет [TimeToListenHonglu], получить 1 [ReadyToListenHonglu] (1 раз за ход)\n[WinDuel] Получить <style=\"highlight\">4</style> счётчика [ChargeNoirAlly]\n[WinDuel] Активировать [VibrationExplosion], затем уменьшить счётчик [Vibration] цели на 1",
           "coinlist": [
             {
               "coindescs": [

@@ -415,7 +415,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит (Сила [Sinking] на цели / 3) [Combustion] (До 5; округляется вниз)"
+                  "desc": "[OnSucceedAttack] Наносит (Потенциал [Sinking] на цели / 3) [Combustion] (До 5; округляется вниз)"
                 },
                 {
                   "desc": "[CriticalOnSucceedAttack] Повышает счётчик [Combustion] <nobr>на 1</nobr>"
@@ -438,7 +438,7 @@
           "level": 3,
           "name": "Великий трихилиокосм<nobr>【三千大世界】</nobr>",
           "abName": "Бабочка переплетённых жизней<nobr>【羅生蝶】</nobr>",
-          "desc": "<style=\"highlight\">[BeforeAttack] Сила монет +1, если сумма силы [Combustion] и [Sinking] на главной цели равна 15 и более</style>\n[BeforeAttack] Получает (Число грехов в наибольшем резонансе) [Breath] (До 7)\n- Если этот резонанс является абсолютным, то также повышает свой счётчик [Breath] на (Число грехов в наибольшем резонансе / 3) (До 2; округляется вниз)",
+          "desc": "<style=\"highlight\">[BeforeAttack] Сила монет +1, если сумма потенциала [Combustion] и [Sinking] на главной цели равна 15 и более</style>\n[BeforeAttack] Получает (Число грехов в наибольшем резонансе) [Breath] (До 7)\n- Если этот резонанс является абсолютным, то также повышает свой счётчик [Breath] на (Число грехов в наибольшем резонансе / 3) (До 2; округляется вниз)",
           "coinlist": [
             {
               "coindescs": [
@@ -469,7 +469,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит (Сила [Sinking] на цели / 3) [Combustion] (До 5; округляется вниз)"
+                  "desc": "[OnSucceedAttack] Наносит (Потенциал [Sinking] на цели / 3) [Combustion] (До 5; округляется вниз)"
                 },
                 {
                   "desc": "[CriticalOnSucceedAttack] Повышает счётчик [Combustion] <nobr>на 1</nobr>"
@@ -492,7 +492,7 @@
           "level": 4,
           "name": "Великий трихилиокосм<nobr>【三千大世界】</nobr>",
           "abName": "Бабочка переплетённых жизней<nobr>【羅生蝶】</nobr>",
-          "desc": "[BeforeAttack] Сила монет +1, если сумма силы [Combustion] и [Sinking] на главной цели равна <style=\"highlight\">10</style> и более\n[BeforeAttack] Получает (Число грехов в наибольшем резонансе) [Breath] (До 7)\n- Если этот резонанс является абсолютным, то также повышает свой счётчик [Breath] на (Число грехов в наибольшем резонансе / 3) (До 2; округляется вниз)",
+          "desc": "[BeforeAttack] Сила монет +1, если сумма потенциала [Combustion] и [Sinking] на главной цели равна <style=\"highlight\">10</style> и более\n[BeforeAttack] Получает (Число грехов в наибольшем резонансе) [Breath] (До 7)\n- Если этот резонанс является абсолютным, то также повышает свой счётчик [Breath] на (Число грехов в наибольшем резонансе / 3) (До 2; округляется вниз)",
           "coinlist": [
             {
               "coindescs": [
@@ -523,7 +523,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит (Сила [Sinking] на цели / 3) [Combustion] (До 5; округляется вниз)"
+                  "desc": "[OnSucceedAttack] Наносит (Потенциал [Sinking] на цели / 3) [Combustion] (До 5; округляется вниз)"
                 },
                 {
                   "desc": "[CriticalOnSucceedAttack] Повышает счётчик [Combustion] <nobr>на 1</nobr>"
@@ -595,8 +595,8 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnStartCoin] +10% к урону за каждые 10 единиц суммарной силы [Combustion] и [Sinking] на всех целях (максимум 40%)",
-                  "summary": "[OnStartCoin] Наносит больше урона за каждые 10 единиц суммарной силы [Combustion] и [Sinking] на всех целях"
+                  "desc": "[OnStartCoin] +10% к урону за каждые 10 единиц суммарного потенциала [Combustion] и [Sinking] на всех целях (максимум 40%)",
+                  "summary": "[OnStartCoin] Наносит больше урона за каждые 10 единиц суммарного потенциала [Combustion] и [Sinking] на всех целях"
                 },
                 {
                   "desc": "[UnBrokenCoinOnSucceedAttack] Активирует [Combustion] на цели один раз и понижает счётчик [Combustion] на 1"
@@ -653,8 +653,8 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnStartCoin] Наносит на 10% больше урона за каждые 10 единиц суммарной силы [Combustion] и [Sinking] на всех целях (максимум <style=\"highlight\">50%</style>)",
-                  "summary": "[OnStartCoin] Наносит больше урона за каждые 10 единиц суммарной силы [Combustion] и [Sinking] на всех целях"
+                  "desc": "[OnStartCoin] Наносит на 10% больше урона за каждые 10 единиц суммарного потенциала [Combustion] и [Sinking] на всех целях (максимум <style=\"highlight\">50%</style>)",
+                  "summary": "[OnStartCoin] Наносит больше урона за каждые 10 единиц суммарного потенциала [Combustion] и [Sinking] на всех целях"
                 },
                 {
                   "desc": "[UnBrokenCoinOnSucceedAttack] Активирует [Combustion] на цели один раз и понижает счётчик [Combustion] на 1"
@@ -711,8 +711,8 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnStartCoin] Наносит на 10% больше урона за каждые 10 единиц суммарной силы [Combustion] и [Sinking] на всех целях (До <style=\"highlight\">60%</style>)",
-                  "summary": "[OnStartCoin] Наносит больше урона за каждые 10 единиц суммарной силы [Combustion] и [Sinking] на всех целях"
+                  "desc": "[OnStartCoin] Наносит на 10% больше урона за каждые 10 единиц суммарного потенциала [Combustion] и [Sinking] на всех целях (До <style=\"highlight\">60%</style>)",
+                  "summary": "[OnStartCoin] Наносит больше урона за каждые 10 единиц суммарного потенциала [Combustion] и [Sinking] на всех целях"
                 },
                 {
                   "desc": "[UnBrokenCoinOnSucceedAttack] Активирует [Combustion] на цели один раз и понижает счётчик [Combustion] на 1"
@@ -882,7 +882,7 @@
           "level": 4,
           "name": "Торжественный траур",
           "abName": "Похороны мёртвых бабочек",
-          "desc": "[WideAreaRampage]\nПри наложении случайного [SinkingWhite] эффектами этого навыка: с вероятностью выпадения орла накладывает «Умерших бабочек». Если «Умершие бабочки» не наложены, вместо них накладывает «Живых бабочек». (Вероятность проверяется отдельно для каждого [SinkingWhite].)\n<style=\"highlight\">Сила в столкновении +1 за каждые 4 единицы суммарной силы [Sinking] и обоих [SinkingWhite] на основной цели (максимум 4)</style>\n\nЕсли этот навык использует И Сан в облике Lobotomy E.G.O::Solemn Lament:\n- [BeforeAttack] Получает случайный набор из (число грехов в резонансе Уныния + 1) [BulletLament] (максимум 7)\n- [EndSkill] [ReloadLament]",
+          "desc": "[WideAreaRampage]\nПри наложении случайного [SinkingWhite] эффектами этого навыка: с вероятностью выпадения орла накладывает «Умерших бабочек». Если «Умершие бабочки» не наложены, вместо них накладывает «Живых бабочек». (Вероятность проверяется отдельно для каждого [SinkingWhite].)\n<style=\"highlight\">Сила в столкновении +1 за каждые 4 единицы суммарного потенциала [Sinking] и обоих [SinkingWhite] на основной цели (максимум 4)</style>\n\nЕсли этот навык использует И Сан в облике Lobotomy E.G.O::Solemn Lament:\n- [BeforeAttack] Получает случайный набор из (число грехов в резонансе Уныния + 1) [BulletLament] (максимум 7)\n- [EndSkill] [ReloadLament]",
           "coinlist": [
             {
               "coindescs": [
@@ -1072,7 +1072,7 @@
           "level": 4,
           "name": "Торжественный траур",
           "abName": "Похороны мёртвых бабочек",
-          "desc": "[CantIdentify]\nАтакует случайные цели\n<style=\"highlight\">Сила в столкновении +1 за каждые 4 единицы суммарной силы [Sinking] и всех [SinkingWhite] на основной цели (максимум 4)</style>\n[BeforeAttack] Вес атаки + (наибольший резонанс / 2) (максимум +2; округление вниз)\n[BeforeAttack] Базовая сила -2 за каждую расколотую монету (максимум -6)",
+          "desc": "[CantIdentify]\nАтакует случайные цели\n<style=\"highlight\">Сила в столкновении +1 за каждые 4 единицы суммарного потенциала [Sinking] и всех [SinkingWhite] на основной цели (максимум 4)</style>\n[BeforeAttack] Вес атаки + (наибольший резонанс / 2) (максимум +2; округление вниз)\n[BeforeAttack] Базовая сила -2 за каждую расколотую монету (максимум -6)",
           "coinlist": [
             {
               "coindescs": [
@@ -1115,7 +1115,7 @@
                   "desc": "[OnSucceedAttack] Наносит урон Унынием, равный сумме обоих [SinkingWhite] на цели<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит урон Унынием, равный силе [Sinking] на цели</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит урон Унынием, равный потенциалу [Sinking] на цели</style>"
                 }
               ]
             }

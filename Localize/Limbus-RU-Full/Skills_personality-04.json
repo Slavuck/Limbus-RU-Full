@@ -2277,7 +2277,7 @@
         {
           "level": 2,
           "name": "Эй, отвали!",
-          "desc": "<style=\"highlight\">[WhenUse] Сила монет +1, если сумма силы своего [Breath] и [Burst] на цели равна 6 и более</style>\n[WhenUse] Повышает свой счётчик [Breath] на 1\n[OnDirectAttack] Повышает счётчик [Burst] цели на 1",
+          "desc": "<style=\"highlight\">[WhenUse] Сила монет +1, если сумма потенциала своего [Breath] и [Burst] на цели равна 6 и более</style>\n[WhenUse] Повышает свой счётчик [Breath] на 1\n[OnDirectAttack] Повышает счётчик [Burst] цели на 1",
           "coinlist": [
             {
               "coindescs": [
@@ -2291,7 +2291,7 @@
         {
           "level": 4,
           "name": "Эй, отвали!",
-          "desc": "[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы своего [Breath] и [Burst] на цели (До 2)\n[WhenUse] Повышает свой счётчик [Breath] на 1\n[OnDirectAttack] Повышает счётчик [Burst] цели на 1",
+          "desc": "[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме потенциала своего [Breath] и [Burst] на цели (До 2)\n[WhenUse] Повышает свой счётчик [Breath] на 1\n[OnDirectAttack] Повышает счётчик [Burst] цели на 1",
           "coinlist": [
             {
               "coindescs": [
@@ -2328,7 +2328,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Получает [Breath] в количестве ((Сила [Burst] на цели / 5) + 1) (До 6; округляется вниз)"
+                  "desc": "[OnSucceedAttack] Получает [Breath] в количестве ((Потенциал [Burst] на цели / 5) + 1) (До 6; округляется вниз)"
                 }
               ]
             },
@@ -2347,7 +2347,7 @@
         {
           "level": 2,
           "name": "Гравюра в плоти и костях【銘肌鏤骨】",
-          "desc": "<style=\"highlight\">[WhenUse] Сила монет +1, если сумма силы своего [Breath] и [Burst] на цели равна 6 и более</style>\n[WhenUse] Повышает свой счётчик [Breath] на 2",
+          "desc": "<style=\"highlight\">[WhenUse] Сила монет +1, если сумма потенциала своего [Breath] и [Burst] на цели равна 6 и более</style>\n[WhenUse] Повышает свой счётчик [Breath] на 2",
           "coinlist": [
             {
               "coindescs": [
@@ -2359,7 +2359,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Получает [Breath] в количестве ((Сила [Burst] на цели / 5) + 1) (максимум 6; округление вниз)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Получает [Breath] в количестве ((Потенциал [Burst] на цели / 5) + 1) (максимум 6; округление вниз)<style=\"highlight\"></style>"
                 }
               ]
             },
@@ -2378,7 +2378,7 @@
         {
           "level": 4,
           "name": "Гравюра в плоти и костях【銘肌鏤骨】",
-          "desc": "[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы своего [Breath] и [Burst] на цели (До 2)\n[WhenUse] Повышает свой счётчик [Breath] на 2",
+          "desc": "[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме потенциала своего [Breath] и [Burst] на цели (До 2)\n[WhenUse] Повышает свой счётчик [Breath] на 2",
           "coinlist": [
             {
               "coindescs": [
@@ -2390,7 +2390,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Получает [Breath] в количестве ((Сила [Burst] на цели / 5) + <style=\"highlight\">2</style>) (До 6; округляется вниз)"
+                  "desc": "[OnSucceedAttack] Получает [Breath] в количестве ((Потенциал [Burst] на цели / 5) + <style=\"highlight\">2</style>) (До 6; округляется вниз)"
                 }
               ]
             },
@@ -2449,7 +2449,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnStartCoin] На (Сумма силы своего [Breath] и [Burst] на цели × 2)% больше урона при критическом попадании (До 100%)"
+                  "desc": "[OnStartCoin] На (Сумма потенциала своего [Breath] и [Burst] на цели × 2)% больше урона при критическом попадании (До 100%)"
                 },
                 {
                   "desc": "[OnSucceedAttack] Наносит 2 [Burst]"
@@ -2493,7 +2493,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnStartCoin] На (Сумма силы своего [Breath] и [Burst] на цели × 2)% больше урона при критическом попадании (До <style=\"highlight\">120%</style>)"
+                  "desc": "[OnStartCoin] На (Сумма потенциала своего [Breath] и [Burst] на цели × 2)% больше урона при критическом попадании (До <style=\"highlight\">120%</style>)"
                 },
                 {
                   "desc": "[OnSucceedAttack] Накладывает 2 [Burst]<style=\"highlight\"></style>"
@@ -2510,7 +2510,7 @@
         {
           "level": 1,
           "name": "Страж",
-          "desc": "[CanDuelGuard]\n[StartBattle] Получает 2 [ProtectStanceRyoshu]\n[WhenUse] Этот навык получает 1 Уровень защиты за каждые 10% потерянных в этой битве ОЗ (До 6; вся потеря ОЗ складывается; зависит от максимальных ОЗ в момент активации эффекта)\n[WinDuel] Получает [Breath] в количестве силы [Burst] на цели (До 5; единожды за ход)",
+          "desc": "[CanDuelGuard]\n[StartBattle] Получает 2 [ProtectStanceRyoshu]\n[WhenUse] Этот навык получает 1 Уровень защиты за каждые 10% потерянных в этой битве ОЗ (До 6; вся потеря ОЗ складывается; зависит от максимальных ОЗ в момент активации эффекта)\n[WinDuel] Получает [Breath] в количестве потенциала [Burst] на цели (До 5; единожды за ход)",
           "coinlist": [
             {
               "coindescs": [
@@ -2524,7 +2524,7 @@
         {
           "level": 4,
           "name": "Страж",
-          "desc": "[CanDuelGuard]\n[StartBattle] Получает 2 [ProtectStanceRyoshu]\n[WhenUse] Этот навык получает +1 к уровню защиты за каждые 10% ОЗ, потерянных этим юнитом за бой (макс. 6; расчёт ведётся от максимума ОЗ на момент активации эффекта)\n[WinDuel] Получает [Breath] в количестве, равном силе [Burst] на цели (макс. 5; 1 раз за ход)<style=\"highlight\"></style>",
+          "desc": "[CanDuelGuard]\n[StartBattle] Получает 2 [ProtectStanceRyoshu]\n[WhenUse] Этот навык получает +1 к уровню защиты за каждые 10% ОЗ, потерянных этим юнитом за бой (макс. 6; расчёт ведётся от максимума ОЗ на момент активации эффекта)\n[WinDuel] Получает [Breath] в количестве, равном потенциалу [Burst] на цели (макс. 5; 1 раз за ход)<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2570,7 +2570,7 @@
         {
           "level": 2,
           "name": "Бах. Бах.",
-          "desc": "[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме силы [Vibration] и [Sinking]",
+          "desc": "[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме потенциала [Vibration] и [Sinking]",
           "coinlist": [
             {
               "coindescs": [
@@ -2597,7 +2597,7 @@
         {
           "level": 4,
           "name": "Бах. Бах.",
-          "desc": "[WhenUse] Сила монет +1 за каждые 6 единиц в сумме силы [Vibration] и [Sinking] на цели (До 2)",
+          "desc": "[WhenUse] Сила монет +1 за каждые 6 единиц в сумме потенциала [Vibration] и [Sinking] на цели (До 2)",
           "coinlist": [
             {
               "coindescs": [
@@ -2666,7 +2666,7 @@
         {
           "level": 2,
           "name": "Распускающийся в пустоте аромат",
-          "desc": "[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме силы [Vibration] и [Sinking]",
+          "desc": "[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме потенциала [Vibration] и [Sinking]",
           "coinlist": [
             {
               "coindescs": [
@@ -2745,7 +2745,7 @@
         {
           "level": 3,
           "name": "Полное цветение",
-          "desc": "[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме силы [Vibration] и [Sinking]",
+          "desc": "[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме потенциала [Vibration] и [Sinking]",
           "coinlist": [
             {
               "coindescs": [
@@ -2785,7 +2785,7 @@
         {
           "level": 4,
           "name": "Полное цветение",
-          "desc": "[WhenUse] Сила монет +1 за каждые 6 единиц в сумме силы [Vibration] и [Sinking] на цели (до 2)\n[WhenUse] Наносит на (значение [AlriuneEGOThey] на цели)% больше урона",
+          "desc": "[WhenUse] Сила монет +1 за каждые 6 единиц в сумме потенциала [Vibration] и [Sinking] на цели (до 2)\n[WhenUse] Наносит на (значение [AlriuneEGOThey] на цели)% больше урона",
           "coinlist": [
             {
               "coindescs": [
@@ -2819,7 +2819,7 @@
                   "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит урон Унынием в количестве силы [Sinking] на цели"
+                  "desc": "[OnSucceedAttack] Наносит урон Унынием в количестве потенциала [Sinking] на цели"
                 }
               ]
             }
@@ -2925,7 +2925,7 @@
                   "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит урон Унынием в количестве силы [Sinking] на цели"
+                  "desc": "[OnSucceedAttack] Наносит урон Унынием в количестве потенциала [Sinking] на цели"
                 }
               ]
             }
@@ -3031,7 +3031,7 @@
         {
           "level": 4,
           "name": "Тройной взмах【三連】",
-          "desc": "[WhenUse] Сила монет +1 при 6 и более [Breath]\n<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 6 единиц в сумме силы [Combustion] и [Laceration] на цели (До 2)</style>\n[WhenUse] Повышает свой счётчик [Breath] на 3",
+          "desc": "[WhenUse] Сила монет +1 при 6 и более [Breath]\n<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 6 единиц в сумме потенциала [Combustion] и [Laceration] на цели (До 2)</style>\n[WhenUse] Повышает свой счётчик [Breath] на 3",
           "coinlist": [
             {
               "coindescs": [
@@ -3162,7 +3162,7 @@
         {
           "level": 4,
           "name": "Тройной взмах - Рассечение эха【三連 - 残】",
-          "desc": "[WhenUse] Сила монет +1 при 6 и более [Breath]\n<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 6 единиц в сумме силы [Combustion] и [Laceration] на цели (До 2)</style>\n[WhenUse] Повышает свой счётчик [Breath] на 3",
+          "desc": "[WhenUse] Сила монет +1 при 6 и более [Breath]\n<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 6 единиц в сумме потенциала [Combustion] и [Laceration] на цели (До 2)</style>\n[WhenUse] Повышает свой счётчик [Breath] на 3",
           "coinlist": [
             {
               "coindescs": [

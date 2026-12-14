@@ -529,7 +529,7 @@
                   "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит 1 [TakeHpHealReduce]</style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит [PhotoElectricity], равный силе своего [Charge] (До <style=\"highlight\">3</style>)"
+                  "desc": "[OnSucceedAttack] Наносит [PhotoElectricity], равный потенциалу своего [Charge] (До <style=\"highlight\">3</style>)"
                 }
               ]
             }
@@ -1718,7 +1718,7 @@
         {
           "level": 4,
           "name": "Расчистка затора",
-          "desc": "<style=\"highlight\">[WhenUse] Сила монет +1, если сила своего [Charge] равна 3 и более</style>\n[WhenUse] Сила в столкновении +1 за каждые 6 единиц своего счётчика [Charge] (До 2)",
+          "desc": "<style=\"highlight\">[WhenUse] Сила монет +1, если потенциал своего [Charge] равен 3 и более</style>\n[WhenUse] Сила в столкновении +1 за каждые 6 единиц своего счётчика [Charge] (До 2)",
           "coinlist": [
             {
               "coindescs": [
@@ -1747,7 +1747,7 @@
         {
           "level": 1,
           "name": "Усиление: локтевой клинок",
-          "desc": "[StartBattle] Получает (Сила своего [Charge] + 2) [ChargeForceField] (До 6; единожды за ход)\n[WhenUse] Тратит 6 единиц своего счётчика [Charge], чтобы получить +1 к Силе монет",
+          "desc": "[StartBattle] Получает (Потенциал своего [Charge] + 2) [ChargeForceField] (До 6; единожды за ход)\n[WhenUse] Тратит 6 единиц своего счётчика [Charge], чтобы получить +1 к Силе монет",
           "coinlist": [
             {
               "coindescs": [
@@ -1792,7 +1792,7 @@
         {
           "level": 4,
           "name": "Усиление: локтевой клинок",
-          "desc": "[StartBattle] Получает (Сила своего [Charge] + 2) [ChargeForceField] (До 6; единожды за ход)\n[WhenUse] Тратит 6 единиц своего счётчика [Charge], чтобы получить +1 к Силе монет\n<style=\"highlight\">[WhenUse] Сила монет +1, если сила своего [Charge] равна 3 и более</style>",
+          "desc": "[StartBattle] Получает (Потенциал своего [Charge] + 2) [ChargeForceField] (До 6; единожды за ход)\n[WhenUse] Тратит 6 единиц своего счётчика [Charge], чтобы получить +1 к Силе монет\n<style=\"highlight\">[WhenUse] Сила монет +1, если потенциал своего [Charge] равен 3 и более</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1821,7 +1821,7 @@
         {
           "level": 3,
           "name": "Разрыв пространства - Предел БРЗ",
-          "desc": "[StartBattle] Если у этого юнита 3+ [Charge] Сила или меньше 50% ОЗ, конвертируйте все монеты этого Навыка в [SuperCoin]\n- Если этот юнит проигрывает Столкновение, пока этот эффект активен, итоговая сила +3\n[WhenUse] Если значение счётчика [Charge] не меньше 10, потратить 10 единиц [Charge], чтобы получить +4 к силе монет",
+          "desc": "[StartBattle] Если у этого юнита 3+ потенциала [Charge] или меньше 50% ОЗ, конвертируйте все монеты этого Навыка в [SuperCoin]\n- Если этот юнит проигрывает Столкновение, пока этот эффект активен, итоговая сила +3\n[WhenUse] Если значение счётчика [Charge] не меньше 10, потратить 10 единиц [Charge], чтобы получить +4 к силе монет",
           "coinlist": [
             {
               "coindescs": [
@@ -1853,7 +1853,7 @@
                   "desc": "[OnSucceedAttack] Наносит 2 [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит дополнительный Рубящий урон в размере (Сила своего [Charge] × 5)% от итогового урона этой монеты (До 25%)"
+                  "desc": "[OnSucceedAttack] Наносит дополнительный Рубящий урон в размере (Потенциал своего [Charge] × 5)% от итогового урона этой монеты (До 25%)"
                 }
               ]
             }
@@ -1862,7 +1862,7 @@
         {
           "level": 4,
           "name": "Разрыв пространства - Предел БРЗ",
-          "desc": "[StartBattle] Если у этого юнита 3+ [Charge] Сила или меньше 50% ОЗ, конвертируйте все монеты этого Навыка в [SuperCoin]\n- Если этот юнит проигрывает Столкновение, пока этот эффект активен, итоговая сила +3\n[WhenUse] При 10+ [Charge] счётчик, потребляйте 10 [Charge] счётчик, чтобы получить +4 Монетную силу\n<style=\"highlight\">[WhenUse] Получить Силу Столкновения, равную [Charge] Потенции на себе (макс. 5)</style>",
+          "desc": "[StartBattle] Если у этого юнита 3+ потенциала [Charge] или меньше 50% ОЗ, конвертируйте все монеты этого Навыка в [SuperCoin]\n- Если этот юнит проигрывает Столкновение, пока этот эффект активен, итоговая сила +3\n[WhenUse] При 10+ [Charge] счётчик, потребляйте 10 [Charge] счётчик, чтобы получить +4 Монетную силу\n<style=\"highlight\">[WhenUse] Получить Силу Столкновения, равную [Charge] Потенции на себе (макс. 5)</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1894,7 +1894,7 @@
                   "desc": "[OnSucceedAttack] Накладывает 2 [Burst]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит дополнительный Рубящий урон в размере (Сила своего [Charge] × <style=\"highlight\">10</style>)% от итогового урона этой монеты (До <style=\"highlight\">50%</style>)"
+                  "desc": "[OnSucceedAttack] Наносит дополнительный Рубящий урон в размере (Потенциал своего [Charge] × <style=\"highlight\">10</style>)% от итогового урона этой монеты (До <style=\"highlight\">50%</style>)"
                 }
               ]
             }
@@ -2123,7 +2123,7 @@
                   "desc": "[OnSucceedAttack] Получает 3 [Combustion] и 1 к счётчику [Combustion]"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит ((Сила [Combustion] на себе × 2)% от итогового урона этой монеты) урона Гневом (До 20%)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит ((Потенциал [Combustion] на себе × 2)% от итогового урона этой монеты) урона Гневом (До 20%)</style>"
                 },
                 {
                   "desc": "[OnSucceedAttackHead] Если имеется [ChickenStance] или свои текущие ОЗ ниже 50% от максимальных, вновь подкидывает эту монету 1 раз за навык"
@@ -2148,7 +2148,7 @@
                   "desc": "[OnSucceedAttack] Получает 2 [Combustion] вместе с целью"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] При ОЗ 50%+ получает урон от [Combustion], равный силе [Combustion] на себе"
+                  "desc": "[OnSucceedAttackHead] При ОЗ 50%+ получает урон от [Combustion], равный потенциалу [Combustion] на себе"
                 }
               ]
             },
@@ -2158,7 +2158,7 @@
                   "desc": "[OnSucceedAttack] Получает 2 [Combustion] вместе с целью"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] При ОЗ 50%+ получает урон от [Combustion], равный силе [Combustion] на себе"
+                  "desc": "[OnSucceedAttackHead] При ОЗ 50%+ получает урон от [Combustion], равный потенциалу [Combustion] на себе"
                 }
               ]
             },
@@ -2168,7 +2168,7 @@
                   "desc": "[OnSucceedAttack] Получает 2 [Combustion] вместе с целью"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] При ОЗ 50%+ получает урон от [Combustion], равный силе [Combustion] на себе"
+                  "desc": "[OnSucceedAttackHead] При ОЗ 50%+ получает урон от [Combustion], равный потенциалу [Combustion] на себе"
                 }
               ]
             },
@@ -2184,7 +2184,7 @@
         {
           "level": 4,
           "name": "Беснования пылающей крови",
-          "desc": "Атакует [WideAreaRampage]\n<style=\"highlight\">Наносит на (Сила [Combustion] на себе × 1.5)% больше урона (До 30%)</style>\n[StartBattle] Если уже имеется [ChickenStance] или свои текущие ОЗ ниже 50% от максимальных, все монеты этого навыка становятся [SuperCoin]\n[BeforeUse] При максимальном значении [ChickenFightlust] использует альтернативный третий навык 「Неистовствующие клинки петуха под залитыми кровью небесами 【血天下鷄舞亂刀】」 вместо этого\n[WhenUse] Получает 3 [ChickenStance]\n<style=\"highlight\">[WhenUse] Сила монет +1 за каждые 6 единиц в сумме силы [Combustion] и [Burst] на главной цели (До 2)\n[WhenUse] Сила в столкновении +1 за каждые 20% потерянных ОЗ (До 3)</style>\n[EndSkill] Свой счётчик [Combustion] повышается на 2",
+          "desc": "Атакует [WideAreaRampage]\n<style=\"highlight\">Наносит на (Потенциал [Combustion] на себе × 1.5)% больше урона (До 30%)</style>\n[StartBattle] Если уже имеется [ChickenStance] или свои текущие ОЗ ниже 50% от максимальных, все монеты этого навыка становятся [SuperCoin]\n[BeforeUse] При максимальном значении [ChickenFightlust] использует альтернативный третий навык 「Неистовствующие клинки петуха под залитыми кровью небесами 【血天下鷄舞亂刀】」 вместо этого\n[WhenUse] Получает 3 [ChickenStance]\n<style=\"highlight\">[WhenUse] Сила монет +1 за каждые 6 единиц в сумме потенциала [Combustion] и [Burst] на главной цели (До 2)\n[WhenUse] Сила в столкновении +1 за каждые 20% потерянных ОЗ (До 3)</style>\n[EndSkill] Свой счётчик [Combustion] повышается на 2",
           "coinlist": [
             {
               "coindescs": [
@@ -2192,7 +2192,7 @@
                   "desc": "[OnSucceedAttack] Получает 2 [Combustion] вместе с целью"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] При ОЗ 50%+ получает урон от [Combustion], равный силе [Combustion] на себе"
+                  "desc": "[OnSucceedAttackHead] При ОЗ 50%+ получает урон от [Combustion], равный потенциалу [Combustion] на себе"
                 }
               ]
             },
@@ -2202,7 +2202,7 @@
                   "desc": "[OnSucceedAttack] Получает 2 [Combustion] вместе с целью"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] При ОЗ 50%+ получает урон от [Combustion], равный силе [Combustion] на себе"
+                  "desc": "[OnSucceedAttackHead] При ОЗ 50%+ получает урон от [Combustion], равный потенциалу [Combustion] на себе"
                 }
               ]
             },
@@ -2212,7 +2212,7 @@
                   "desc": "[OnSucceedAttack] Получает 2 [Combustion] вместе с целью"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] При ОЗ 50%+ получает урон от [Combustion], равный силе [Combustion] на себе"
+                  "desc": "[OnSucceedAttackHead] При ОЗ 50%+ получает урон от [Combustion], равный потенциалу [Combustion] на себе"
                 }
               ]
             },
@@ -2222,7 +2222,7 @@
                   "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 3"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит всем целям ((Сила [Combustion] на себе + сила [Combustion] на главной цели)% от итогового урона этой монеты) дополнительного урона Чревоугодием (До 20%)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит всем целям ((Потенциал [Combustion] на себе + потенциал [Combustion] на главной цели)% от итогового урона этой монеты) дополнительного урона Чревоугодием (До 20%)</style>"
                 }
               ]
             }
@@ -2257,7 +2257,7 @@
         {
           "level": 4,
           "name": "Больше добычи для нас",
-          "desc": "[DuelCounter]\n[WhenUse] Получает 3 [ChickenStance] на следующий ход\n<style=\"highlight\">[WhenUse] Базовая сила +1, если сумма силы [Combustion] и [Burst] на цели составляет 10 или более</style>\n[WhenUse] Сила монет +1, если имеется [ChickenStance]\n<style=\"highlight\">[WhenUse] Наносит на 1% больше урона за каждые 3% потерянных в этой битве ОЗ (До 30%; вся потеря ОЗ складывается)</style>\n[StartDuel] Свой счётчик [Combustion] повышается на 3 (Единожды за ход)",
+          "desc": "[DuelCounter]\n[WhenUse] Получает 3 [ChickenStance] на следующий ход\n<style=\"highlight\">[WhenUse] Базовая сила +1, если сумма потенциала [Combustion] и [Burst] на цели составляет 10 или более</style>\n[WhenUse] Сила монет +1, если имеется [ChickenStance]\n<style=\"highlight\">[WhenUse] Наносит на 1% больше урона за каждые 3% потерянных в этой битве ОЗ (До 30%; вся потеря ОЗ складывается)</style>\n[StartDuel] Свой счётчик [Combustion] повышается на 3 (Единожды за ход)",
           "coinlist": [
             {
               "coindescs": [
@@ -2419,7 +2419,7 @@
         {
           "level": 2,
           "name": "С вертушки",
-          "desc": "<style=\"highlight\">Сила монет +1 против целей, чья сумма силы [Laceration] и [Combustion] равна 6 и более</style>\n[WhenUse] Этот слот получает 3 [Aggro] в следующем ходе",
+          "desc": "<style=\"highlight\">Сила монет +1 против целей, чья сумма потенциала [Laceration] и [Combustion] равна 6 и более</style>\n[WhenUse] Этот слот получает 3 [Aggro] в следующем ходе",
           "coinlist": [
             {
               "coindescs": [
@@ -2453,7 +2453,7 @@
         {
           "level": 4,
           "name": "С вертушки",
-          "desc": "Сила монет +1 против целей, чья сумма силы [Laceration] и [Combustion] равна 6 и более\n<style=\"highlight\">[WhenUse] Итоговая сила +1, если на цели есть [RetaliationBook]</style>\n[WhenUse] Этот слот получает 3 [Aggro] в следующем ходе",
+          "desc": "Сила монет +1 против целей, чья сумма потенциала [Laceration] и [Combustion] равна 6 и более\n<style=\"highlight\">[WhenUse] Итоговая сила +1, если на цели есть [RetaliationBook]</style>\n[WhenUse] Этот слот получает 3 [Aggro] в следующем ходе",
           "coinlist": [
             {
               "coindescs": [
@@ -2529,7 +2529,7 @@
         {
           "level": 2,
           "name": "Берегите затылки!",
-          "desc": "<style=\"highlight\">Сила монет +1 против целей, чья сумма силы [Laceration] и [Combustion] равна 6 и более</style>\n[StartBattle] Даёт 2 [AttackUp] союзникам рядом с собой на приборной панели\n[StartBattle] Поднимает Уровень атаки этого навыка на (Число грехов в наибольшем резонансе / 2) (До 3; округляется вниз)\n[WhenUse] Этот слот получает 5 [Aggro] в следующем ходе",
+          "desc": "<style=\"highlight\">Сила монет +1 против целей, чья сумма потенциала [Laceration] и [Combustion] равна 6 и более</style>\n[StartBattle] Даёт 2 [AttackUp] союзникам рядом с собой на приборной панели\n[StartBattle] Поднимает Уровень атаки этого навыка на (Число грехов в наибольшем резонансе / 2) (До 3; округляется вниз)\n[WhenUse] Этот слот получает 5 [Aggro] в следующем ходе",
           "coinlist": [
             {
               "coindescs": [
@@ -2563,7 +2563,7 @@
         {
           "level": 4,
           "name": "Берегите затылки!",
-          "desc": "Сила монет +1 против целей, чья сумма силы [Laceration] и [Combustion] равна 6 и более\n[StartBattle] Даёт 2 [AttackUp] союзникам рядом с собой на приборной панели\n[StartBattle] Поднимает Уровень атаки этого навыка на (Число грехов в наибольшем резонансе / 2) (До 3; округляется вниз)\n<style=\"highlight\">[WhenUse] Итоговая сила +2, если на цели есть [RetaliationBook]</style>\n[WhenUse] Этот слот получает 5 [Aggro] в следующем ходе",
+          "desc": "Сила монет +1 против целей, чья сумма потенциала [Laceration] и [Combustion] равна 6 и более\n[StartBattle] Даёт 2 [AttackUp] союзникам рядом с собой на приборной панели\n[StartBattle] Поднимает Уровень атаки этого навыка на (Число грехов в наибольшем резонансе / 2) (До 3; округляется вниз)\n<style=\"highlight\">[WhenUse] Итоговая сила +2, если на цели есть [RetaliationBook]</style>\n[WhenUse] Этот слот получает 5 [Aggro] в следующем ходе",
           "coinlist": [
             {
               "coindescs": [
@@ -2602,7 +2602,7 @@
         {
           "level": 3,
           "name": "МОИ ПАРИКМАХЕРСКИЕ КУПОООООООООООНЫ!!!",
-          "desc": "Итоговая сила +1 за каждые 4 единицы в сумме силы [Combustion] и [Laceration] на главной цели (До 3)\n[StartBattle] Поднимает Уровень атаки этого навыка на число грехов в наибольшем резонансе (До 6)\n[WhenUse] Количество целей +1, если в абсолютном резонансе Зависти 6 и более грехов\n[WhenUse] Наносит на (Излишнее Количество целей этого навыка по сравнению с фактическим × 30)% больше урона (В фокусированных битвах считаются Части)",
+          "desc": "Итоговая сила +1 за каждые 4 единицы в сумме потенциала [Combustion] и [Laceration] на главной цели (До 3)\n[StartBattle] Поднимает Уровень атаки этого навыка на число грехов в наибольшем резонансе (До 6)\n[WhenUse] Количество целей +1, если в абсолютном резонансе Зависти 6 и более грехов\n[WhenUse] Наносит на (Излишнее Количество целей этого навыка по сравнению с фактическим × 30)% больше урона (В фокусированных битвах считаются Части)",
           "coinlist": [
             {
               "coindescs": [
@@ -2622,7 +2622,7 @@
         {
           "level": 4,
           "name": "МОИ ПАРИКМАХЕРСКИЕ КУПОООООООООООНЫ!!!",
-          "desc": "Итоговая сила +1 за каждые 4 единицы в сумме силы [Combustion] и [Laceration] на главной цели (До 3)\n<style=\"highlight\">Итоговая сила +1 за каждые 2 греха в резонансе Зависти (До 3)</style>\n[StartBattle] Поднимает Уровень атаки этого навыка на число грехов в наибольшем резонансе (До 6)\n<style=\"highlight\">[WhenUse] Итоговая сила +2, если на главной цели есть [RetaliationBook]</style>\n[WhenUse] Количество целей +1, если в абсолютном резонансе Зависти 6 и более грехов\n<style=\"highlight\">[WhenUse] Количество целей +1 при 20 и более [VengeanceBookHeathcliff]</style>\n[WhenUse] Наносит на (Излишнее Количество целей этого навыка по сравнению с фактическим × <style=\"highlight\">60</style>)% больше урона (В фокусированных битвах считаются Части)\n[EnemyKill] Значение Татуировок мести повышается на 2 за каждого противника, убитого этим навыком (До 6 за ход)",
+          "desc": "Итоговая сила +1 за каждые 4 единицы в сумме потенциала [Combustion] и [Laceration] на главной цели (До 3)\n<style=\"highlight\">Итоговая сила +1 за каждые 2 греха в резонансе Зависти (До 3)</style>\n[StartBattle] Поднимает Уровень атаки этого навыка на число грехов в наибольшем резонансе (До 6)\n<style=\"highlight\">[WhenUse] Итоговая сила +2, если на главной цели есть [RetaliationBook]</style>\n[WhenUse] Количество целей +1, если в абсолютном резонансе Зависти 6 и более грехов\n<style=\"highlight\">[WhenUse] Количество целей +1 при 20 и более [VengeanceBookHeathcliff]</style>\n[WhenUse] Наносит на (Излишнее Количество целей этого навыка по сравнению с фактическим × <style=\"highlight\">60</style>)% больше урона (В фокусированных битвах считаются Части)\n[EnemyKill] Значение Татуировок мести повышается на 2 за каждого противника, убитого этим навыком (До 6 за ход)",
           "coinlist": [
             {
               "coindescs": [
@@ -2697,7 +2697,7 @@
         {
           "level": 4,
           "name": "ВСЕХ КАЗНИТЬ!!!!",
-          "desc": "Внешние эффекты не могут вызвать повторное использование этого навыка\nНаносит на 1% больше урона за каждый 1% потерянных ОЗ (До 30%)\nИтоговая сила +1 за каждые 4 единицы в сумме силы [Combustion] и [Laceration] на главной цели (До 5)\n[StartBattle] Поднимает Уровень атаки этого навыка на число грехов в наибольшем резонансе (До 6)\n[WhenUse] Итоговая сила +3, если на главной цели есть [RetaliationBook]\n[WhenUse] Количество целей +1 при 20 и более [VengeanceBookHeathcliff]\n[WhenUse] Наносит на (Излишнее Количество целей этого навыка по сравнению с фактическим × 60)% больше урона (В фокусированных битвах считаются Части)\n[EnemyKill] Добавляет 1 ЭГО Ресурс к случайному наименее имеющемуся греху за каждого противника, убитого этим навыком (До 4)\n[EndSkill] Теряет 15 единиц значения [MiddleFingerTattooID]",
+          "desc": "Внешние эффекты не могут вызвать повторное использование этого навыка\nНаносит на 1% больше урона за каждый 1% потерянных ОЗ (До 30%)\nИтоговая сила +1 за каждые 4 единицы в сумме потенциала [Combustion] и [Laceration] на главной цели (До 5)\n[StartBattle] Поднимает Уровень атаки этого навыка на число грехов в наибольшем резонансе (До 6)\n[WhenUse] Итоговая сила +3, если на главной цели есть [RetaliationBook]\n[WhenUse] Количество целей +1 при 20 и более [VengeanceBookHeathcliff]\n[WhenUse] Наносит на (Излишнее Количество целей этого навыка по сравнению с фактическим × 60)% больше урона (В фокусированных битвах считаются Части)\n[EnemyKill] Добавляет 1 ЭГО Ресурс к случайному наименее имеющемуся греху за каждого противника, убитого этим навыком (До 4)\n[EndSkill] Теряет 15 единиц значения [MiddleFingerTattooID]",
           "coinlist": [
             {
               "coindescs": [
@@ -2755,7 +2755,7 @@
         {
           "level": 2,
           "name": "Меч Палермо",
-          "desc": "<style=\"highlight\">[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме силы [Combustion] и [Vibration]</style>",
+          "desc": "<style=\"highlight\">[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме потенциала [Combustion] и [Vibration]</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2776,7 +2776,7 @@
         {
           "level": 4,
           "name": "Меч Палермо",
-          "desc": "[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы [Combustion] и [Vibration] на цели (До 2)",
+          "desc": "[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме потенциала [Combustion] и [Vibration] на цели (До 2)",
           "coinlist": [
             {
               "coindescs": [
@@ -2824,7 +2824,7 @@
         {
           "level": 2,
           "name": "Нижний удар",
-          "desc": "<style=\"highlight\">[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме силы [Combustion] и [Vibration]</style>",
+          "desc": "<style=\"highlight\">[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме потенциала [Combustion] и [Vibration]</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2843,7 +2843,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Если у этого юнита есть [EvolvingManual], или если у цели есть [DuelEdgeAlly], активировать [VibrationExplosion]; затем уменьшите [Vibration] Счёт цели на 1</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Если у этого юнита есть [EvolvingManual], или если у цели есть [DuelEdgeAlly], активировать [VibrationExplosion]; затем уменьшите [Vibration] Счётчик цели на 1</style>"
                 }
               ]
             }
@@ -2852,7 +2852,7 @@
         {
           "level": 4,
           "name": "Нижний удар",
-          "desc": "[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы [Combustion] и [Vibration] на цели (До 2)\n[WinDuel] Если цель имеет [DuelEdgeAlly], то повышает её счётчик [Vibration] на 1",
+          "desc": "[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме потенциала [Combustion] и [Vibration] на цели (До 2)\n[WinDuel] Если цель имеет [DuelEdgeAlly], то повышает её счётчик [Vibration] на 1",
           "coinlist": [
             {
               "coindescs": [
@@ -2885,7 +2885,7 @@
         {
           "level": 3,
           "name": "Охотник",
-          "desc": "[BeforeUse] Если у цели есть 5 [DuelEdgeAlly], активируйте «Разделка оленя» (один раз за ход).\n[WhenUse] Если цель имеет 6+ ([Combustion] + [Vibration]), сила монеты +1\n[WhenUse] Получите следующие эффекты на основе [DuelEdgeAlly] заряда на цели:\n- 1+ [DuelEdgeAlly]: Наложить +1 больше [Vibration] силы\n- 2+ [DuelEdgeAlly]: Нанести +1 больше [Vibration] счётчик\n- 3+ [DuelEdgeAlly]: Наложить +1 больше [Combustion] силы\n- 4+ [DuelEdgeAlly]: Нанести +1 больше [Combustion] счётчик\n[WhenUse] Если у этого юнита есть [EvolvingManual] или если у цели 3+ [DuelEdgeAlly], конвертируйте все монеты этого навыка в [SuperCoin]",
+          "desc": "[BeforeUse] Если у цели есть 5 [DuelEdgeAlly], активируйте «Разделка оленя» (один раз за ход).\n[WhenUse] Если цель имеет 6+ ([Combustion] + [Vibration]), сила монеты +1\n[WhenUse] Получите следующие эффекты на основе [DuelEdgeAlly] заряда на цели:\n- 1+ [DuelEdgeAlly]: Наложить +1 больше [Vibration] потенциала\n- 2+ [DuelEdgeAlly]: Нанести +1 больше [Vibration] счётчик\n- 3+ [DuelEdgeAlly]: Наложить +1 больше [Combustion] потенциала\n- 4+ [DuelEdgeAlly]: Нанести +1 больше [Combustion] счётчик\n[WhenUse] Если у этого юнита есть [EvolvingManual] или если у цели 3+ [DuelEdgeAlly], конвертируйте все монеты этого навыка в [SuperCoin]",
           "coinlist": [
             {
               "coindescs": [
@@ -2922,7 +2922,7 @@
         {
           "level": 4,
           "name": "Охотник",
-          "desc": "[BeforeUse] Если у цели есть 5 [DuelEdgeAlly], активируйте «Разделка оленя» (один раз за ход).\n[WhenUse] <style=\"highlight\">сила монеты сила +1 для каждого 6 ([Combustion] + [Vibration]) на цели (максимальный 2)</style>\n[WhenUse] Получите следующие эффекты на основе [DuelEdgeAlly] заряд на цели:\n- <style=\"highlight\">наносит +6% урона для каждого стека (максимальный 30%)</style>\n- 1+ [DuelEdgeAlly]: Наложить +1 больше [Vibration] силы\n- 2+ [DuelEdgeAlly]: Нанести +1 больше [Vibration] счётчик\n- 3+ [DuelEdgeAlly]: Наложить +1 больше [Combustion] силы\n- 4+ [DuelEdgeAlly]: Нанести +1 больше [Combustion] счётчик\n[WhenUse] Если у этого юнита есть [EvolvingManual], или если у цели 3+ [DuelEdgeAlly], конвертируйте все монеты этого навыка в [SuperCoin]",
+          "desc": "[BeforeUse] Если у цели есть 5 [DuelEdgeAlly], активируйте «Разделка оленя» (один раз за ход).\n[WhenUse] <style=\"highlight\">сила монеты сила +1 для каждого 6 ([Combustion] + [Vibration]) на цели (максимальный 2)</style>\n[WhenUse] Получите следующие эффекты на основе [DuelEdgeAlly] заряд на цели:\n- <style=\"highlight\">наносит +6% урона для каждого стека (максимальный 30%)</style>\n- 1+ [DuelEdgeAlly]: Наложить +1 больше [Vibration] потенциала\n- 2+ [DuelEdgeAlly]: Нанести +1 больше [Vibration] счётчик\n- 3+ [DuelEdgeAlly]: Наложить +1 больше [Combustion] потенциала\n- 4+ [DuelEdgeAlly]: Нанести +1 больше [Combustion] счётчик\n[WhenUse] Если у этого юнита есть [EvolvingManual], или если у цели 3+ [DuelEdgeAlly], конвертируйте все монеты этого навыка в [SuperCoin]",
           "coinlist": [
             {
               "coindescs": [
@@ -2985,7 +2985,7 @@
         {
           "level": 4,
           "name": "Измерение пределов меча",
-          "desc": "[DuelCounter]\nНа (Текущее значение [DuelEdgeAlly] на цели × <style=\"highlight\">20</style>)% больше урона (До <style=\"highlight\">100%</style>)\n<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме силы [Combustion] и [Vibration] на цели (До 2)</style>",
+          "desc": "[DuelCounter]\nНа (Текущее значение [DuelEdgeAlly] на цели × <style=\"highlight\">20</style>)% больше урона (До <style=\"highlight\">100%</style>)\n<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме потенциала [Combustion] и [Vibration] на цели (До 2)</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -3085,7 +3085,7 @@
                   "desc": "[OnSucceedAttack] Активирует [Switch_Vibration] для преобразования эффекта в [VibrationIgnition]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] активирует [VibrationExplosion] 2 раза; затем сократите [Vibration] Счёт цели на 2"
+                  "desc": "[OnSucceedAttack] активирует [VibrationExplosion] 2 раза; затем сократите [Vibration] Счётчик цели на 2"
                 }
               ]
             }
@@ -3135,7 +3135,7 @@
                   "desc": "[OnSucceedAttack] Преобразует [Switch_Vibration] в [VibrationIgnition]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Триггер [VibrationExplosion] <style=\"highlight\">3 раза</style>; затем уменьшите [Vibration] Счёт цели на <style=\"highlight\">3</style>"
+                  "desc": "[OnSucceedAttack] Триггер [VibrationExplosion] <style=\"highlight\">3 раза</style>; затем уменьшите [Vibration] Счётчик цели на <style=\"highlight\">3</style>"
                 }
               ]
             }
@@ -3173,7 +3173,7 @@
         {
           "level": 2,
           "name": "Бла-бла, уток, бла-бла, переплёт, бла-бла",
-          "desc": "<style=\"highlight\">Итоговая сила +1 за каждые 2 силы [ChargeRougeAlly] на себе (макс. 2)</style>\n[WhenUse] Если у бойца меньше 5 счётчиков [ChargeRougeAlly], потратить (2 x (5 - текущие счётчики [ChargeRougeAlly]))% от максимального ОЗ, чтобы увеличить количество счётчиков [ChargeRougeAlly] до 5",
+          "desc": "<style=\"highlight\">Итоговая сила +1 за каждые 2 потенциала [ChargeRougeAlly] на себе (макс. 2)</style>\n[WhenUse] Если у бойца меньше 5 счётчиков [ChargeRougeAlly], потратить (2 x (5 - текущие счётчики [ChargeRougeAlly]))% от максимального ОЗ, чтобы увеличить количество счётчиков [ChargeRougeAlly] до 5",
           "coinlist": [
             {
               "coindescs": [
@@ -3210,7 +3210,7 @@
         {
           "level": 4,
           "name": "Бла-бла, уток, бла-бла, переплёт, бла-бла",
-          "desc": "Итоговая сила +1 за каждые 2 силы [ChargeRougeAlly] на себе (макс. 2)\n[WhenUse] Если у бойца меньше 5 счётчиков [ChargeRougeAlly], потратить (2 x (5 - текущие счётчики [ChargeRougeAlly]))% от максимального ОЗ, чтобы увеличить количество счётчиков [ChargeRougeAlly] до 5\n<style=\"highlight\">[WhenUse] Если у цели 6 или более [Laceration], сила монеты +1</style>",
+          "desc": "Итоговая сила +1 за каждые 2 потенциала [ChargeRougeAlly] на себе (макс. 2)\n[WhenUse] Если у бойца меньше 5 счётчиков [ChargeRougeAlly], потратить (2 x (5 - текущие счётчики [ChargeRougeAlly]))% от максимального ОЗ, чтобы увеличить количество счётчиков [ChargeRougeAlly] до 5\n<style=\"highlight\">[WhenUse] Если у цели 6 или более [Laceration], сила монеты +1</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -3296,7 +3296,7 @@
         {
           "level": 2,
           "name": "Стежки! На! Дюйм!",
-          "desc": "<style=\"highlight\">Итоговая сила +1 за каждые 2 силы [ChargeRougeAlly] на себе (макс. 2)</style>\n[WhenUse] Если у бойца меньше 10 счётчиков [ChargeRougeAlly], потратить (2 x (10 - текущие счётчики [ChargeRougeAlly]))% от максимальных ОЗ, чтобы увеличить количество счётчиков [ChargeRougeAlly] до 10\n[WhenUse] Потратить 7 счётчиков [ChargeRougeAlly] на себе, чтобы получить +2 к итоговой силе",
+          "desc": "<style=\"highlight\">Итоговая сила +1 за каждые 2 потенциала [ChargeRougeAlly] на себе (макс. 2)</style>\n[WhenUse] Если у бойца меньше 10 счётчиков [ChargeRougeAlly], потратить (2 x (10 - текущие счётчики [ChargeRougeAlly]))% от максимальных ОЗ, чтобы увеличить количество счётчиков [ChargeRougeAlly] до 10\n[WhenUse] Потратить 7 счётчиков [ChargeRougeAlly] на себе, чтобы получить +2 к итоговой силе",
           "coinlist": [
             {
               "coindescs": [
@@ -3355,7 +3355,7 @@
         {
           "level": 4,
           "name": "Стежки! На! Дюйм!",
-          "desc": "Итоговая сила +1 за каждые 2 силы [ChargeRougeAlly] на себе (макс. 2)\n[WhenUse] Если у бойца меньше 10 счётчиков [ChargeRougeAlly], потратить (2 x (10 - текущие счётчики [ChargeRougeAlly]))% от максимальных ОЗ, чтобы увеличить количество счётчиков [ChargeRougeAlly] до 10\n[WhenUse] Потратить 7 счётчиков [ChargeRougeAlly] на себе, чтобы получить +2 к итоговой силе\n<style=\"highlight\">[WhenUse] Если у цели 6 или более [Laceration], сила монеты +1</style>",
+          "desc": "Итоговая сила +1 за каждые 2 потенциала [ChargeRougeAlly] на себе (макс. 2)\n[WhenUse] Если у бойца меньше 10 счётчиков [ChargeRougeAlly], потратить (2 x (10 - текущие счётчики [ChargeRougeAlly]))% от максимальных ОЗ, чтобы увеличить количество счётчиков [ChargeRougeAlly] до 10\n[WhenUse] Потратить 7 счётчиков [ChargeRougeAlly] на себе, чтобы получить +2 к итоговой силе\n<style=\"highlight\">[WhenUse] Если у цели 6 или более [Laceration], сила монеты +1</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -3456,7 +3456,7 @@
         {
           "level": 4,
           "name": "Вспушной шов слишком заметный, говоришь?! Я тебе сейчас задницу прошью!",
-          "desc": "<style=\"highlight\">Итоговая сила +1 за каждые 2 силы [ChargeRougeAlly] на себе (макс. 2)</style>\n[WhenUse] Получить +1 к весу атаки за каждые 15 [NiddlePinGather] на себе (макс. 2)\n[WhenUse] Урон +30% за каждую единицу веса атаки сверх числа фактических целей (в сфокусированном бою учитываются части)\n[WhenUse] Потратить до 20 счётчиков [ChargeRougeAlly] на себе, чтобы применить эффекты:\n- Сила монеты +1 за каждые 7 потраченных счётчиков [ChargeRougeAlly] (макс. 2)\n- Урон этим навыком +2% за каждый потраченный счётчик [ChargeRougeAlly]\n[EndSkill] Потратить [NiddlePinGather] на себе в количестве (полученный вес атаки от [NiddlePinGather] x 15)",
+          "desc": "<style=\"highlight\">Итоговая сила +1 за каждые 2 потенциала [ChargeRougeAlly] на себе (макс. 2)</style>\n[WhenUse] Получить +1 к весу атаки за каждые 15 [NiddlePinGather] на себе (макс. 2)\n[WhenUse] Урон +30% за каждую единицу веса атаки сверх числа фактических целей (в сфокусированном бою учитываются части)\n[WhenUse] Потратить до 20 счётчиков [ChargeRougeAlly] на себе, чтобы применить эффекты:\n- Сила монеты +1 за каждые 7 потраченных счётчиков [ChargeRougeAlly] (макс. 2)\n- Урон этим навыком +2% за каждый потраченный счётчик [ChargeRougeAlly]\n[EndSkill] Потратить [NiddlePinGather] на себе в количестве (полученный вес атаки от [NiddlePinGather] x 15)",
           "coinlist": [
             {
               "coindescs": [
@@ -3515,7 +3515,7 @@
         {
           "level": 4,
           "name": "Кр-р-рх...",
-          "desc": "[DuelCounter]\n[StartBattle] Потратить 20% от собственного максимального запаса ОЗ, чтобы получить на следующий ход <style=\"highlight\">2 [Enhancement] и 5 счётчиков [ChargeRougeAlly]</style> (1 раз за ход)\n<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 2 силы [ChargeRougeAlly] на себе (макс. 2)</style>",
+          "desc": "[DuelCounter]\n[StartBattle] Потратить 20% от собственного максимального запаса ОЗ, чтобы получить на следующий ход <style=\"highlight\">2 [Enhancement] и 5 счётчиков [ChargeRougeAlly]</style> (1 раз за ход)\n<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 2 потенциала [ChargeRougeAlly] на себе (макс. 2)</style>",
           "coinlist": [
             {
               "coindescs": [

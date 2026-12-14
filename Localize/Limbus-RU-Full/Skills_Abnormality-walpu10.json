@@ -144,7 +144,7 @@
         {
           "level": 1,
           "name": "На заре",
-          "desc": "[WhenUse] Наносит +20% урона за каждую цель (макс. 60%).\n[DefeatDuel]\n- Наносит на 80% меньше урона.\n- Урон этого навыка не может ошеломить цель.\n[EndSkill] Восстанавливает (суммарная сила [Combustion] на всех целях × 2)% ОЗ (макс. 30%).\n[EndSkill] Расходует все [DawnOfficeStigmaSOne] и [Combustion] на себе.",
+          "desc": "[WhenUse] Наносит +20% урона за каждую цель (макс. 60%).\n[DefeatDuel]\n- Наносит на 80% меньше урона.\n- Урон этого навыка не может ошеломить цель.\n[EndSkill] Восстанавливает (суммарный потенциал [Combustion] на всех целях × 2)% ОЗ (макс. 30%).\n[EndSkill] Расходует все [DawnOfficeStigmaSOne] и [Combustion] на себе.",
           "flavor": "На одном из бесчисленных полей Дымной войны этот приём расплавил и рассёк последнюю пару крыльев некоего решающего оружия вместе с самим пространством вокруг него, возвестив конец зари.\n\n«Ха… Чуть не убило…!»\n«Эй. Сможешь… прикончить ту тварь?»",
           "coinlist": [
             {
@@ -359,7 +359,7 @@
         {
           "level": 1,
           "name": "Выброс — полдень",
-          "desc": "[WideAreaRampage]\n[WhenUse] Наносит +20% урона за каждую цель (макс. 60%).\n[DefeatDuel]\n- Наносит на 80% меньше урона.\n- Урон этого навыка не может ошеломить цель.\n[BeforeAttack] Вызывает у всех целей [Switch_Vibration] в [VibrationIgnition].\n[EndSkill] Восстанавливает (суммарная сила [Combustion] на всех целях)% ОЗ (макс. 15%).\n[EndSkill] Восстанавливает (сила [Combustion] на себе)% ОЗ (макс. 15%).\n[EndSkill] Расходует все [DawnOfficeStigmaYOne] и [Combustion] на себе.",
+          "desc": "[WideAreaRampage]\n[WhenUse] Наносит +20% урона за каждую цель (макс. 60%).\n[DefeatDuel]\n- Наносит на 80% меньше урона.\n- Урон этого навыка не может ошеломить цель.\n[BeforeAttack] Вызывает у всех целей [Switch_Vibration] в [VibrationIgnition].\n[EndSkill] Восстанавливает (суммарный потенциал [Combustion] на всех целях)% ОЗ (макс. 15%).\n[EndSkill] Восстанавливает (потенциал [Combustion] на себе)% ОЗ (макс. 15%).\n[EndSkill] Расходует все [DawnOfficeStigmaYOne] и [Combustion] на себе.",
           "coinlist": [
             {
               "coindescs": [
@@ -646,7 +646,7 @@
         {
           "level": 1,
           "name": "Пронзание насквозь",
-          "desc": "Наносит +(<color=#ff6000><mark color=#ff000040><b><u>текущая доля ОЗ цели в процентах</color></mark></b></u> − 50)% урона (макс. 50%, мин. 0%).\nКритические попадания наносят +((сила [Breath] на себе + сила [Vibration] на цели) × 2,5)% урона (макс. 50%).\n[WhenUse] При 3 [WalpuTenWedgeOffice] сила столкновения +6.\n[WinDuel] Получает 2 [Breath] и +3 к счётчику [Breath].",
+          "desc": "Наносит +(<color=#ff6000><mark color=#ff000040><b><u>текущая доля ОЗ цели в процентах</color></mark></b></u> − 50)% урона (макс. 50%, мин. 0%).\nКритические попадания наносят +((потенциал [Breath] на себе + потенциал [Vibration] на цели) × 2,5)% урона (макс. 50%).\n[WhenUse] При 3 [WalpuTenWedgeOffice] сила столкновения +6.\n[WinDuel] Получает 2 [Breath] и +3 к счётчику [Breath].",
           "coinlist": [
             {
               "coindescs": [
@@ -737,7 +737,7 @@
         {
           "level": 1,
           "name": "Перевести дух",
-          "desc": "[WhenUse] Сила монет +1 за каждые 3 силы [Breath] на себе (макс. 2).\n[OnSucceedEvade]\n- Получает 2 [Breath] (3 раза за ход).\n- Получает 2 [Agility] на следующий ход (1 раз за ход).\n[EndBattle] Получает 1 [PenetrateResultUp] и 1 [PenetrateDamageUp] на следующий ход (1 раз за ход).",
+          "desc": "[WhenUse] Сила монет +1 за каждые 3 потенциала [Breath] на себе (макс. 2).\n[OnSucceedEvade]\n- Получает 2 [Breath] (3 раза за ход).\n- Получает 2 [Agility] на следующий ход (1 раз за ход).\n[EndBattle] Получает 1 [PenetrateResultUp] и 1 [PenetrateDamageUp] на следующий ход (1 раз за ход).",
           "coinlist": [
             {}
           ]
@@ -788,7 +788,7 @@
         {
           "level": 1,
           "name": "Столкновение",
-          "desc": "[WhenUse] Итоговая сила +1 за каждые 4 ед. суммы (сила [Breath] на себе + сила [Vibration] на цели) (макс. 3).\n[WhenUse] Получает 2 [Breath].\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: корректировщик Офиса Клина[TabExplain] Памела</color></mark></b></u> (1 раз за ход).\n- Получает 1 [WalpuTenBattleFieldKnow].\n- Повторяет последнюю монету (1 раз за навык).",
+          "desc": "[WhenUse] Итоговая сила +1 за каждые 4 ед. суммы (потенциал [Breath] на себе + потенциал [Vibration] на цели) (макс. 3).\n[WhenUse] Получает 2 [Breath].\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: корректировщик Офиса Клина[TabExplain] Памела</color></mark></b></u> (1 раз за ход).\n- Получает 1 [WalpuTenBattleFieldKnow].\n- Повторяет последнюю монету (1 раз за навык).",
           "coinlist": [
             {
               "coindescs": [
@@ -820,7 +820,7 @@
         {
           "level": 1,
           "name": "На волне натиска",
-          "desc": "[WhenUse] При сумме (сила [Breath] на себе + сила [Vibration] на цели) 6 или больше сила монет +1.\n[WhenUse] Получает 3 [Breath].",
+          "desc": "[WhenUse] При сумме (потенциал [Breath] на себе + потенциал [Vibration] на цели) 6 или больше сила монет +1.\n[WhenUse] Получает 3 [Breath].",
           "coinlist": [
             {
               "coindescs": [
@@ -856,7 +856,7 @@
         {
           "level": 1,
           "name": "Подсечка копьём",
-          "desc": "[WhenUse] При сумме (сила [Breath] на себе + сила [Vibration] на цели) 6 или больше сила монет +1.\n[WhenUse] Получает 2 [Breath].\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: корректировщик Офиса Клина[TabExplain] Памела</color></mark></b></u> (1 раз за ход).\n- Получает 1 [WalpuTenBattleFieldKnow].\n- Наносит +30% урона.",
+          "desc": "[WhenUse] При сумме (потенциал [Breath] на себе + потенциал [Vibration] на цели) 6 или больше сила монет +1.\n[WhenUse] Получает 2 [Breath].\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: корректировщик Офиса Клина[TabExplain] Памела</color></mark></b></u> (1 раз за ход).\n- Получает 1 [WalpuTenBattleFieldKnow].\n- Наносит +30% урона.",
           "coinlist": [
             {},
             {
@@ -879,7 +879,7 @@
                   "desc": "Наносит +10% урона за каждый [WalpuTenBattleFieldKnow] на себе (макс. 40%)."
                 },
                 {
-                  "desc": "Наносит +2% урона за каждую единицу силы [Vibration] на цели (макс. 20%)."
+                  "desc": "Наносит +2% урона за каждую единицу потенциала [Vibration] на цели (макс. 20%)."
                 },
                 {
                   "desc": "<color=#ff6000><mark color=#ff000040><b><u>Если у цели есть [Switch_Vibration] или [FusionVibration],</color></mark></b></u> наносит +30% урона."
@@ -902,7 +902,7 @@
         {
           "level": 1,
           "name": "Я пронзу тебя быстро и точно",
-          "desc": "Сила столкновения +1 за каждый [WalpuTenWedgeMarkSilver] на цели (макс. 5).\n[WhenUse] При сумме (сила [Breath] на себе + сила [Vibration] на цели) 6 или больше сила монет +1.\n[WhenUse] Получает 2 [Breath].\n[WhenUse] Превращает все монеты в [SuperCoin].\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: корректировщик Офиса Клина[TabExplain] Памела</color></mark></b></u> (1 раз за ход).\n- Получает 1 [WalpuTenBattleFieldKnow].\n- Наносит +30% урона.\n[EndSkill] Расходует все [WalpuTenWedgeMarkSilver] на цели.",
+          "desc": "Сила столкновения +1 за каждый [WalpuTenWedgeMarkSilver] на цели (макс. 5).\n[WhenUse] При сумме (потенциал [Breath] на себе + потенциал [Vibration] на цели) 6 или больше сила монет +1.\n[WhenUse] Получает 2 [Breath].\n[WhenUse] Превращает все монеты в [SuperCoin].\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: корректировщик Офиса Клина[TabExplain] Памела</color></mark></b></u> (1 раз за ход).\n- Получает 1 [WalpuTenBattleFieldKnow].\n- Наносит +30% урона.\n[EndSkill] Расходует все [WalpuTenWedgeMarkSilver] на цели.",
           "coinlist": [
             {
               "coindescs": [
@@ -924,7 +924,7 @@
                   "desc": "Наносит +10% урона за каждый [WalpuTenBattleFieldKnow] на себе (макс. 40%)."
                 },
                 {
-                  "desc": "Наносит +2% урона за каждую единицу силы [Vibration] на цели (макс. 40%)."
+                  "desc": "Наносит +2% урона за каждую единицу потенциала [Vibration] на цели (макс. 40%)."
                 },
                 {
                   "desc": "<color=#ff6000><mark color=#ff000040><b><u>Если у цели есть [Switch_Vibration] или [FusionVibration],</color></mark></b></u> наносит +30% урона."
@@ -953,7 +953,7 @@
         {
           "level": 1,
           "name": "Перевести дух",
-          "desc": "[WhenUse] При силе [Breath] 6 или больше сила монет +1.\n[OnSucceedEvade] Получает 2 [Breath] (1 раз за навык).\n[OnSucceedEvade] Получает 1 [Agility] на следующий ход (1 раз за ход).\n[EndBattle] Получает 1 [PenetrateResultUp] на следующий ход (1 раз за ход).",
+          "desc": "[WhenUse] При потенциале [Breath] 6 или больше сила монет +1.\n[OnSucceedEvade] Получает 2 [Breath] (1 раз за навык).\n[OnSucceedEvade] Получает 1 [Agility] на следующий ход (1 раз за ход).\n[EndBattle] Получает 1 [PenetrateResultUp] на следующий ход (1 раз за ход).",
           "coinlist": [
             {}
           ]
@@ -966,7 +966,7 @@
         {
           "level": 1,
           "name": "Столкновение",
-          "desc": "[WhenUse] Итоговая сила +1 за каждые 4 ед. суммы (сила [Breath] на себе + сила [Vibration] на цели) (макс. 3).\n[WhenUse] Получает 4 [Breath].\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: корректировщик Офиса Клина[TabExplain] Памели</color></mark></b></u> (1 раз за ход).\n- Получает 1 [WalpuTenBattleFieldKnow].\n- Повторяет последнюю монету (1 раз за навык).\n[WinDuel] Получает 1 [PenetrateDamageUp] на следующий ход (1 раз за ход).\n[BeforeAttack] Итоговая сила последней монеты +1 за каждый [WalpuTenBattleFieldKnow] на себе (макс. 2).",
+          "desc": "[WhenUse] Итоговая сила +1 за каждые 4 ед. суммы (потенциал [Breath] на себе + потенциал [Vibration] на цели) (макс. 3).\n[WhenUse] Получает 4 [Breath].\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: корректировщик Офиса Клина[TabExplain] Памели</color></mark></b></u> (1 раз за ход).\n- Получает 1 [WalpuTenBattleFieldKnow].\n- Повторяет последнюю монету (1 раз за навык).\n[WinDuel] Получает 1 [PenetrateDamageUp] на следующий ход (1 раз за ход).\n[BeforeAttack] Итоговая сила последней монеты +1 за каждый [WalpuTenBattleFieldKnow] на себе (макс. 2).",
           "coinlist": [
             {
               "coindescs": [
@@ -988,7 +988,7 @@
         {
           "level": 1,
           "name": "Удар в брешь",
-          "desc": "[WhenUse] Итоговая сила +1 за каждые 4 ед. суммы (сила [Breath] на себе + сила [Vibration] на цели) (макс. 3).\n[WhenUse] Получает 3 [Breath].\n[WinDuel] Накладывает 1 [Vibration], вызывает [VibrationExplosion], затем снижает счётчик [Vibration] цели на 1.\n[BeforeAttack] Итоговая сила последней монеты +1 за каждый [WalpuTenBattleFieldKnow] на себе (макс. 3).",
+          "desc": "[WhenUse] Итоговая сила +1 за каждые 4 ед. суммы (потенциал [Breath] на себе + потенциал [Vibration] на цели) (макс. 3).\n[WhenUse] Получает 3 [Breath].\n[WinDuel] Накладывает 1 [Vibration], вызывает [VibrationExplosion], затем снижает счётчик [Vibration] цели на 1.\n[BeforeAttack] Итоговая сила последней монеты +1 за каждый [WalpuTenBattleFieldKnow] на себе (макс. 3).",
           "coinlist": [
             {
               "coindescs": [
@@ -1014,7 +1014,7 @@
         {
           "level": 1,
           "name": "Подсечка копьём",
-          "desc": "[WhenUse] При сумме (сила [Breath] на себе + сила [Vibration] на цели) 6 или больше сила монет +1.\n[WhenUse] Получает 2 [Breath].\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: корректировщик Офиса Клина[TabExplain] Памели</color></mark></b></u> (1 раз за ход).\n- Получает 1 [WalpuTenBattleFieldKnow].\n- Наносит +40% урона.\n[WinDuel] Накладывает 2 [Vibration], вызывает [VibrationExplosion], затем снижает счётчик [Vibration] цели на 1.\n[BeforeAttack] Итоговая сила последней монеты +1 за каждый [WalpuTenBattleFieldKnow] на себе (макс. 4).",
+          "desc": "[WhenUse] При сумме (потенциал [Breath] на себе + потенциал [Vibration] на цели) 6 или больше сила монет +1.\n[WhenUse] Получает 2 [Breath].\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: корректировщик Офиса Клина[TabExplain] Памели</color></mark></b></u> (1 раз за ход).\n- Получает 1 [WalpuTenBattleFieldKnow].\n- Наносит +40% урона.\n[WinDuel] Накладывает 2 [Vibration], вызывает [VibrationExplosion], затем снижает счётчик [Vibration] цели на 1.\n[BeforeAttack] Итоговая сила последней монеты +1 за каждый [WalpuTenBattleFieldKnow] на себе (макс. 4).",
           "coinlist": [
             {
               "coindescs": [
@@ -1033,7 +1033,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "Наносит +2% урона за каждую единицу силы [Vibration] на цели (макс. 20%)."
+                  "desc": "Наносит +2% урона за каждую единицу потенциала [Vibration] на цели (макс. 20%)."
                 },
                 {
                   "desc": "<color=#ff6000><mark color=#ff000040><b><u>Если у цели есть [Switch_Vibration] или [FusionVibration],</color></mark></b></u> наносит +30% урона."
@@ -1056,7 +1056,7 @@
         {
           "level": 1,
           "name": "Моё копьё пронзит тебя насквозь.",
-          "desc": "Сила столкновения +1 за каждый [WalpuTenWedgeMarkGold] на цели (макс. 5).\n[WhenUse] При сумме (сила [Breath] на себе + сила [Vibration] на цели) 6 или больше сила монет +1.\n[WhenUse] Получает 2 [Breath].\n[WhenUse] Превращает все монеты в [SuperCoin].\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: корректировщик Офиса Клина[TabExplain] Памели</color></mark></b></u> (1 раз за ход).\n- Получает 1 [WalpuTenBattleFieldKnow].\n- Наносит +30% урона.\n[WinDuel] Накладывает на цель 4 [Vibration], затем вызывает [VibrationExplosion].\n[BeforeAttack] Итоговая сила последней монеты +(число [WalpuTenBattleFieldKnow] на себе + число [WalpuTenWedgeMarkGold] на цели) (макс. 8).\n[EndSkill] Расходует все [WalpuTenWedgeMarkGold] на цели.",
+          "desc": "Сила столкновения +1 за каждый [WalpuTenWedgeMarkGold] на цели (макс. 5).\n[WhenUse] При сумме (потенциал [Breath] на себе + потенциал [Vibration] на цели) 6 или больше сила монет +1.\n[WhenUse] Получает 2 [Breath].\n[WhenUse] Превращает все монеты в [SuperCoin].\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: корректировщик Офиса Клина[TabExplain] Памели</color></mark></b></u> (1 раз за ход).\n- Получает 1 [WalpuTenBattleFieldKnow].\n- Наносит +30% урона.\n[WinDuel] Накладывает на цель 4 [Vibration], затем вызывает [VibrationExplosion].\n[BeforeAttack] Итоговая сила последней монеты +(число [WalpuTenBattleFieldKnow] на себе + число [WalpuTenWedgeMarkGold] на цели) (макс. 8).\n[EndSkill] Расходует все [WalpuTenWedgeMarkGold] на цели.",
           "coinlist": [
             {
               "coindescs": [
@@ -1075,7 +1075,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "Наносит +2% урона за каждую единицу силы [Vibration] на цели (макс. 40%)."
+                  "desc": "Наносит +2% урона за каждую единицу потенциала [Vibration] на цели (макс. 40%)."
                 },
                 {
                   "desc": "<color=#ff6000><mark color=#ff000040><b><u>Если у цели есть [Switch_Vibration] или [FusionVibration],</color></mark></b></u> наносит +30% урона."
@@ -1098,7 +1098,7 @@
         {
           "level": 1,
           "name": "Перевести дух",
-          "desc": "[WhenUse] При силе [Breath] 6 или больше сила монет +1.\n[OnSucceedEvade] Получает 3 [Breath] (1 раз за навык).\n[OnSucceedEvade] Получает 1 [Agility] на следующий ход (1 раз за ход).\n[EndBattle] Получает 1 [PenetrateResultUp] на следующий ход (1 раз за ход).",
+          "desc": "[WhenUse] При потенциале [Breath] 6 или больше сила монет +1.\n[OnSucceedEvade] Получает 3 [Breath] (1 раз за навык).\n[OnSucceedEvade] Получает 1 [Agility] на следующий ход (1 раз за ход).\n[EndBattle] Получает 1 [PenetrateResultUp] на следующий ход (1 раз за ход).",
           "coinlist": [
             {}
           ]

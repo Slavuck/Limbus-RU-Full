@@ -117,7 +117,7 @@
           "level": 5,
           "name": "Пламя четвёртой спички",
           "abName": "Сожжённая девочка",
-          "desc": "<style=\"highlight\">[BeforeAttack] Итоговая сила +1 за каждые 6 единиц в сумме силы [Combustion] на всех целях (До 4)\n Наносит на (Сумма силы [Combustion] на всех целях)% больше урона (До 30%)</style>",
+          "desc": "<style=\"highlight\">[BeforeAttack] Итоговая сила +1 за каждые 6 единиц в сумме потенциала [Combustion] на всех целях (До 4)\n Наносит на (Сумма потенциала [Combustion] на всех целях)% больше урона (До 30%)</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -188,7 +188,7 @@
           "level": 5,
           "name": "Пламя четвёртой спички",
           "abName": "Сожжённая девочка",
-          "desc": "[CantIdentify]\nСлучайная цель\n<style=\"highlight\">[BeforeAttack] Итоговая сила +1 за каждые 6 единиц в сумме силы [Combustion] на всех целях (до 6)\n Наносит на (Сумма силы [Combustion] на всех целях × 1.5)% больше урона (до 45%)\n[DefeatDuel] Базовая сила -12\n[EndSkill] Получает [MatchesPersonality] на следующий ход (раз за ход)</style>",
+          "desc": "[CantIdentify]\nСлучайная цель\n<style=\"highlight\">[BeforeAttack] Итоговая сила +1 за каждые 6 единиц в сумме потенциала [Combustion] на всех целях (до 6)\n Наносит на (Сумма потенциала [Combustion] на всех целях × 1.5)% больше урона (до 45%)\n[DefeatDuel] Базовая сила -12\n[EndSkill] Получает [MatchesPersonality] на следующий ход (раз за ход)</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -893,7 +893,7 @@
           "level": 4,
           "name": "Пламя четвёртой спички",
           "abName": "Сожжённая девочка",
-          "desc": "Сила навыка +2 против целей с [Combustion]\nНаносит на (Сила [Combustion] цели × 5)% больше урона (До 100%)\n[EnemyKill] Получает 2 [Enhancement] на следующий ход",
+          "desc": "Сила навыка +2 против целей с [Combustion]\nНаносит на (Потенциал [Combustion] цели × 5)% больше урона (До 100%)\n[EnemyKill] Получает 2 [Enhancement] на следующий ход",
           "coinlist": [
             {
               "coindescs": [
@@ -908,12 +908,12 @@
           "level": 5,
           "name": "Пламя четвёртой спички",
           "abName": "Сожжённая девочка",
-          "desc": "Сила навыка +2 против целей с [Combustion]\n[BeforeAttack] Наносит на (<style=\"highlight\">Сумма</style> силы [Combustion] <style=\"highlight\">на всех целях этого ЭГО навыка</style> × 5)% больше урона (До 100%)\n[EnemyKill] Получает 2 [Enhancement] на следующий ход",
+          "desc": "Сила навыка +2 против целей с [Combustion]\n[BeforeAttack] Наносит на (<style=\"highlight\">Сумма</style> потенциала [Combustion] <style=\"highlight\">на всех целях этого ЭГО навыка</style> × 5)% больше урона (До 100%)\n[EnemyKill] Получает 2 [Enhancement] на следующий ход",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит дополнительный урон Гневом, равный (Сила [Combustion] на цели × 2)% от итогового урона этой монеты (До 20%)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит дополнительный урон Гневом, равный (Потенциал [Combustion] на цели × 2)% от итогового урона этой монеты (До 20%)</style>"
                 },
                 {
                   "desc": "[OnSucceedAttack] Накладывает 4 [Combustion]<style=\"highlight\"></style>"
@@ -961,7 +961,7 @@
           "level": 4,
           "name": "Пламя четвёртой спички",
           "abName": "Сожжённая девочка",
-          "desc": "[CantIdentify]\nСлучайная цель\nСила навыка +4 против целей с [Combustion]\nНаносит на (Сила [Combustion] цели × 5)% больше урона (До 100%)\n[EnemyKill] Получает 3 [Enhancement] на следующий ход\n[EnemyKillFail] Получает 3 [Enhancement] и 10 [Combustion] на следующий ход",
+          "desc": "[CantIdentify]\nСлучайная цель\nСила навыка +4 против целей с [Combustion]\nНаносит на (Потенциал [Combustion] цели × 5)% больше урона (До 100%)\n[EnemyKill] Получает 3 [Enhancement] на следующий ход\n[EnemyKillFail] Получает 3 [Enhancement] и 10 [Combustion] на следующий ход",
           "coinlist": [
             {
               "coindescs": [
@@ -976,7 +976,7 @@
           "level": 5,
           "name": "Пламя четвёртой спички",
           "abName": "Сожжённая девочка",
-          "desc": "[CantIdentify]\nСлучайная цель\nСила навыка +4 против целей с [Combustion]\n[BeforeAttack] Наносит на (<style=\"highlight\">Сумма</style> силы [Combustion] <style=\"highlight\">на всех целях этого ЭГО навыка</style> × 5)% больше урона (До 100%)\n<style=\"highlight\">[DefeatDuel] Базовая сила -16</style>\n[EnemyKill] Получает 3 [Enhancement] на следующий ход\n[EnemyKillFail] Получает 3 [Enhancement] и 10 [Combustion] на следующий ход",
+          "desc": "[CantIdentify]\nСлучайная цель\nСила навыка +4 против целей с [Combustion]\n[BeforeAttack] Наносит на (<style=\"highlight\">Сумма</style> потенциала [Combustion] <style=\"highlight\">на всех целях этого ЭГО навыка</style> × 5)% больше урона (До 100%)\n<style=\"highlight\">[DefeatDuel] Базовая сила -16</style>\n[EnemyKill] Получает 3 [Enhancement] на следующий ход\n[EnemyKillFail] Получает 3 [Enhancement] и 10 [Combustion] на следующий ход",
           "coinlist": [
             {
               "coindescs": [
@@ -984,7 +984,7 @@
                   "desc": "<style=\"highlight\">[SuperCoin]</style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит дополнительный урон Гневом, равный (Сила [Combustion] на цели × 3)% от итогового урона этой монеты (До 30%)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит дополнительный урон Гневом, равный (Потенциал [Combustion] на цели × 3)% от итогового урона этой монеты (До 30%)</style>"
                 },
                 {
                   "desc": "[OnSucceedAttack] Накладывает 4 [Combustion]<style=\"highlight\"></style>"
@@ -3120,7 +3120,7 @@
           "level": 5,
           "name": "Рагу жизни",
           "abName": "Васупилиск",
-          "desc": "<style=\"highlight\">Итоговая сила +1 за каждые 4 единицы суммарной силы [Combustion] и [Laceration] на основной цели (до 3)\n[BeforeAttack] За каждые 6 имеющихся ЭГО-ресурсов Похоти даёт 1 [ScarletResultUp] на следующий ход союзникам в порядке выхода на поле (до 5 бойцов)\n[BeforeAttack] Наносит на 6% больше урона за каждый имеющийся ЭГО-ресурс Похоти (до 120%)</style>",
+          "desc": "<style=\"highlight\">Итоговая сила +1 за каждые 4 единицы суммарного потенциала [Combustion] и [Laceration] на основной цели (до 3)\n[BeforeAttack] За каждые 6 имеющихся ЭГО-ресурсов Похоти даёт 1 [ScarletResultUp] на следующий ход союзникам в порядке выхода на поле (до 5 бойцов)\n[BeforeAttack] Наносит на 6% больше урона за каждый имеющийся ЭГО-ресурс Похоти (до 120%)</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -3188,7 +3188,7 @@
           "level": 5,
           "name": "Рагу жизни",
           "abName": "Васупилиск",
-          "desc": "[CantIdentify]\nВыбирает целью бойца с наибольшими ОЗ\n\n<style=\"highlight\">Итоговая сила +1 за каждые 4 единицы суммарной силы [Combustion] и [Laceration] на основной цели (до 3)\n[BeforeAttack] За каждые 6 имеющихся ЭГО-ресурсов Похоти даёт 1 [ScarletResultUp] и 1 [ScarletDamageUp] на следующий ход союзникам в порядке выхода на поле (до 5 бойцов)\n[BeforeAttack]\n- Наносит на 5% больше урона за каждый имеющийся ЭГО-ресурс Похоти (до 100%)\n- Затем тратит (резонанс Похоти × 2) ЭГО-ресурсов Похоти (до 8)\n- Наносит на 20% больше урона за каждый потраченный ЭГО-ресурс Похоти (до 160%)</style>",
+          "desc": "[CantIdentify]\nВыбирает целью бойца с наибольшими ОЗ\n\n<style=\"highlight\">Итоговая сила +1 за каждые 4 единицы суммарного потенциала [Combustion] и [Laceration] на основной цели (до 3)\n[BeforeAttack] За каждые 6 имеющихся ЭГО-ресурсов Похоти даёт 1 [ScarletResultUp] и 1 [ScarletDamageUp] на следующий ход союзникам в порядке выхода на поле (до 5 бойцов)\n[BeforeAttack]\n- Наносит на 5% больше урона за каждый имеющийся ЭГО-ресурс Похоти (до 100%)\n- Затем тратит (резонанс Похоти × 2) ЭГО-ресурсов Похоти (до 8)\n- Наносит на 20% больше урона за каждый потраченный ЭГО-ресурс Похоти (до 160%)</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -3345,7 +3345,7 @@
           "level": 5,
           "name": "Рагу жизни",
           "abName": "Васупилиск",
-          "desc": "[CantIdentify]\nВыбирает целью бойца с наименьшими ОЗ\n<style=\"highlight\">Стоимость этого навыка в ЭГО-ресурсах Чревоугодия снижается до 0\n[DefeatDuel] Базовая сила -12\n[BeforeAttack] Наносит на 15% больше урона за каждые 4 единицы суммарной силы [Combustion] на всех целях (до 60%)\n[BeforeAttack] Тратит до 3 наиболее многочисленных ЭГО-ресурсов и наносит на 10% больше урона за каждый потраченный ресурс (до 30%)</style>",
+          "desc": "[CantIdentify]\nВыбирает целью бойца с наименьшими ОЗ\n<style=\"highlight\">Стоимость этого навыка в ЭГО-ресурсах Чревоугодия снижается до 0\n[DefeatDuel] Базовая сила -12\n[BeforeAttack] Наносит на 15% больше урона за каждые 4 единицы суммарного потенциала [Combustion] на всех целях (до 60%)\n[BeforeAttack] Тратит до 3 наиболее многочисленных ЭГО-ресурсов и наносит на 10% больше урона за каждый потраченный ресурс (до 30%)</style>",
           "coinlist": [
             {
               "coindescs": [

@@ -2062,7 +2062,7 @@
         {
           "level": 2,
           "name": "Предупредительный выстрел",
-          "desc": "<style=\"highlight\">[BeforeUse] Если количество [MeursaultSporeBulletLong] максимально, накладывает на цель 1 [PenetrateTakeDamageUp] при попадании (Единожды за ход)\n[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме силы [Combustion] и [Laceration]</style>",
+          "desc": "<style=\"highlight\">[BeforeUse] Если количество [MeursaultSporeBulletLong] максимально, накладывает на цель 1 [PenetrateTakeDamageUp] при попадании (Единожды за ход)\n[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме потенциала [Combustion] и [Laceration]</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2089,7 +2089,7 @@
         {
           "level": 4,
           "name": "Предупредительный выстрел",
-          "desc": "<style=\"highlight\">Наносит на 10% больше урона за каждые 5 [MeursaultBeeSpore] на цели (До 30%)</style>\n[BeforeUse] Если количество [MeursaultSporeBulletLong] максимально, накладывает на цель 1 [PenetrateTakeDamageUp] при попадании (Единожды за ход)\n[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы [Combustion] и [Laceration] на цели (До 2)",
+          "desc": "<style=\"highlight\">Наносит на 10% больше урона за каждые 5 [MeursaultBeeSpore] на цели (До 30%)</style>\n[BeforeUse] Если количество [MeursaultSporeBulletLong] максимально, накладывает на цель 1 [PenetrateTakeDamageUp] при попадании (Единожды за ход)\n[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме потенциала [Combustion] и [Laceration] на цели (До 2)",
           "coinlist": [
             {
               "coindescs": [
@@ -2155,7 +2155,7 @@
         {
           "level": 2,
           "name": "Альтерация ЭГО - Картечь",
-          "desc": "Дополнительные цели получают на 50% меньше урона от этого навыка\n<style=\"highlight\">Наносит на 7% больше урона за каждые 5 [MeursaultBeeSpore] на цели (До 21%)</style>\n[WhenUse] Сила монет +1, если сумма силы [Combustion] и [Laceration] на главной цели равна 6 и более",
+          "desc": "Дополнительные цели получают на 50% меньше урона от этого навыка\n<style=\"highlight\">Наносит на 7% больше урона за каждые 5 [MeursaultBeeSpore] на цели (До 21%)</style>\n[WhenUse] Сила монет +1, если сумма потенциала [Combustion] и [Laceration] на главной цели равна 6 и более",
           "coinlist": [
             {
               "coindescs": [
@@ -2189,7 +2189,7 @@
         {
           "level": 4,
           "name": "Альтерация ЭГО - Картечь",
-          "desc": "Дополнительные цели получают на 50% меньше урона от этого навыка\nНаносит на <style=\"highlight\">15%</style> больше урона за каждые 5 [MeursaultBeeSpore] на цели (До <style=\"highlight\">45%</style>)\n[WhenUse] Сила монет +1, если сумма силы [Combustion] и [Laceration] на главной цели равна 6 и более\n<style=\"highlight\">[WhenUse] Сила в столкновении +1, если есть [MeursaultWorkerBee]\n[WhenUse] Монеты этого навыка в количестве (Текущее значение [MeursaultWorkerBee]) начиная с последней становятся [SuperCoin]\n[EndSkill] При 1 и менее [MeursaultSporeBulletLong] на руках производит [MeursaultSporeBulletReloading]</style>",
+          "desc": "Дополнительные цели получают на 50% меньше урона от этого навыка\nНаносит на <style=\"highlight\">15%</style> больше урона за каждые 5 [MeursaultBeeSpore] на цели (До <style=\"highlight\">45%</style>)\n[WhenUse] Сила монет +1, если сумма потенциала [Combustion] и [Laceration] на главной цели равна 6 и более\n<style=\"highlight\">[WhenUse] Сила в столкновении +1, если есть [MeursaultWorkerBee]\n[WhenUse] Монеты этого навыка в количестве (Текущее значение [MeursaultWorkerBee]) начиная с последней становятся [SuperCoin]\n[EndSkill] При 1 и менее [MeursaultSporeBulletLong] на руках производит [MeursaultSporeBulletReloading]</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2231,7 +2231,7 @@
         {
           "level": 3,
           "name": "Клиническое испытание — Искрение пыли",
-          "desc": "Наносит на 5% больше урона за каждые 5 [MeursaultBeeSpore] на цели (до 15%)\n[WhenUse] Сила монет +1 за каждые 6 единиц в сумме силы [Combustion] и [Laceration] на главной цели (до 2)\n[EndSkill] Производит [MeursaultSporeBulletReloading]",
+          "desc": "Наносит на 5% больше урона за каждые 5 [MeursaultBeeSpore] на цели (до 15%)\n[WhenUse] Сила монет +1 за каждые 6 единиц в сумме потенциала [Combustion] и [Laceration] на главной цели (до 2)\n[EndSkill] Производит [MeursaultSporeBulletReloading]",
           "coinlist": [
             {
               "coindescs": [
@@ -2284,7 +2284,7 @@
                   "desc": "Дополнительные цели получают на 50% меньше урона от этой монеты"
                 },
                 {
-                  "desc": "\n[UnBrokenCoinOnSucceedAttack] Если [MeursaultBeeSpore] на цели достиг максимального значения, активирует следующие эффекты:\n- Наносит урон Гневом в размере (сила [Combustion] × значение [MeursaultBeeSpore] / 10) (округляется вниз)\n  - Урон Гневом от этого эффекта считается активацией [Combustion]\n- Цель теряет 1 к счётчику [Combustion]\n- [MeursaultBeeSpore] на цели исчезает<style=\"highlight\"></style>\n",
+                  "desc": "\n[UnBrokenCoinOnSucceedAttack] Если [MeursaultBeeSpore] на цели достиг максимального значения, активирует следующие эффекты:\n- Наносит урон Гневом в размере (потенциал [Combustion] × значение [MeursaultBeeSpore] / 10) (округляется вниз)\n  - Урон Гневом от этого эффекта считается активацией [Combustion]\n- Цель теряет 1 к счётчику [Combustion]\n- [MeursaultBeeSpore] на цели исчезает<style=\"highlight\"></style>\n",
                   "summary": "Наносит урон Гневом и понижает счётчик [Combustion] на 1, [MeursaultBeeSpore] исчезают с цели"
                 },
                 {
@@ -2353,7 +2353,7 @@
                   "desc": "<style=\"highlight\">На (Текущее значение [MeursaultWorkerBee] × 5)% больше урона (До 15%)</style>"
                 },
                 {
-                  "desc": "\n[UnBrokenCoinOnSucceedAttack] Если [MeursaultBeeSpore] на цели достиг максимального значения, активирует следующие эффекты:\n- Наносит урон Гневом в размере (сила [Combustion] × значение [MeursaultBeeSpore] / 10) (округляется вниз)\n  - Урон Гневом от этого эффекта считается активацией [Combustion]\n- Цель теряет 1 к счётчику [Combustion]\n- [MeursaultBeeSpore] на цели исчезает<style=\"highlight\"></style>\n"
+                  "desc": "\n[UnBrokenCoinOnSucceedAttack] Если [MeursaultBeeSpore] на цели достиг максимального значения, активирует следующие эффекты:\n- Наносит урон Гневом в размере (потенциал [Combustion] × значение [MeursaultBeeSpore] / 10) (округляется вниз)\n  - Урон Гневом от этого эффекта считается активацией [Combustion]\n- Цель теряет 1 к счётчику [Combustion]\n- [MeursaultBeeSpore] на цели исчезает<style=\"highlight\"></style>\n"
                 },
                 {
                   "desc": "[OnSucceedAttack] Повышает счётчик [Combustion] на 1\n Повышает счётчик [Laceration] <style=\"highlight\">на 2</style>"
@@ -2412,7 +2412,7 @@
         {
           "level": 2,
           "name": "Грубое изображение",
-          "desc": "<style=\"highlight\">[WhenUse] Сила монет +1 за каждые 6 единиц в сумме силы [Laceration] и [Sinking] на цели (До 2)</style>",
+          "desc": "<style=\"highlight\">[WhenUse] Сила монет +1 за каждые 6 единиц в сумме потенциала [Laceration] и [Sinking] на цели (До 2)</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2433,7 +2433,7 @@
         {
           "level": 4,
           "name": "Грубое изображение",
-          "desc": "<style=\"highlight\">Наносит на 5% больше урона за каждый тип негативных эффектов на цели (До 15%)</style>\n[WhenUse] Сила монет +1 за каждые 6 единиц в сумме силы [Laceration] и [Sinking] на цели (До 2)",
+          "desc": "<style=\"highlight\">Наносит на 5% больше урона за каждый тип негативных эффектов на цели (До 15%)</style>\n[WhenUse] Сила монет +1 за каждые 6 единиц в сумме потенциала [Laceration] и [Sinking] на цели (До 2)",
           "coinlist": [
             {
               "coindescs": [
@@ -2490,7 +2490,7 @@
         {
           "level": 2,
           "name": "Висцеральные штрихи",
-          "desc": "[WhenUse] Сила в столкновении +1 против целей, не имеющих [BearClawWoundAlly]\n<style=\"highlight\">[WhenUse] Сила монет +1 за каждые 6 единиц в сумме силы [Laceration] и [Sinking] на цели (До 2)</style>",
+          "desc": "[WhenUse] Сила в столкновении +1 против целей, не имеющих [BearClawWoundAlly]\n<style=\"highlight\">[WhenUse] Сила монет +1 за каждые 6 единиц в сумме потенциала [Laceration] и [Sinking] на цели (До 2)</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2518,7 +2518,7 @@
         {
           "level": 4,
           "name": "Висцеральные штрихи",
-          "desc": "<style=\"highlight\">Наносит на 5% больше урона за каждый тип негативных эффектов на цели (До 20%)</style>\n[WhenUse] Сила в столкновении +1 против целей, не имеющих [BearClawWoundAlly]\n[WhenUse] Сила монет +1 за каждые 6 единиц в сумме силы [Laceration] и [Sinking] на цели (До 2)",
+          "desc": "<style=\"highlight\">Наносит на 5% больше урона за каждый тип негативных эффектов на цели (До 20%)</style>\n[WhenUse] Сила в столкновении +1 против целей, не имеющих [BearClawWoundAlly]\n[WhenUse] Сила монет +1 за каждые 6 единиц в сумме потенциала [Laceration] и [Sinking] на цели (До 2)",
           "coinlist": [
             {
               "coindescs": [
@@ -2591,7 +2591,7 @@
         {
           "level": 4,
           "name": "Фовизм - Представление материалов",
-          "desc": "Наносит на 10% больше урона за каждый тип негативных эффектов на цели (До 60%)\n<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме силы [Laceration] и [Sinking] на цели (До 4)</style>\n[WhenUse] Если свои текущие ОЗ ниже 50% или сумма значения Истерзанных цветов на цели равна 5 и более (Истерзанный цвет 【Румянец】 / Истерзанный цвет 【Синева】):\n- Все монеты этого навыка становятся [SuperCoin]\n- Вновь подкидывает последнюю монету. <style=\"highlight\">При попадании этой монетой накладывает силу [Laceration] или [Sinking] (эффект выбирается случайно) в размере (сумма значений Истерзанных цветов на цели / 3) (До 3 каждого; округляется вниз)</style>",
+          "desc": "Наносит на 10% больше урона за каждый тип негативных эффектов на цели (До 60%)\n<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме потенциала [Laceration] и [Sinking] на цели (До 4)</style>\n[WhenUse] Если свои текущие ОЗ ниже 50% или сумма значения Истерзанных цветов на цели равна 5 и более (Истерзанный цвет 【Румянец】 / Истерзанный цвет 【Синева】):\n- Все монеты этого навыка становятся [SuperCoin]\n- Вновь подкидывает последнюю монету. <style=\"highlight\">При попадании этой монетой накладывает потенциал [Laceration] или [Sinking] (эффект выбирается случайно) в размере (сумма значений Истерзанных цветов на цели / 3) (До 3 каждого; округляется вниз)</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2654,7 +2654,7 @@
         {
           "level": 4,
           "name": "Подготовка к окрашиванию",
-          "desc": "[DuelCounter]\nБазовая сила +2 при наличии [FaubismMaskMeursault]\n<style=\"highlight\">[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме силы [Laceration] и [Sinking]</style>",
+          "desc": "[DuelCounter]\nБазовая сила +2 при наличии [FaubismMaskMeursault]\n<style=\"highlight\">[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме потенциала [Laceration] и [Sinking]</style>",
           "coinlist": [
             {
               "coindescs": [
