@@ -28,11 +28,11 @@
 
 ## Актуальная версия
 
-* Версия игры: **Ver. 1.121.0**
-* Выпуск русификатора: **1.121.0-r2**
-* Дата проверки исходников: **13.12.2026**
+* Версия игры: **Ver. 1.121.1**
+* Выпуск русификатора: **1.121.1-r1**
+* Дата проверки исходников: **18.12.2026**
 
-Русификатор актуален для **Limbus Company Ver. 1.121.0** от 10 декабря 2026 года. Подробный список изменений доступен в [CHANGELOG.md](./CHANGELOG.md).
+Русификатор актуален для **Limbus Company Ver. 1.121.1** от 17 декабря 2026 года. Подробный список изменений доступен в [CHANGELOG.md](./CHANGELOG.md).
 
 > После выхода обновлений Limbus Company в игре могут появиться новые строки, которых ещё нет в текущей версии русификатора. В таком случае дождитесь следующего обновления Limbus-RU-Full.
 
@@ -117,7 +117,7 @@
 Пример запуска для нового набора исходных локализаций:
 
 ```text
-python scripts/audit_localization_diff.py --en D:/path/to/input/en --kr D:/path/to/input/kr --ru Localize/Limbus-RU-Full --target-version 1.121.0 --mode diff --report-dir reports/audit-1.121.0 --check
+python scripts/audit_localization_diff.py --en D:/path/to/input/en --kr D:/path/to/input/kr --ru Localize/Limbus-RU-Full --target-version 1.121.1 --mode diff --report-dir reports/audit-1.121.1 --check
 ```
 
 Ключ `--check` возвращает ненулевой код, пока остаются обязательные к исправлению расхождения. Для инкрементального контроля изменений можно дополнительно передать `--baseline-index` и `--prior-queues` от предыдущего проверенного среза.

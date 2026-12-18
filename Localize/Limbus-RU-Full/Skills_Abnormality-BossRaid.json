@@ -1019,6 +1019,622 @@
           ]
         }
       ]
+    },
+    {
+      "id": 502101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Передний вихревой разрез【前旋斬】",
+          "desc": "[WhenUse] Получает 5 [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration] на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Путь открытого горла【咽道酒】",
+          "desc": "[WhenUse] Повышает свой счётчик [Breath] на 3",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Водопад【落酒】",
+          "desc": "[WhenUse] +1 к итоговой силе за каждые 3 ([Breath] на себе + [Laceration] на цели) (максимум 3)\n[WhenUse] Получает 5 [Breath]\n[DefeatDuel] Наносит на 80% меньше урона, и урон от этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик [Laceration] на 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Хмельной захват【取】",
+          "desc": "[WhenUse] +1 к итоговой силе за каждые 3 ([Breath] на себе + [Laceration] на цели) (максимум 3)\n[DefeatDuel] Наносит на 80% меньше урона, и урон от этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Наносит +1% урона за каждую единицу суммы [Laceration] и счётчика [Laceration] на цели (максимум 20%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Повторно использует эту монету один раз</u></b></mark></color> (раз за навык)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Истинное обезглавливание — смертельный удар【眞鎭終斬】",
+          "desc": "[WhenUse] +1 к итоговой силе за каждые 3 ([Breath] на себе + [Laceration] на цели) (максимум 4)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>Если у основной цели есть [DrunkBlood]</u></b></mark></color>, превращает все монеты этого навыка в [SuperCoin]\n[DefeatDuel] Наносит на 80% меньше урона, и урон от этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Наносит +1% урона за каждую единицу суммы [Laceration] и счётчика [Laceration] на основной цели (максимум 100%)"
+                },
+                {
+                  "desc": "Наносит +10% урона за каждую единицу [DrunkBlood] на цели (максимум 50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит урон Похоти в размере (([DrunkBlood] на цели × 5)% от итогового урона этой монеты)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Хмельной шаг в тени【醉影步】",
+          "desc": "[WhenUse] Базовая сила +3 <color=#ff6000><mark color=#ff000040><b><u>за каждого другого живого союзника</u></b></mark></color> (максимум 12)\n[OnSucceedEvade] Получает 3 [Breath]\n[EndBattle] Повышает свой счётчик [Breath] на 2",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Готовьтесь к охоте на змей!",
+          "desc": "[SupportAlly]\nВыбирает целью союзника <color=#ff6000><mark color=#ff000040><b><u>Стаи Хэйшоу — Сы</u></b></mark></color> с наименьшими ОЗ (если целей нет, навык отменяется)\n[CantChangeTarget]\n[EndSkill] Если цель — союзник, <color=#ff6000><mark color=#ff000040><b><u>накладывает на неё 5 [Vulnerable]</u></b></mark></color>",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Передний вихревой разрез【前旋斬】",
+          "desc": "[WhenUse] +1 к итоговой силе за каждые 3 ([Breath] на себе + [Laceration] на цели) (максимум 4)\n[WhenUse] Получает 1 [SipOfAlcoholJin]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Водопад【落酒】",
+          "desc": "[WhenUse] +1 к итоговой силе за каждые 3 ([Breath] на себе + [Laceration] на цели) (максимум 4)\n[WhenUse] Получает 1 [SipOfAlcoholJin]\n[DefeatDuel] Наносит на 80% меньше урона, и урон от этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик [Laceration] на 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Хмельной захват【取】",
+          "desc": "[WhenUse] +1 к итоговой силе за каждые 3 ([Breath] на себе + [Laceration] на цели) (максимум 4)\n[WhenUse] Получает 1 [SipOfAlcoholJin]\n[DefeatDuel] Наносит на 80% меньше урона, и урон от этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Наносит +1% урона за каждую единицу суммы потенциала [Laceration] и счётчика [Laceration] на цели (максимум 40%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Повторно использует эту монету один раз</u></b></mark></color> (раз за навык)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502304,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Истинное обезглавливание — смертельный удар【眞鎭終斬】",
+          "desc": "[WhenUse] +1 к итоговой силе за каждые 3 ([Breath] на себе + [Laceration] на цели) (максимум 6)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>Если у основной цели есть [DrunkBlood]</u></b></mark></color>, превращает все монеты этого навыка в [SuperCoin]\n[DefeatDuel] Наносит на 80% меньше урона, и урон от этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Наносит +1% урона за каждую единицу суммы [Laceration] и счётчика [Laceration] на основной цели (максимум 100%)"
+                },
+                {
+                  "desc": "Наносит +10% урона за каждую единицу [DrunkBlood] на цели (максимум 50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит урон Похоти в размере (([DrunkBlood] на цели × 5)% от итогового урона этой монеты)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502305,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Высшее истинное обезглавливание — смертельный удар【眞-眞鎭終斬】",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>Этот навык приоритетно целится в Цзя Сичуня</u></b></mark></color>\n<color=#ff6000><mark color=#ff000040><b><u>В ходу, когда этот навык экипирован, при попадании атакующих навыков юнит получает 1 [ResultReduction] (максимум 7)</u></b></mark></color>\n[WhenUse] Если у юнита есть [DrunkIntoxication], +1 к итоговой силе и +30% к наносимому урону\n[DefeatDuel] Наносит на 80% меньше урона, и урон от этого навыка не может ошеломить цель\n[EndSkill] Снимает с юнита [DrunkIntoxication] и завершает текущий ход",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Наносит +1% урона за каждую единицу суммы [Laceration] и счётчика [Laceration] на основной цели (максимум 100%)"
+                },
+                {
+                  "desc": "Наносит +10% урона за каждую единицу [DrunkBlood] на цели (максимум 50%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 10 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит урон Похоти в размере (([DrunkBlood] на цели × 10)% от итогового урона этой монеты)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502306,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Хмельная опора【醉靠】",
+          "desc": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>Получает 1300 Щита</u></b></mark></color> и снимает [DrunkShieldTurn]\n(Щит, полученный этим эффектом, не исчезает в конце хода)\n[WhenUse] Получает 6 [Breath] и повышает свой счётчик [Breath] на 6",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502307,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Хмельной ответный удар【醉回攻】",
+          "desc": "[DuelCounter]\n[WhenUse] Если у цели есть [DrunkBlood], наносит на 50% больше урона",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Накладывает 2 [SlashResistDown] на следующий ход"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит урон Похоти в размере (([DrunkBlood] на цели × 5)% от итогового урона этой монеты)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Вытягивающаяся рука【伸長腕】",
+          "desc": "[WhenUse] +1 к итоговой силе за каждые 6 ([Breath] на себе + [Burst] на цели) (максимум 2)\n[WhenUse] Повышает свой счётчик [Breath] на 4",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если у цели есть [BurstPoison], повышает счётчик [Burst] на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Грызущая змеиная рука【蛇噛腕】",
+          "desc": "[WhenUse] +1 к итоговой силе за каждые 6 ([Breath] на себе + [Burst] на цели) (максимум 3)\n[WhenUse] Получает 4 потенциала [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Если у цели есть [BurstPoison], наносит 2 [Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Теневой прокол змеи【陰擊貫蛇】",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>Если у этого юнита есть [SnakeStance], а у цели — [BurstPoison], навык становится неоспоримым</u></b></mark></color>\n[WhenUse] +2 к итоговой силе за каждые 6 ([Breath] на себе + [Burst] на цели) (максимум 10)\n[WinDuel] Повышает счётчик [Burst] цели на 2 и свой счётчик [Breath] на 2",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Наносит +25% урона за каждую единицу [SnakeStance] на себе (максимум 50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 8 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Поглощает 3 [BurstPoison] за каждую единицу [SnakeStance] на себе"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает [BurstPoison]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502204,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Выжидание шанса",
+          "desc": "[CanDuelGuard]\n[StartBattle] Получает 3 [SnakeStance] (раз за навык)\n[WhenUse] +1 к итоговой силе за каждые 4 [Burst] на цели (максимум 2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502205,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Змеиный размах",
+          "desc": "[WhenUse] +1 к итоговой силе и +15% к наносимому урону за каждые 4 суммарного потенциала [Burst] на всех целях (максимум 5 / 75%)\n[DefeatDuel] Наносит на 75% меньше урона, и урон от этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 2"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 15 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает [BurstPoison]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Поглощает весь [BurstPoison] цели"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004401,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Равновесие дыхания【調息】",
+          "desc": "[WhenUse] Повышает счётчик [Burst] цели на 2\n[WhenUse] Накладывает на всех Грешников 5 [Breath] и +3 к счётчику [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 6 [Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004402,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Совместная мощь【助力】",
+          "desc": "[SupportAlly]\n[CantChangeTarget]\nЦелью этого навыка становится <color=#ff6000><mark color=#ff000040><b><u>Грешник с наиболее ранним порядком выставления, способный действовать[TabExplain]</u></b></mark></color>\n[EndSkill] Если цель — союзник, накладывает 2 [AttackDmgUp] и 3 [AttackUp]",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004403,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Разрушитель форм【破毀】",
+          "desc": "[WhenUse] Повышает счётчик [Burst] цели на 2\n[WhenUse] Накладывает на всех Грешников 5 [Breath] и +3 к счётчику [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 6 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает 4 [VulnerableShieldChun]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004404,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Пьяный сон, неудержимые волны【醉睡浪浪】",
+          "desc": "[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>Целью этого навыка является Ночной скиталец</u></b></mark></color>\n[WhenUse] Повышает счётчик [Burst] цели на 2\n[WhenUse] Получает 10 [Breath] и повышает счётчик [Breath] на 2\n[StartDuel] Вероятность выпадения орла у этого юнита фиксируется на 100%",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 7 [Burst] и повышает счётчик [Burst] на 2"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает 4 [Vulnerable] на следующий ход"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Наносит +300% урона"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
