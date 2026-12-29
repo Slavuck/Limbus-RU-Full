@@ -313,80 +313,8 @@
       "content": "Ср. ур."
     },
     {
-      "id": "limtochess_briefing_enemy_status",
-      "content": "Сведения о противнике"
-    },
-    {
-      "id": "limtochess_briefing_speed",
-      "content": "Скорость"
-    },
-    {
-      "id": "limtochess_briefing_ally",
-      "content": "Союзники"
-    },
-    {
-      "id": "limtochess_briefing_enemy",
-      "content": "Противники"
-    },
-    {
-      "id": "limtochess_briefing_headcount",
-      "content": "Число бойцов"
-    },
-    {
-      "id": "limtochess_briefing_threat_0",
-      "content": "Низкая"
-    },
-    {
-      "id": "limtochess_briefing_threat_1",
-      "content": "Средняя"
-    },
-    {
-      "id": "limtochess_briefing_threat_2",
-      "content": "Высокая"
-    },
-    {
-      "id": "limtochess_briefing_threat_3",
-      "content": "Критическая"
-    },
-    {
-      "id": "limtochess_briefing_script_0",
-      "content": "Обычная"
-    },
-    {
-      "id": "limtochess_briefing_script_1",
-      "content": "Элитная"
-    },
-    {
-      "id": "limtochess_briefing_script_2",
-      "content": "Босс"
-    },
-    {
-      "id": "limtochess_briefing_wave_tag",
-      "content": "Волны: {0}"
-    },
-    {
       "id": "limtochess_briefing_enemy_count",
       "content": "×{0}"
-    },
-    {
-      "id": "limtochess_briefing_refill",
-      "content": "Вражеское подкрепление: {0} бойцов."
-    },
-    {
-      "id": "limtochess_briefing_no_refill",
-      "content": "Вражеских подкреплений не будет."
-    },
-    {
-      "id": "limtochess_briefing_speed_faster",
-      "content": "Союзники, как правило, действуют первыми."
-    },
-    {
-      "id": "limtochess_briefing_speed_slower",
-      "content": "Противники, как правило, действуют первыми."
-    },
-    {
-      "id": "limtochess_briefing_speed_similar",
-      "content": "Скорость союзников и противников примерно одинакова."
     },
     {
       "id": "limtochess_briefing_multi_action_tag",
@@ -657,36 +585,12 @@
       "content": "Замена Идентичности: {0}"
     },
     {
-      "id": "limtochess_elite_swap_head",
-      "content": "Заменяемая Идентичность"
-    },
-    {
       "id": "limtochess_elite_personality_sync",
       "content": "{0} · синхронизация {1}"
     },
     {
-      "id": "limtochess_elite_recruit_title",
-      "content": "Добавить в команду: {0}"
-    },
-    {
-      "id": "limtochess_elite_replace_title",
-      "content": "Заменить: {0}"
-    },
-    {
-      "id": "limtochess_elite_keyword_head",
-      "content": "Синхронизировать Идентичность грешника {0}"
-    },
-    {
-      "id": "limtochess_elite_base_ego",
-      "content": "Базовое ЭГО грешника"
-    },
-    {
       "id": "limtochess_elite_growth_title",
       "content": "Улучшение · Фрагменты: +{0}"
-    },
-    {
-      "id": "limtochess_elite_growth_head",
-      "content": "Выдать фрагменты одному грешнику в команде"
     },
     {
       "id": "limtochess_elite_growth_desc",
@@ -695,14 +599,6 @@
     {
       "id": "limtochess_elite_skip_title",
       "content": "Отказаться"
-    },
-    {
-      "id": "limtochess_elite_skip_head",
-      "content": "Сохранить текущую команду"
-    },
-    {
-      "id": "limtochess_elite_sync",
-      "content": "Синхронизация {0}"
     },
     {
       "id": "limtochess_elite_fragments_label",
@@ -825,40 +721,12 @@
       "content": "Остаток бюджета"
     },
     {
-      "id": "limtochess_start_clear_all",
-      "content": "Снять весь выбор"
-    },
-    {
       "id": "limtochess_start_empty_slot",
       "content": "Свободная ячейка"
     },
     {
       "id": "limtochess_start_empty",
       "content": "Снять выбор"
-    },
-    {
-      "id": "limtochess_start_locked_band",
-      "content": "Нельзя выставить"
-    },
-    {
-      "id": "limtochess_start_locked_list",
-      "content": "※ Состав случайной команды изменить нельзя."
-    },
-    {
-      "id": "limtochess_start_block_budget",
-      "content": "Не хватает бюджета"
-    },
-    {
-      "id": "limtochess_start_block_topcost",
-      "content": "Предел бюджета: {0}"
-    },
-    {
-      "id": "limtochess_start_block_full",
-      "content": "Команда заполнена"
-    },
-    {
-      "id": "limtochess_start_block_auto",
-      "content": "Выбрана случайная команда"
     },
     {
       "id": "limtochess_start_desc_auto",
@@ -887,30 +755,6 @@
     {
       "id": "limtochess_start_rolls_bonus",
       "content": "· Обновления случайной команды: +{0} за предыдущее прохождение"
-    },
-    {
-      "id": "limtochess_start_reroll_help",
-      "content": "(Заглушка) Случайная команда подбирается заново.\n\n· Ежедневно доступно <color=#5f77fa>{0} обновлений</color>. Запас восстанавливается при смене дня.\n· По завершении прохождения, независимо от победы, поражения или выхода, вы получите <color=#f8c200>дополнительные обновления</color> на следующий заход. Их число зависит от побеждённых боссов Схем. Старый бонус заменяется новым.\n{1}\n· Бонус тратится раньше ежедневных обновлений и сохраняется при смене дня.\n· В сумме можно использовать до {2} ежедневных и дополнительных обновлений.\n\nТекущий бонус: <color=#f8c200>{3}</color>"
-    },
-    {
-      "id": "limtochess_start_reroll_help_tier",
-      "content": "    - Побеждено боссов Схемы: {0} · <color=#f8c200>+{1}</color>"
-    },
-    {
-      "id": "limtochess_start_reroll_help_single",
-      "content": "Число раз: {0}"
-    },
-    {
-      "id": "limtochess_start_reroll_help_range",
-      "content": "Число раз: {0}–{1}"
-    },
-    {
-      "id": "limtochess_start_reroll_help_open",
-      "content": "Число раз: {0}+"
-    },
-    {
-      "id": "limtochess_packselect_deck_tag_more",
-      "content": "..."
     },
     {
       "id": "limtochess_confirm_underfilled_desc",
@@ -1281,10 +1125,6 @@
       "content": "Посмотреть команду"
     },
     {
-      "id": "limtochess_current_deck_sync",
-      "content": "Синхронизация {0}"
-    },
-    {
       "id": "limtochess_giftstatus_title",
       "content": "Состояние ЭГО-даров"
     },
@@ -1339,30 +1179,6 @@
     {
       "id": "limtochess_tempt_before_sync",
       "content": "Синхронизация"
-    },
-    {
-      "id": "limtochess_battleprep_level_label",
-      "content": "Текущий ур. Идентичности"
-    },
-    {
-      "id": "limtochess_briefing_threat_title",
-      "content": "Степень угрозы"
-    },
-    {
-      "id": "limtochess_briefing_threat_reason",
-      "content": "Разница уровней: {0}"
-    },
-    {
-      "id": "limtochess_briefing_threat_reason_script",
-      "content": "Разница уровней: {0} · {2}"
-    },
-    {
-      "id": "limtochess_briefing_threat_script_1",
-      "content": "Элита +1"
-    },
-    {
-      "id": "limtochess_briefing_threat_script_2",
-      "content": "Босс +2"
     },
     {
       "id": "limtochess_briefing_weak_label",
@@ -3085,10 +2901,6 @@
       "content": "Мощь сборки"
     },
     {
-      "id": "limtochess_battle_distortion_row",
-      "content": "Искажение Схемы"
-    },
-    {
       "id": "limtochess_roominfo_line",
       "content": "• {0}"
     },
@@ -3941,6 +3753,10 @@
       "content": "Использовать защитный навык вместо навыка 1, если Змееподобных рук нет и они не появятся на следующий ход"
     },
     {
+      "id": "limtochess_defense_identity_condition_10817",
+      "content": "Использовать защитный навык, если у бойца нет Глянцевого медиума и на очереди навык 1 или 2 либо если при атаке по нему «Ускорение регулятора числа стежков» не меньше 12"
+    },
+    {
       "id": "limtochess_defense_identity_retreat_support",
       "content": "Когда можно отступить за счёт эффекта поддержки Измаил"
     },
@@ -4230,7 +4046,7 @@
     },
     {
       "id": "mission_ui_condition_tags_401003001",
-      "content": "Победите босса Схемы 5 с 8+ Идентичностями с ключевым словом Горение в команде"
+      "content": "Победите босса Схемы 5 с 8+ Идентичностями с ключевым словом Огонь в команде"
     },
     {
       "id": "mission_ui_condition_tags_401003002",
@@ -4238,11 +4054,11 @@
     },
     {
       "id": "mission_ui_condition_tags_401003003",
-      "content": "Победите босса Схемы 5 с 8+ Идентичностями с ключевым словом Дрожь в команде"
+      "content": "Победите босса Схемы 5 с 8+ Идентичностями с ключевым словом Тремор в команде"
     },
     {
       "id": "mission_ui_condition_tags_401003004",
-      "content": "Победите босса Схемы 5 с 8+ Идентичностями с ключевым словом Пролом в команде"
+      "content": "Победите босса Схемы 5 с 8+ Идентичностями с ключевым словом Разрыв в команде"
     },
     {
       "id": "mission_ui_condition_tags_401003005",
@@ -4250,7 +4066,7 @@
     },
     {
       "id": "mission_ui_condition_tags_401003006",
-      "content": "Победите босса Схемы 5 с 8+ Идентичностями с ключевым словом Стойкость в команде"
+      "content": "Победите босса Схемы 5 с 8+ Идентичностями с ключевым словом Дыхание в команде"
     },
     {
       "id": "mission_ui_condition_tags_401003007",
@@ -4274,11 +4090,11 @@
     },
     {
       "id": "mission_ui_condition_tags_401003012",
-      "content": "Победите босса Схемы 5 с 6+ Идентичностями Дома пауков в команде"
+      "content": "Победите босса Схемы 5 с 6+ Идентичностями Дома Пауков в команде"
     },
     {
       "id": "mission_ui_condition_tags_401003013",
-      "content": "Победите босса Схемы 5 с 6+ Идентичностями Линии клинка в команде"
+      "content": "Победите босса Схемы 5 с 6+ Идентичностями Верных клинком в команде"
     },
     {
       "id": "mission_ui_condition_tags_401003014",
@@ -4306,11 +4122,11 @@
     },
     {
       "id": "mission_ui_condition_tags_401003020",
-      "content": "Победите босса Схемы 5 с 3+ Идентичностями Рассветного офиса в команде"
+      "content": "Победите босса Схемы 5 с 3+ Идентичностями Офиса Рассвета в команде"
     },
     {
       "id": "mission_ui_condition_tags_401003021",
-      "content": "Победите босса Схемы 5 с 3+ Идентичностями Клинного офиса в команде"
+      "content": "Победите босса Схемы 5 с 3+ Идентичностями Офиса Клина в команде"
     },
     {
       "id": "mission_ui_condition_tags_401003022",
@@ -4358,11 +4174,11 @@
     },
     {
       "id": "mission_ui_condition_tags_401005002",
-      "content": "Победите босса Схемы 5 с Идентичностью Фауста IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
+      "content": "Победите босса Схемы 5 с Идентичностью Фауст IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
     },
     {
       "id": "mission_ui_condition_tags_401005003",
-      "content": "Победите босса Схемы 5 с Идентичностью Дон Кихота IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
+      "content": "Победите босса Схемы 5 с Идентичностью Дон Кихот IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
     },
     {
       "id": "mission_ui_condition_tags_401005004",
@@ -4370,19 +4186,19 @@
     },
     {
       "id": "mission_ui_condition_tags_401005005",
-      "content": "Победите босса Схемы 5 с Идентичностью Мёрсо IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
+      "content": "Победите босса Схемы 5 с Идентичностью Мерсо IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
     },
     {
       "id": "mission_ui_condition_tags_401005006",
-      "content": "Победите босса Схемы 5 с Идентичностью Хон Лу IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
+      "content": "Победите босса Схемы 5 с Идентичностью Хун Лу IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
     },
     {
       "id": "mission_ui_condition_tags_401005007",
-      "content": "Победите босса Схемы 5 с Идентичностью Хитклиффа IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
+      "content": "Победите босса Схемы 5 с Идентичностью Хитклифа IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
     },
     {
       "id": "mission_ui_condition_tags_401005008",
-      "content": "Победите босса Схемы 5 с Идентичностью Исмаэль IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
+      "content": "Победите босса Схемы 5 с Идентичностью Измаил IV уровня синхронизации и ЭГО в каждом слоте от ZAYIN до WAW"
     },
     {
       "id": "mission_ui_condition_tags_401005009",
@@ -4915,6 +4731,46 @@
     {
       "id": "limtochess_notice_ego_tier_up",
       "content": "ЭГО {0}: ступень толкования фантазии повышена с {1} до {2}"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005016",
+      "content": "За одно прохождение пройти бой с боссом Схемы 5, ни разу не обновив наборы"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005021",
+      "content": "Победите босса Схемы 5, приняв 1 или больше Искушений"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005022",
+      "content": "Победите босса Схемы 5, приняв 2 или больше Искушений"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005023",
+      "content": "Победите босса Схемы 5, посетив не менее 2 событий выбора (кроме событий, меняющих босса)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006005",
+      "content": "Победите босса Схемы 5 с 2 или больше Искажениями Схемы"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006006",
+      "content": "Победите босса Схемы 5, ни разу не получив Искажение Схемы"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007001",
+      "content": "Победите не менее 5 врагов одной Идентичностью за один бой"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007006",
+      "content": "Победите босса Схемы без гибели союзников"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007007",
+      "content": "За одно прохождение дойдите до босса Схемы 5 и победите его, потеряв не больше 2 союзников"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007008",
+      "content": "Сорвите «Батто-сисэй» Минэ, главы третьей семьи клана Курокумо, не менее 2 раз и победите в бою с боссом"
     }
   ]
 }

@@ -118,7 +118,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "Эта монета попадает по всем целям атаки"
+                  "desc": "Эта монета атакует все цели атаки"
                 },
                 {
                   "desc": "[OnSucceedAttack] Наносит 1 [Vibration]"
@@ -296,6 +296,1495 @@
                 },
                 {
                   "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Нанести урон СД в размере потенциала [Sinking] на цели</color></mark></b></u>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Свежевание",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration] на 3"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Мездрение",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>Наносить на 10% больше урона за каждого живого Дублёного узника</u></b></mark></color> на поле\n[DefeatDuel] Наносить на 80% меньше урона; урон этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration] на 2"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vulnerable] на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Мозговое дубление",
+          "desc": "[CantChangeTarget]\nПриоритет — союзникам с наименьшими ОЗ\n\nЕсли этот юнит не смог атаковать выбранного юнита, отменить этот навык",
+          "flavor": "Техника дубления с помощью мозгового жира забитых первородных шкур. Это тайный рецепт 3-го подземного этажа.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Если цель — союзник, применить следующие эффекты:\n- Вставить цель обратно в спину\n- Восстановить ОЗ в размере 1% от собственного максимального ОЗ\n- Восстановить 20 СД\n- Получить 2 [AttackDmgUp] на этот и следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Двоение",
+          "desc": "[EndBattle] Призвать до 2 Дублёных узников на следующий ход и дать [B3FreshMob]\n\n- Число живых Дублёных узников на поле не может превышать 6\n- Потратить 0.5% от максимального ОЗ за каждого призванного Дублёного узника\n- <color=#ff6000><mark=#ff000040><b><u>Отключить этот эффект, если выполнено одно из следующих условий:</u></b></mark></color>\n· Слот, использующий этот навык, является основной целью 2+ атакующих навыков\n· На поле есть 6 или более живых Дублёных узников",
+          "flavor": "Обработка, отделяющая Первородный грех от Первородной шкуры",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Массовое двоение",
+          "desc": "[EndBattle] Призвать до 4 Дублёных узников на следующий ход и дать [B3FreshMob]\n\n- Число живых Дублёных узников на поле не может превышать 6\n- Потратить 0.5% от максимального ОЗ за каждого призванного Дублёного узника\n\n[StartBattle] Дать 1 [AttackDmgUp] на следующий ход всем союзникам",
+          "flavor": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Барабанная обработка кожи мозговым жиром: Первородный грех",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>Наносить на 10% больше урона за каждого живого Дублёного узника</u></b></mark></color> на поле\n[StartBattle] Дать 2 [Enhancement] всем остальным союзникам\n[WhenUse] Если текущие ОЗ этого юнита ниже 50% максимальных ОЗ, получить +1 к итоговой силе за каждого Дублёного узника на поле\n[DefeatDuel] Наносить на 80% меньше урона; урон этого навыка не может ошеломить цель",
+          "flavor": "Внутри его мозга мозги грешников перекатываются и смешиваются, а дублёная кожа разлетается вместе с его мозговой жидкостью.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Карающая финишная полировка",
+          "desc": "[CantDuel]\nЭтот навык не активирует защитные навыки (включая способные вступать в столкновения)\n\n[EndSkill] Приказать 3 случайным Дублёным узникам использовать случайные навыки против цели (приоритет — неошеломлённым союзникам)",
+          "flavor": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Наносить на 100% больше урона"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить 10 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Vibration] на 3"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Распыление мозгового жира",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Reduction] на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Полировка мозговым жиром",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 5 [DefenseDown] на следующий ход"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Paralysis] на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Искупительное тиснение",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Восстановить частям тела и ядру Надсмотрщика ОЗ в размере 1% от максимального ОЗ Надсмотрщика"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Восстановить частям тела и ядру Надсмотрщика ОЗ в размере 1% от максимального ОЗ Надсмотрщика"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164607,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "БУХ! БАХ! БАБАХ!",
+          "desc": "Можно вступить в столкновение с этим навыком независимо от скорости\n[StartBattle] Получить щит в размере 20% от макс. ОЗ этого бойца\nПеред атакой повторно использовать последнюю монету (остаток щита / 50% щита, полученного этим навыком) раз (макс. 2 раза; округляется вниз)\n- Остаток щита считается по всему щиту бойца (включая щит от «Ограничений» и других эффектов)\n\n[WhenUse] Итоговая сила +1 и сила монеты +1 за каждые 6 ([Vibration] + [Sinking]) на основной цели (макс. 4 к каждой)\n[DefeatDuel] Получить следующие эффекты:\n- Наносить на 75% меньше итогового урона\n- Урон этого навыка не может ошеломить цель; при попадании не активировать эффект [Sinking] на цели",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наложить ([UnresolvedFeelings] / 3) [Sinking] (макс. 10)"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Если на цели нет [ReliefSense], наложить 1 [Wariness]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164608,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Эхо по всему этажу",
+          "desc": "[CantChangeTarget]\nПриоритет — целям в Срыве\nГрешники с [ReliefSense] могут перенаправить этот навык на себя\nЭтот навык не активирует защитный навык цели\nМожно вступить в столкновение с этим навыком независимо от скорости\n[WhenUse] Получить +3 к весу атаки\n- Уменьшить прибавку веса атаки на 1 за каждую единицу [ReliefSense] на основной цели\n[WhenUse] Получить следующие эффекты:\n- Итоговая сила +1 за каждые 4 ([Vibration] + [Sinking]) на основной цели (макс. 4)\n- Сила столкновения +1 за каждые 3 [Wariness] на основной цели (макс. 3)\n- Наносить на ([Wariness] на цели × 10)% больше урона (макс. 100%; рассчитывается отдельно для каждой цели)\n[DefeatDuel] Получить следующие эффекты:\n- Наносить на 50% меньше итогового урона\n- Урон этого навыка не может ошеломить цель; при попадании не активировать эффект [Sinking] на цели",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик [Sinking] на 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наложить [Sinking] в количестве, равном [UnresolvedFeelings] (макс. 15)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наложить [Sinking] в количестве, равном [UnresolvedFeelings] (макс. 15)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164609,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "БУХ! БАХ! БАБАХ! БУМ-ТРЕСЬ!",
+          "desc": "Этот навык не активирует защитный навык цели\nМожно вступить в столкновение с этим навыком независимо от скорости\n[StartBattle] Получить щит в размере 30% от макс. ОЗ этого бойца\n- Перед атакой повторно использовать последнюю монету (остаток щита / 25% щита, полученного этим навыком) раз (макс. 3 раза; округляется вниз)\n- Остаток щита считается по всему щиту бойца (включая щит от «Ограничений» и других эффектов)\n[WhenUse] Получить следующие эффекты:\n- Итоговая сила +1 и сила монеты +1 за каждые 6 ([Vibration] + [Sinking]) на основной цели (макс. 4 к каждой)\n- Сила столкновения +1 за каждые 2 [Wariness] на основной цели (макс. 5)\n- Наносить на ([Wariness] на цели × 10)% больше урона (макс. 100%; рассчитывается отдельно для каждой цели)\n[DefeatDuel] Получить следующие эффекты:\n- Наносить на 75% меньше итогового урона\n- Урон этого навыка не может ошеломить цель; при попадании не активировать эффект [Sinking] на цели",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить ([UnresolvedFeelings] / 2) [Sinking] (макс. 15)"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Если на цели нет [ReliefSense], наложить 1 [Wariness]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164306,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ла Жуиссанс",
+          "desc": "Можно вступить в столкновение с этим навыком независимо от скорости\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Восстановить 15 СД и получить силу столкновения +2 за каждого старшего сотрудника «Ле Руж»</u></b></mark></color> на поле\n[WhenUse] Если <color=#ff6000><mark=#ff000040><b><u>все старшие сотрудники «Ле Руж» побеждены</u></b></mark></color>, сила столкновения -3\n[DefeatDuel] \n- <color=#ff6000><mark=#ff000040><b><u>Получить 1 [BuffetDream].</u></b></mark></color>\n- Нанести на 80% меньше итогового урона; урон этого навыка не может ошеломить цель\n[EndSkill] Преобразовать [BuffetScruple] на основной цели в [BuffetResolve]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Активировать [Laceration] на цели 3 раза. Цель теряет 3 ед. счётчика [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164308,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ле Ном-дю-Пер",
+          "desc": "[StartBattle] <color=#ff6000><mark=#ff000040><b><u>Если у этого бойца есть [BuffetRouge]</u></b></mark></color>, преобразовать все монеты этого навыка в [SuperCoin]\n[WhenUse] Сила монеты +1 за каждые 4 [Laceration] на основной цели (макс. 2)\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если у основной цели есть [BuffetScruple], потерять 2 единицы веса атаки</u></b></mark></color>\n[DefeatDuel] Нанести на 80% меньше итогового урона; урон этого навыка не может ошеломить цель\n[EndSkill] Удалить [BuffetScruple] на основной цели",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить 2 [BoneNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наложить 1 [BoneNail]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наложить 1 [BoneNail]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наложить 1 [BoneNail]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164309,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ла Кастрасьон",
+          "desc": "Можно вступить в столкновение с этим навыком независимо от скорости\nНельзя ошеломить до использования этого навыка\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если у этого бойца меньше 5 [BuffetDream], преобразовать все монеты этого навыка в [SuperCoin]</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если у основной цели есть [BuffetScruple]</u></b></mark></color>, Сила монеты -3\n[WhenUse] Итоговая сила +2 за каждые 6 [Laceration] на основной цели (макс. 6)\n[DefeatDuel] Нанести на 80% меньше итогового урона; урон этого навыка не может ошеломить цель; <color=#ff6000><mark=#ff000040><b><u>получить 1 [BuffetDream]</u></b></mark></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration] на 2"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Активировать [Laceration] на цели один раз. Цель теряет 1 счётчик [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Активировать [Laceration] на цели 2 раза. Цель теряет 2 ед. счётчика [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164310,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ле Трэ юнэр",
+          "desc": "[DuelCounter]\n[WhenUse] Сила монеты +1 за каждые 4 [Laceration] на основной цели (макс. 2)\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Получить +1 к весу атаки за каждые 5 единиц общей суммы [BoneNail] на всех врагах</u></b></mark></color> (макс. 4)\n[DefeatDuel] Нанести на 80% меньше итогового урона; урон этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>Потратить [BoneNail] на всех врагах</u></b></mark></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Нанести урон Похоти в размере (потраченные значения [BoneNail] x 10)% от итогового урона этой монеты"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить +1 к счётчику [Laceration] за каждые 4 потраченных [BoneNail] (макс. 5)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164313,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ла Жуиссанс",
+          "desc": "Можно вступить в столкновение с этим навыком независимо от скорости\n\n[WhenUse] Если <color=#ff6000><mark=#ff000040><b><u>у основной цели есть [BuffetScruple]</u></b></mark></color>, потерять 20 СД и получить силу монеты -3\n[DefeatDuel] \n- <color=#ff6000><mark=#ff000040><b><u>Получить 1 [BuffetDream].</u></b></mark></color>\n- Нанести на 80% меньше итогового урона; урон этого навыка не может ошеломить цель\n[EndSkill] Преобразовать [BuffetScruple] на основной цели в [BuffetResolve]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Активировать [Laceration] на цели 3 раза. Цель теряет 3 ед. счётчика [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Осуждение",
+          "desc": "Можно вступить в столкновение с этим навыком независимо от скорости\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>Получить +(число Подсвечников возмездия на поле) к весу атаки (макс. 2)</u></b></mark></color>\n[WhenUse]\n- Если основная цель <color=#ff6000><mark=#ff000040><b><u>имеет скорость 1</u></b></mark></color>, нанести +50% урона\n- <color=#ff6000><mark=#ff000040><b><u>Итоговая сила +3 за каждый Подсвечник возмездия на поле (макс. 12)</u></b></mark></color>\n- При 15+ ед. счётчика [ChargeNoir], потратить 10 ед. счётчика [ChargeNoir] чтобы получить силу монеты +1\n[DefeatDuel] Получить 3 [Paralysis], нанести на 70% меньше итогового урона; урон этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Sinking] и повышает счётчик [Sinking] на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Sinking] и повышает счётчик [Sinking] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Наложить 2 [Binding]</u></b></mark></color> на следующий ход\n- На основную цель вместо этого <color=#ff6000><mark=#ff000040><b><u>наложить 4 [Binding]</u></b></mark></color>",
+                  "summary": "Наложить 2 [Binding] на следующий ход; 4 вместо этого на основную цель"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 3 [Sinking] и повышает счётчик [Sinking] на 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Чувство греха стиснет тебя.",
+          "desc": "Можно вступить в столкновение с этим навыком независимо от скорости\n[BeforeAttack] Получить +(число Подсвечников возмездия на поле) к весу атаки (макс. 4)\n[WhenUse]\n- Если основная цель <color=#ff6000><mark=#ff000040><b><u>имеет скорость 1</u></b></mark></color>, нанести +100% урона\n- <color=#ff6000><mark=#ff000040><b><u>Итоговая сила +3 за каждый Подсвечник возмездия на поле (макс. 12)</u></b></mark></color>\n- Если на поле нет Подсвечников возмездия, Сила столкновения -6\n- При 15+ ед. счётчика [ChargeNoir], потратить 10 ед. счётчика [ChargeNoir] чтобы получить итоговую силу +1 и силу монеты +1\n[DefeatDuel] Получить 4 [Paralysis], нанести на 70% меньше итогового урона; урон этого навыка не может ошеломить цель",
+          "flavor": "«Манекены щебечут...»",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Наложить 1 [Binding]</u></b></mark></color> на следующий ход\n- <color=#ff6000><mark=#ff000040><b><u>Наложить 3 [Binding]</u></b></mark></color> вместо этого на основные цели",
+                  "summary": "Наложить 1 [Binding] на следующий ход; 3 вместо этого на основную цель"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик [Sinking] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Наложить 1 [Binding]</u></b></mark></color> на следующий ход\n- <color=#ff6000><mark=#ff000040><b><u>Наложить 3 [Binding]</u></b></mark></color> вместо этого на основные цели",
+                  "summary": "Наложить 1 [Binding] на следующий ход; 3 вместо этого на основную цель"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наложить 2 [Sinking] и +2 ед. счётчика [Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить 2 [BlackStigmata] на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164705,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Божья кара",
+          "desc": "Можно вступить в столкновение с этим навыком независимо от скорости\n[WhenUse]\n- Если основная цель имеет <color=#ff6000><mark=#ff000040><b><u>скорость 1</u></b></mark></color>, нанести +100% урона\n- <color=#ff6000><mark=#ff000040><b><u>Итоговая сила +2 за каждый Подсвечник возмездия на поле (макс. 8)</u></b></mark></color>\n- Если на поле нет Подсвечников возмездия, Сила столкновения -5\n- Если у этого бойца есть счётчик [ChargeNoir], потратить весь счётчик [ChargeNoir] у себя, чтобы получить силу монеты +2\n[DefeatDuel] Получить 4 [Paralysis], нанести на 70% меньше итогового урона; урон этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164803,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Суд",
+          "desc": "Можно вступить в столкновение с этим навыком независимо от скорости\nЕсли у основной цели есть <color=#ff6000><mark=#ff000040><b><u>3+/6+/9+ [ConfessionSecondPhase], Итоговая сила +2/+3/+5</u></b></mark></color>\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>Если у основной цели есть 5+/9+ [ConfessionSecondPhase], получить +1/+3 к весу атаки</u></b></mark></color>\n[WhenUse] Если у этого бойца есть счётчик [ChargeNoir], потратить весь счётчик [ChargeNoir] у себя, чтобы получить силу монеты +2\n[DefeatDuel] Получить 3 [Paralysis], нанести на 70% меньше итогового урона; урон этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Эта монета <color=#ff6000><mark=#ff000040><b><u>атакует только основную цель</u></b></mark></color>"
+                },
+                {
+                  "desc": "Нанести +(процент недостающих ОЗ у себя)% урона (макс. 100%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Наложить 4 [ExecutionNailSecondPhase]</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164909,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Shift + Delete",
+          "desc": "Не активирует защитный навык цели\nЕсли у цели есть <color=#ff6000><mark=#ff000040><b><u>[GoldenHideWarderThirdPhase] или [GoldenFabricWarderThirdPhase]</u></b></mark></color>, сила столкновения -20\nНельзя ошеломить до использования этого навыка\n[DefeatDuel] Получить 10 [Vulnerable] на этот и следующий ход; урон этого навыка не может ошеломить цель или снизить её ОЗ ниже 1\n[EndSkill] Если Священник проиграл столкновение, <color=#ff6000><mark=#ff000040><b><u>Священник теряет 50% текущего щита</u></b></mark></color> (мин. 0)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[ExtractCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Нанести фиксированный урон в размере 50% от текущих ОЗ цели</u></b></mark></color> (мин. 0)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[ExtractCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Нанести фиксированный урон в размере 50% от текущих ОЗ цели</u></b></mark></color> (мин. 0)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[ExtractCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Нанести фиксированный урон в размере 200% от макс. ОЗ цели</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164807,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Суд... Приговор... Осуждение!",
+          "desc": "Можно вступить в столкновение с этим навыком независимо от скорости\nЭтот навык не активирует защитный навык цели\nДо использования этого навыка нельзя ошеломить\nЕсли у основной цели есть <color=#ff6000><mark=#ff000040><b><u>3+/6+/9+ [ConfessionSecondPhase], итоговая сила +2/+3/+5</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если у основной цели есть [GoldenFabricWarderSecondPhase]:</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- Итоговая сила -10, сила столкновения -10</u></b></mark></color>\n[WhenUse] Потратить до 40 [SpreadingVoiceSecondPhase] для следующих эффектов:\n- Получить итоговую силу +3\n- Наносить на 50% больше урона\n[WhenUse] Нанести +(значение [SpreadingVoiceSecondPhase])% урона; в конце атаки потратить весь [SpreadingVoiceSecondPhase] у себя\n- <color=#ff6000><mark=#ff000040><b><u>При проигрыше в столкновении этот эффект не срабатывает</u></b></mark></color>\n[WhenUse] Если у этого бойца есть счётчик [ChargeNoir], потратить весь счётчик [ChargeNoir] у себя, чтобы получить силу монеты +2\n[DefeatDuel] Получить 5 [Paralysis], нанести на 75% меньше итогового урона; урон этого навыка не может ошеломить цель\n[EndSkill]\n- Получить 2 [Vulnerable] на следующий ход\n- Завершить этот ход",
+          "coinlist": [
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Активировать эффекты [ConfessionSecondPhase] на цели, затем потратить их все</u></b></mark></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "При <color=#ff6000><mark=#ff000040><b><u>проигрыше в столкновении</u></b></mark></color> эта монета <color=#ff6000><mark=#ff000040><b><u>атакует только основную цель</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] Наложить 9 [RestrainingNailSecondPhase]</u></b></mark></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если это основная цель, наложить 3 [BlackStigmata]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164903,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "«Суд».",
+          "desc": "Можно вступить в столкновение с этим навыком независимо от скорости\nЕсли у основной цели есть <color=#ff6000><mark=#ff000040><b><u>3+/6+/9+ [ConfessionThirdPhase], Итоговая сила +2/+3/+5</u></b></mark></color>\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>Если у основной цели есть 5+/9+ [ConfessionThirdPhase], получить +1/+3 к весу атаки</u></b></mark></color>\n[WhenUse] Если у этого бойца есть счётчик [ChargeNoir], потратить весь счётчик [ChargeNoir] у себя, чтобы получить силу монеты +2\n[DefeatDuel] Получить 3 [Paralysis], нанести на 75% меньше итогового урона; урон этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Эта монета <color=#ff6000><mark=#ff000040><b><u>атакует только основную цель</u></b></mark></color>"
+                },
+                {
+                  "desc": "Нанести +(процент недостающих ОЗ у себя)% урона (макс. 100%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Наложить 4 [ExecutionNailThirdPhase]</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164907,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Вы правда хотите сломать систему «Сизиф»?",
+          "desc": "Можно вступить в столкновение с этим навыком независимо от скорости\nЭтот навык не активирует защитный навык цели\nДо использования этого навыка нельзя ошеломить\nНанести +5% урона за каждое значение [ConfessionThirdPhase] на цели (отдельно для каждой цели)\n<color=#ff6000><mark=#ff000040><b><u>Если у основной цели есть 3+/6+/9+ [ConfessionThirdPhase], итоговая сила +2/+3/+5</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если у основной цели есть [GoldenFabricWarderThirdPhase]:\n- Итоговая сила -10\n- Сила столкновения -10</u></b></mark></color>\n- Все цели этого навыка <color=#ff6000><mark=#ff000040><b><u>получают щит в размере 50% своих макс. ОЗ</u></b></mark></color>; щит, полученный этим эффектом, удаляется из общего щита Грешника в конце атаки\n[WhenUse] Потратить до 40 [SpreadingVoiceThirdPhase] для следующих эффектов:\n- Получить итоговую силу +3\n- Наносить на 50% больше урона\n[WhenUse] Нанести +(значение [SpreadingVoiceThirdPhase])% урона; в конце атаки потратить весь [SpreadingVoiceThirdPhase] у себя\n- <color=#ff6000><mark=#ff000040><b><u>При проигрыше в столкновении этот эффект не срабатывает</u></b></mark></color>\n[WhenUse] Если у этого бойца есть счётчик [ChargeNoir], потратить весь счётчик [ChargeNoir] у себя, чтобы получить силу монеты +2\n[DefeatDuel] Получить 5 [Paralysis], нанести на 90% меньше итогового урона; урон этого навыка не может ошеломить цель\n[EndSkill]\n- Получить 2 [Vulnerable] на следующий ход\n- Завершить этот ход",
+          "coinlist": [
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Вызвать [Switch_Vibration] в [VibrationFocusing]</u></b></mark></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Активировать эффекты [ConfessionThirdPhase] на цели, затем потратить их все</u></b></mark></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "При <color=#ff6000><mark=#ff000040><b><u>проигрыше в столкновении</u></b></mark></color> эта монета <color=#ff6000><mark=#ff000040><b><u>атакует только основную цель</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] Наложить 9 [RestrainingNailThirdPhase]</u></b></mark></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Дважды активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Верни...",
+          "desc": "Если у цели экипированы защитные навыки, наносить на 90% меньше урона\nСила столкновения +1 за каждую единицу [HeavyBlackYarn] на себе\n[WhenUse] Базовая сила +1 за каждые 5 [TangleBlackYarn] на цели (макс. 2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить 2 [TangleBlackYarn]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить 2 [TangleBlackYarn]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Отдай...",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>Можно вступить в столкновение с этим навыком независимо от скорости</u></b></mark></color>\nПолучить силу столкновения в размере [HeavyBlackYarn] на себе\n[WhenUse] Сила столкновения +1 за каждые 3 [TangleBlackYarn] на основной цели (макс. 8)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить 2 [TangleBlackYarn]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить 3 [TangleBlackYarn]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Если на цели <color=#ff6000><mark=#ff000040><b><u>есть 15+ [TangleBlackYarn], ошеломить цель</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Не отнимай у меня...",
+          "desc": "Получить силу столкновения в размере [HeavyBlackYarn] на себе\n[WhenUse] Базовая сила +1 за каждые 5 [TangleBlackYarn] на основной цели (макс. 2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 3"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить 3 [TangleBlackYarn]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Свитое и спутанное",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>Можно вступить в столкновение с этим навыком независимо от скорости</u></b></mark></color>\nПолучить силу столкновения в размере [HeavyBlackYarn] на себе\n[WhenUse] Сила столкновения +1 за каждые 3 [TangleBlackYarn] на цели (макс. 8)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 4"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить 2 [TangleBlackYarn]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наложить 1 [TangleBlackYarn]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить 2 [TangleBlackYarn]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наложить 1 [TangleBlackYarn]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить 2 [TangleBlackYarn]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Если на цели <color=#ff6000><mark=#ff000040><b><u>есть 15+ [TangleBlackYarn], ошеломить цель</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163705,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Неистовство древнего существа",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>Можно вступить в столкновение с этим навыком независимо от скорости</u></b></mark></color>\nПотерять силу столкновения в размере [HeavyBlackYarn] на себе\n[WhenUse] Базовая сила +1 за каждые 3 [TangleBlackYarn] на основной цели (макс. 3)\n[WhenUse] Если на основной цели есть 15+ [TangleBlackYarn], базовая сила +3",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить 2 [TangleBlackYarn]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить 3 [TangleBlackYarn]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Если на цели <color=#ff6000><mark=#ff000040><b><u>есть 15+ [TangleBlackYarn], ошеломить цель</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163706,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Опутывание",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>Можно вступить в столкновение с этим навыком независимо от скорости</u></b></mark></color>\nПотерять силу столкновения в размере [HeavyBlackYarn] на себе\n[WhenUse] Базовая сила +1 за каждые 3 [TangleBlackYarn] на основной цели (макс. 3)\n[WhenUse] Если на основной цели есть 15+ [TangleBlackYarn], базовая сила +3",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst] на 2"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить 5 [TangleBlackYarn]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наложить 5 [TangleBlackYarn]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163707,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Пасть бездны",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>Можно вступить в столкновение с этим навыком независимо от скорости</u></b></mark></color>\n[StartBattle] Базовая сила +1 и наносить на 10% больше урона за каждые 2 [TangleBlackYarn] на цели",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наложить 5 [TangleBlackYarn]"
+                },
+                {
+                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>Удалить 10 [TangleBlackYarn]</u></b></mark></color> с цели"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если цель <color=#ff6000><mark=#ff000040><b><u>ошеломлена</u></b></mark></color> или на цели <color=#ff6000><mark=#ff000040><b><u>есть 20+ [TangleBlackYarn]</u></b></mark></color>, повторно использовать эту монету (один раз за навык)"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Нанести фиксированный урон в размере 150% максимальных ОЗ цели</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163708,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Очищение",
+          "desc": "[DuelCounter]\n[WhenUse] Базовая сила +1 за каждые 2 [TangleBlackYarn] на цели\n[WinDuel] <color=#ff6000><mark=#ff000040><b><u>Удалить все [TangleBlackYarn] с цели</u></b></mark></color>, затем удалить все [SickBlackYarn] с части тела, использовавшей этот навык\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>Удалить все [TangleBlackYarn] с цели</u></b></mark></color>, затем уменьшить вдвое [SickBlackYarn] на части тела, использовавшей этот навык (с округлением вверх)",
+          "flavor": "Увы, в Эпоху универмага нельзя смыть пережитки древних времён.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Binding] на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ты согрешил...",
+          "desc": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>Итоговая сила +2 за каждый Подсвечник возмездия на поле</u></b></mark></color> (макс. 8)\n- При 10+ ед. счётчика [ChargeNoir], Сила столкновения +1\n[WhenUse] Получить +3 к счётчику [ChargeNoir]\n[DefeatDuel] Урон этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Sinking]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Раскайся.",
+          "desc": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>Итоговая сила +3 за каждый Подсвечник возмездия на поле</u></b></mark></color> (макс. 12)\n- При 15+ ед. счётчика [ChargeNoir], потратить 5 ед. счётчика [ChargeNoir] чтобы получить итоговую силу +2\n[WhenUse] Получить +5 к счётчику [ChargeNoir]\n[DefeatDuel] Урон этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Sinking] на 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Sinking]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Наложить 1 [Binding]</u></b></mark></color> на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164805,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Искупи.",
+          "desc": "Если у цели ровно <color=#ff6000><mark=#ff000040><b><u>9 [ConfessionSecondPhase], Итоговая сила +2</u></b></mark></color>\n[WhenUse] Потратить до 15 [SpreadingVoiceSecondPhase]\n- Итоговая сила +1, нанести +15% урона\n[WhenUse] Получить +4 к счётчику [ChargeNoir]\n[DefeatDuel] Нанести на 70% меньше итогового урона; урон этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 1 [MarkingNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 1 [MarkingNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 3 [Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 1 [MarkingNail]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164806,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Прими наказание.",
+          "desc": "Если у цели есть <color=#ff6000><mark=#ff000040><b><u>6+/9+ [ConfessionSecondPhase], Итоговая сила +2/+3</u></b></mark></color>\n[WhenUse] Потратить до 15 [SpreadingVoiceSecondPhase]\n- Итоговая сила +2, нанести +30% урона\n[WhenUse] Получить +4 к счётчику [ChargeNoir]\n[DefeatDuel] Нанести на 70% меньше итогового урона; урон этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 1 [CeremonialNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик [Sinking] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 1 [CeremonialNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик [Sinking] на 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 1 [CeremonialNail]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164905,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "«Искупи».",
+          "desc": "Если у цели ровно <color=#ff6000><mark=#ff000040><b><u>9 [ConfessionThirdPhase], Итоговая сила +2</u></b></mark></color>\n[WhenUse] Потратить до 15 [SpreadingVoiceThirdPhase]\n- Итоговая сила +1, нанести +15% урона\n[WhenUse] Получить +5 к счётчику [ChargeNoir]\n[DefeatDuel] Нанести на 70% меньше итогового урона; урон этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 1 [GoldenNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 1 [GoldenNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 3 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 1 [GoldenNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164906,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "«Прими наказание».",
+          "desc": "Если у цели есть <color=#ff6000><mark=#ff000040><b><u>6+/9+ [ConfessionThirdPhase], Итоговая сила +2/+3</u></b></mark></color>\n[WhenUse] Потратить до 15 [SpreadingVoiceThirdPhase]\n- Итоговая сила +2, нанести +30% урона\n[WhenUse] Получить +6 к счётчику [ChargeNoir]\n[DefeatDuel] Нанести на 70% меньше итогового урона; урон этого навыка не может ошеломить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 1 [GoldenNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наложить +2 к счётчику [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 1 [GoldenNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наложить [Vibration]: счётчик +3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 1 [GoldenNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164908,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Изгнание из системы",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>[CantChangeTarget]</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>Грешники с [GoldenHideWarderThirdPhase] могут столкнуться с этим навыком</u></b></mark></color> независимо от скорости\nПриоритет отдаётся Грешникам с [RestrainingNailThirdPhase]\nНе активирует защитный навык цели\nНельзя ошеломить до использования этого навыка\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если у цели есть [GoldenHideWarderThirdPhase], Сила столкновения -25</u></b></mark></color>\n[DefeatDuel] Получить 5 [Vulnerable] на следующий ход\n[EndBattle] Потратить весь [SpreadingVoiceThirdPhase] у себя",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[ExtractCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Нанести фиксированный урон в размере 200% от макс. ОЗ цели</u></b></mark></color>"
                 }
               ]
             }

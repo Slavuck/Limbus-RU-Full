@@ -3097,6 +3097,300 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1081701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Заправка нити",
+          "desc": "[WhenUse] Потратить 3 единицы счётчика [ChargeNoirAlly] для получения +1 к итоговой силе\n[WhenUse] Счётчик [ChargeNoirAlly] +6 (2 раза за ход)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает 1 [ThreadDyeAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Расходует 4 [Agility] на себе, чтобы повторно использовать эту монету (1 раз за навык)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Заправка нити",
+          "desc": "<style=\"highlight\">Если скорость этого бойца выше скорости цели, сила столкновения +(разница скоростей / 2) (макс. 3, округляется вниз)</style>\n\n[WhenUse] Потратить 3 единицы счётчика [ChargeNoirAlly] для получения +1 к итоговой силе\n[WhenUse] Счётчик [ChargeNoirAlly] +6 (2 раза за ход)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить <style=\"highlight\">2</style> [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает 1 [ThreadDyeAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Расходует 4 [Agility] на себе, чтобы повторно использовать эту монету (1 раз за навык)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Заправка нити",
+          "desc": "Если скорость этого бойца выше скорости цели, сила столкновения +<style=\"highlight\">(разница скоростей)</style> (макс. 3)\n\n[WhenUse] Потратить 3 единицы счётчика [ChargeNoirAlly] для получения +1 к итоговой силе\n<style=\"highlight\">[WhenUse] При потенциале [ChargeNoirAlly] не ниже 3 итоговая сила +1, наносимый урон +20%</style>\n[WhenUse] Счётчик [ChargeNoirAlly] +6 (2 раза за ход)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить 2 [Vibration]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает 1 [ThreadDyeAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Расходует 4 [Agility] на себе, чтобы повторно использовать эту монету (1 раз за навык)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Цепной и челночный стежок",
+          "desc": "[WhenUse] Потратить 3 единицы счётчика [ChargeNoirAlly] для получения +1 к итоговой силе\n\n[WinDuel] Получает 1 [Agility] на следующий ход",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Увеличить счётчик [ChargeNoirAlly] на 8"
+                }
+              ]
+            },
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] При 2+ [Agility] вызывает [VibrationExplosion], затем снижает счётчик [Vibration] цели на 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Цепной и челночный стежок",
+          "desc": "<style=\"highlight\">Если своя скорость выше скорости цели на 2 и более, сила монет +1</style>\n\n[WhenUse] Потратить 3 единицы счётчика [ChargeNoirAlly] для получения +1 к итоговой силе\n\n[WinDuel] Получает 1 [Agility] на следующий ход",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Увеличить счётчик [ChargeNoirAlly] на 8"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Наложить +1 к счётчику [Vibration]</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] При 2+ [Agility] вызывает [VibrationExplosion], затем снижает счётчик [Vibration] цели на 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Цепной и челночный стежок",
+          "desc": "Если своя скорость выше скорости цели на 2 и более, сила монет +1\n\n[WhenUse] Потратить 3 единицы счётчика [ChargeNoirAlly] для получения +1 к итоговой силе\n<style=\"highlight\">[WhenUse] При потенциале [ChargeNoirAlly] 3 или выше сила монеты +1 и урон +40%</style>\n\n[WinDuel] Получает 1 [Agility] на следующий ход",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Увеличить счётчик [ChargeNoirAlly] на 8"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить +<style=\"highlight\">2</style> к счётчику [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] При 2+ [Agility] вызывает [VibrationExplosion], затем снижает счётчик [Vibration] цели на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081703,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Трёхигольный нижний распошивальный радужный оверлок",
+          "desc": "[WideAreaRampage]\n\n[StartBattle] Получает 3 [SpreadingDyeAlly] (1 раз за ход)\n\n[WhenUse] Расходует 5 единиц счётчика [ChargeNoirAlly], чтобы получить силу монет +1\n[WhenUse] При потенциале [ChargeNoirAlly] 2 или выше сила монеты +1 и урон +10%\n[WhenUse] Получает 1 [Agility] на следующий ход (1 раз за ход)\n[WhenUse] При 12+ [CompressedCylinderIgnition] действуют следующие эффекты (1 раз за ход):\n- Наносимый урон +30% за каждую единицу веса атаки сверх числа фактических целей (в фокусированных боях считаются части)\n- Итоговая сила +1\n- Все монеты превращаются в [SuperCoin]\n- Итоговая сила последней монеты +4\n- Последняя монета атакует все цели атаки\n- [EndSkill] Расходует 12 [CompressedCylinderIgnition]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Увеличить счётчик [ChargeNoirAlly] на 4"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Vibration] на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] При 2+ [Agility] вызывает [VibrationExplosion], затем снижает счётчик [Vibration] цели на 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Трёхигольный нижний распошивальный радужный оверлок",
+          "desc": "[WideAreaRampage]\n\n[StartBattle] Получает 3 [SpreadingDyeAlly] (1 раз за ход)\n\n[WhenUse] Расходует 5 единиц счётчика [ChargeNoirAlly], чтобы получить силу монет +1\n[WhenUse] Сила монет +1, наносимый урон +10% <style=\"highlight\">за каждые 2 потенциала [ChargeNoirAlly] на себе (макс. 2 и 20% соответственно)</style>\n[WhenUse] Получает 1 [Agility] на следующий ход (1 раз за ход)\n[WhenUse] При 12+ [CompressedCylinderIgnition] действуют следующие эффекты (1 раз за ход):\n- Наносимый урон +30% за каждую единицу веса атаки сверх числа фактических целей (в фокусированных боях считаются части)\n- Итоговая сила +1\n- Все монеты превращаются в [SuperCoin]\n- Итоговая сила последней монеты +4\n- Последняя монета атакует все цели атаки\n- [EndSkill] Расходует 12 [CompressedCylinderIgnition]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Увеличить счётчик [ChargeNoirAlly] на 4"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наложить +<style=\"highlight\">2</style> к счётчику [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Активирует [VibrationExplosion], затем уменьшает счётчик [Vibration] цели на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] При 2+ [Agility] вызывает [VibrationExplosion], затем снижает счётчик [Vibration] цели на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Разгон",
+          "desc": "[DuelCounter]\n\n[StartBattle] Получает 3 [SpreadingDyeAlly] (1 раз за ход)\n[StartBattle] Получить +4 к счётчику [ChargeNoirAlly] (раз за ход)\n[StartBattle] Получает 1 [Agility] на следующий ход (1 раз за ход)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получить +2 к счётчику [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {}
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Разгон",
+          "desc": "[DuelCounter]\n<style=\"highlight\">Если своя скорость выше скорости цели на 2 и более, сила монет +1</style>\n\n[StartBattle] Получает 3 [SpreadingDyeAlly] (1 раз за ход)\n[StartBattle] Получить +4 к счётчику [ChargeNoirAlly] (раз за ход)\n[StartBattle] Получает 1 [Agility] на следующий ход (1 раз за ход)\n<style=\"highlight\">[BeforeUse] При 12+ [CompressedCylinderIgnition] вместо этого навыка применяет «Трёхигольный нижний распошивальный радужный оверлок» (1 раз за ход)</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получить +2 к счётчику [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {}
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Разгон",
+          "desc": "[DuelCounter]\nЕсли своя скорость выше скорости цели на 2 и более, сила монет +1\n\n[StartBattle] Получает 3 [SpreadingDyeAlly] (1 раз за ход)\n[StartBattle] Получить +4 к счётчику [ChargeNoirAlly] (раз за ход)\n[StartBattle] Получает 1 [Agility] на следующий ход (1 раз за ход)\n[BeforeUse] При 12+ [CompressedCylinderIgnition] вместо этого навыка применяет «Трёхигольный нижний распошивальный радужный оверлок» (1 раз за ход)\n\n<style=\"highlight\">[WhenUse] При потенциале [ChargeNoirAlly] не ниже 3 сила монет +1</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получить +2 к счётчику [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Наложить +1 к счётчику [Vibration]</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
